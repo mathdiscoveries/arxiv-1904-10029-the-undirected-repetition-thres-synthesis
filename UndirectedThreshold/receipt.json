@@ -1,0 +1,2328 @@
+{
+  "status": "PASS",
+  "verify_file": "UndirectedThreshold/Verify.lean",
+  "print_axioms_statements": 152,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 34,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.AtThreshold",
+      "snippet": "∀ i p a, Arms w i p a → (k - 2) * a ≤ p",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 26,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.Reflected",
+      "snippet": "∀ u < a, w (i + u) = w (j + (a - 1 - u))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.alpha",
+      "snippet": "def alpha (k : ℕ) : ℝ := ((k : ℝ) - 1) / ((k : ℝ) - 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.alpha",
+      "snippet": "def alpha (k : ℕ) : ℝ := ((k : ℝ) - 1) / ((k : ℝ) - 2)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 69,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.avoidable",
+      "snippet": "1 + (a : ℝ) / p < r}",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 60,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.beta",
+      "snippet": "def beta (m : ℕ) : ℝ := 2 - (1 / 2 : ℝ) ^ m",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 60,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.beta",
+      "snippet": "def beta (m : ℕ) : ℝ := 2 - (1 / 2 : ℝ) ^ m",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.bits",
+      "snippet": "def bits (k : ℕ) : ℕ := sites k * (mobile k - (mobile k + 5) / 6 - 7)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.bits",
+      "snippet": "def bits (k : ℕ) : ℕ := sites k * (mobile k - (mobile k + 5) / 6 - 7)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "shadows_library_name",
+      "declaration": "UndirectedThreshold.bits",
+      "details": [
+        "Nat.bits"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 54,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.block",
+      "snippet": "def block (k : ℕ) : ℕ := mobile k * (k - 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 45,
+      "kind": "junk_value_api",
+      "declaration": "UndirectedThreshold.count",
+      "api": ".ncard",
+      "snippet": "def count (k n : ℕ) : ℕ := (prefixes k n).ncard",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "shadows_library_name",
+      "declaration": "UndirectedThreshold.count",
+      "details": [
+        "Nat.count"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 96,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.entropy",
+      "snippet": "Real.logb 2 (3 / 2) / 63 ≤ h k) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 96,
+      "kind": "junk_value_api",
+      "declaration": "UndirectedThreshold.entropy",
+      "api": "Real.logb",
+      "snippet": "Real.logb 2 (3 / 2) / 63 ≤ h k) ∧",
+      "details": [
+        "Real.logb"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 97,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.entropy",
+      "snippet": "∀ ε : ℝ, 0 < ε → ∃ K : ℕ, ∀ k ≥ K, 5 / 36 - ε ≤ h k",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 86,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.growth",
+      "snippet": "beta (sites k) ^ ((n : ℝ) * bits k / block k) ≤ (count k n : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 51,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.mobile",
+      "snippet": "def mobile (k : ℕ) : ℕ := k - k / 3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 51,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.mobile",
+      "snippet": "def mobile (k : ℕ) : ℕ := k - k / 3",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 63,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.rate",
+      "snippet": "def rate (k n : ℕ) : ℝ := Real.logb 2 (count k n) / n",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 63,
+      "kind": "junk_value_api",
+      "declaration": "UndirectedThreshold.rate",
+      "api": "Real.logb",
+      "snippet": "def rate (k n : ℕ) : ℝ := Real.logb 2 (count k n) / n",
+      "details": [
+        "Real.logb"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 48,
+      "kind": "division_operator",
+      "declaration": "UndirectedThreshold.sites",
+      "snippet": "def sites (k : ℕ) : ℕ := (k - 4) / 6 - 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 48,
+      "kind": "nat_truncating_sub",
+      "declaration": "UndirectedThreshold.sites",
+      "snippet": "def sites (k : ℕ) : ℕ := (k - 4) / 6 - 2",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 8,
+    "exact_lean_claims": 8,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 8,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "UndirectedThreshold",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "UndirectedThreshold/Sanity.lean",
+  "source_files": 35,
+  "sources_sha256": "b563fcc539de9d9bcd4b903782ee914f86b4ca370a4cfcf404c65c52679eddd4",
+  "per_file_sha256": {
+    "UndirectedThreshold.lean": "14b75119800c33ba208e47b659249f809ba68361474eeb5178d2405fd0b8e654",
+    "UndirectedThreshold/Anchors.lean": "e7da8ab2ddf9b88c13e0b17462c1f3c35d91eefd2f0e58145237a25dbf909b2a",
+    "UndirectedThreshold/Binary.lean": "b1b15f196deb14b45fd04fd42448d03a281ab665446a10024f7e7998f7f8ec6d",
+    "UndirectedThreshold/Clocks.lean": "02a753e2a1ec66f5fcbf645e8a13b846b81d658f6aa86f04884cc7ada2778257",
+    "UndirectedThreshold/Combine.lean": "c219e1722ba3f900588f1ecb503c0bce2b9c779ea925991e86a20166b1217d52",
+    "UndirectedThreshold/Correct.lean": "20171365f6d628a2bfb44394e891eba481641cb6830923f649d260f3b37e362a",
+    "UndirectedThreshold/Cycles.lean": "5f1063ab62710c630f4c9632cf2553b4ccb3dac3fbcc5841fff6662c111f6aff",
+    "UndirectedThreshold/Defs.lean": "93cdbd777fa83205ebe1eef664d647f8445687c45917794fb0dd9de0b6ecd923",
+    "UndirectedThreshold/Encoder.lean": "730a664c90b6c0071c1521f38fd8b600768cff7ca64a932af044f090d514cd23",
+    "UndirectedThreshold/Entropy.lean": "289ea1746aa7c4d00c22e31a0f1e77e161b45da0dd08b8089cbf91dfd86024ed",
+    "UndirectedThreshold/Extensions.lean": "f0559f20f01277be19b1036b2e2c138338e9b4e5819445b62a9817706a469014",
+    "UndirectedThreshold/Finish.lean": "6de84dd991da1b36d39b7178956053ff3f7f495004ad6f13fb3ed40c2471417e",
+    "UndirectedThreshold/Finite.lean": "4933f3cefc934459a33534d494985e95b0621aa6289b029865ca5b24c5205f9b",
+    "UndirectedThreshold/Frequency.lean": "1ca51fb3ff5f809ff7d9167a3284ca34f22270a9e67fa7927b991af9315af9db",
+    "UndirectedThreshold/Gap.lean": "8077c2d3983cd6251c1db5a7e3885021efce87c2c549e3085ed709bb6b76bd95",
+    "UndirectedThreshold/Long.lean": "6a0b10dba51927e12659b0f041b5c743fa256ac3e6731807153313c5ec68e920",
+    "UndirectedThreshold/Lower.lean": "54a91f03aae52ec47120240aa3fc2499adece483d5d712633f5e812c8a5391fd",
+    "UndirectedThreshold/Masks.lean": "2980c7279f39a388913aec725269a8007a7077dc73b615341fd539883f80a280",
+    "UndirectedThreshold/Missing.lean": "aa12430a882b6e2254a2998798cb23faef6da2b125f4c0b3618cf921c535335d",
+    "UndirectedThreshold/Mobile.lean": "6d078bb8bb96288ea51945b8ebabe4ea77dc9faf51cc08e8642eda5e354a92e0",
+    "UndirectedThreshold/Phase.lean": "bc51dc1ea481374c05928f300a6684be3a7cca3bcd02c7fb61e3dcc63e98e651",
+    "UndirectedThreshold/Predecessor.lean": "f53e9d03328f105af6ad105c13301a512f3f649bc8e42397d2cb3ad782a9acf3",
+    "UndirectedThreshold/Prefix.lean": "b2e7b4bd315deb0fcfe861aaee78cabc048890c26dee880fdb0b249237afc97a",
+    "UndirectedThreshold/Readout.lean": "8d97a501bfeaa8d232ef6e8bff933a703e051714fc0ef9e4976a70618b904926",
+    "UndirectedThreshold/Reduce.lean": "4e42d90f2649fce795b41ea7c0e844e69bc37d9d4945ad6d5d537b5edeb3eeb8",
+    "UndirectedThreshold/Registers.lean": "a8aeee33af60cc4cf654591dec7233c483e01dff40f3f02a97dab20dec4f326c",
+    "UndirectedThreshold/Rows.lean": "d0716127a52cf93791b19170186f3022c1c4dd766444e4f997ead37059570bb2",
+    "UndirectedThreshold/Sanity.lean": "c9802115e75581795fcf24986a555a6729ec9aa49382ab042f48db8f2ab16432",
+    "UndirectedThreshold/Separation.lean": "0421e71731587d0c705d94e7911ac3e9ee8013891e49b3694ae739d95d780468",
+    "UndirectedThreshold/Shrink.lean": "16a8372ed3ca6c53ae65389b4fc6502b16b9e315157ce25edc348b4099c7b7ec",
+    "UndirectedThreshold/Skip.lean": "f3b23c71d18c80d2a577214329465438247985b2c20acb821d95a5d20862bc9d",
+    "UndirectedThreshold/Trail.lean": "38beecaeb998d34f0e9c470274ffdb00b16dc5d487ba93f7abf63768b2809da6",
+    "UndirectedThreshold/Transfer.lean": "0b40b95069ae648515f9810c334b2dbc76cb95b6e41a80bd7d530ae741545c7b",
+    "UndirectedThreshold/Verify.lean": "ea1e39e3f4b46b3bebcc79de9a8f793ab614966c0293cfad9a3ac0d369017b56",
+    "UndirectedThreshold/Windows.lean": "ef7286b0392377e4883e9391b9eb9836e3057866af555d54c03a4af396a8c694"
+  },
+  "inputs_sha256": {
+    "UndirectedThreshold/Verify.lean": "ea1e39e3f4b46b3bebcc79de9a8f793ab614966c0293cfad9a3ac0d369017b56",
+    "UndirectedThreshold.lean": "14b75119800c33ba208e47b659249f809ba68361474eeb5178d2405fd0b8e654",
+    "UndirectedThreshold/Anchors.lean": "e7da8ab2ddf9b88c13e0b17462c1f3c35d91eefd2f0e58145237a25dbf909b2a",
+    "UndirectedThreshold/Binary.lean": "b1b15f196deb14b45fd04fd42448d03a281ab665446a10024f7e7998f7f8ec6d",
+    "UndirectedThreshold/Clocks.lean": "02a753e2a1ec66f5fcbf645e8a13b846b81d658f6aa86f04884cc7ada2778257",
+    "UndirectedThreshold/Combine.lean": "c219e1722ba3f900588f1ecb503c0bce2b9c779ea925991e86a20166b1217d52",
+    "UndirectedThreshold/Correct.lean": "20171365f6d628a2bfb44394e891eba481641cb6830923f649d260f3b37e362a",
+    "UndirectedThreshold/Cycles.lean": "5f1063ab62710c630f4c9632cf2553b4ccb3dac3fbcc5841fff6662c111f6aff",
+    "UndirectedThreshold/Defs.lean": "93cdbd777fa83205ebe1eef664d647f8445687c45917794fb0dd9de0b6ecd923",
+    "UndirectedThreshold/Encoder.lean": "730a664c90b6c0071c1521f38fd8b600768cff7ca64a932af044f090d514cd23",
+    "UndirectedThreshold/Entropy.lean": "289ea1746aa7c4d00c22e31a0f1e77e161b45da0dd08b8089cbf91dfd86024ed",
+    "UndirectedThreshold/Extensions.lean": "f0559f20f01277be19b1036b2e2c138338e9b4e5819445b62a9817706a469014",
+    "UndirectedThreshold/Finish.lean": "6de84dd991da1b36d39b7178956053ff3f7f495004ad6f13fb3ed40c2471417e",
+    "UndirectedThreshold/Finite.lean": "4933f3cefc934459a33534d494985e95b0621aa6289b029865ca5b24c5205f9b",
+    "UndirectedThreshold/Frequency.lean": "1ca51fb3ff5f809ff7d9167a3284ca34f22270a9e67fa7927b991af9315af9db",
+    "UndirectedThreshold/Gap.lean": "8077c2d3983cd6251c1db5a7e3885021efce87c2c549e3085ed709bb6b76bd95",
+    "UndirectedThreshold/Long.lean": "6a0b10dba51927e12659b0f041b5c743fa256ac3e6731807153313c5ec68e920",
+    "UndirectedThreshold/Lower.lean": "54a91f03aae52ec47120240aa3fc2499adece483d5d712633f5e812c8a5391fd",
+    "UndirectedThreshold/Masks.lean": "2980c7279f39a388913aec725269a8007a7077dc73b615341fd539883f80a280",
+    "UndirectedThreshold/Missing.lean": "aa12430a882b6e2254a2998798cb23faef6da2b125f4c0b3618cf921c535335d",
+    "UndirectedThreshold/Mobile.lean": "6d078bb8bb96288ea51945b8ebabe4ea77dc9faf51cc08e8642eda5e354a92e0",
+    "UndirectedThreshold/Phase.lean": "bc51dc1ea481374c05928f300a6684be3a7cca3bcd02c7fb61e3dcc63e98e651",
+    "UndirectedThreshold/Predecessor.lean": "f53e9d03328f105af6ad105c13301a512f3f649bc8e42397d2cb3ad782a9acf3",
+    "UndirectedThreshold/Prefix.lean": "b2e7b4bd315deb0fcfe861aaee78cabc048890c26dee880fdb0b249237afc97a",
+    "UndirectedThreshold/Readout.lean": "8d97a501bfeaa8d232ef6e8bff933a703e051714fc0ef9e4976a70618b904926",
+    "UndirectedThreshold/Reduce.lean": "4e42d90f2649fce795b41ea7c0e844e69bc37d9d4945ad6d5d537b5edeb3eeb8",
+    "UndirectedThreshold/Registers.lean": "a8aeee33af60cc4cf654591dec7233c483e01dff40f3f02a97dab20dec4f326c",
+    "UndirectedThreshold/Rows.lean": "d0716127a52cf93791b19170186f3022c1c4dd766444e4f997ead37059570bb2",
+    "UndirectedThreshold/Separation.lean": "0421e71731587d0c705d94e7911ac3e9ee8013891e49b3694ae739d95d780468",
+    "UndirectedThreshold/Shrink.lean": "16a8372ed3ca6c53ae65389b4fc6502b16b9e315157ce25edc348b4099c7b7ec",
+    "UndirectedThreshold/Skip.lean": "f3b23c71d18c80d2a577214329465438247985b2c20acb821d95a5d20862bc9d",
+    "UndirectedThreshold/Trail.lean": "38beecaeb998d34f0e9c470274ffdb00b16dc5d487ba93f7abf63768b2809da6",
+    "UndirectedThreshold/Transfer.lean": "0b40b95069ae648515f9810c334b2dbc76cb95b6e41a80bd7d530ae741545c7b",
+    "UndirectedThreshold/Windows.lean": "ef7286b0392377e4883e9391b9eb9836e3057866af555d54c03a4af396a8c694",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c15e926eea3113cd6e562b59cbd8e53d9a8cfa0a005e245703538c14b66a6ba0"
+  },
+  "per_file_code_signatures": {
+    "UndirectedThreshold.lean": {
+      "code_sha256": "b623b116721341163fc7cec0961b83a30b7b1cef5e478c72b1150991537f3df1",
+      "code_lines": 2,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Anchors.lean": {
+      "code_sha256": "0cf53ea76893759c80947bdb108afb9b48303cc5ebea67cbebc0fcc1c29401ff",
+      "code_lines": 53,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Binary.lean": {
+      "code_sha256": "ae5c90d98465a0b7cf928abf829b0d4babb4eca71c37e0a3a211ae00a9e057b9",
+      "code_lines": 131,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Clocks.lean": {
+      "code_sha256": "c4d934fc7dc5c857f394d7cfc673f9cf3c1d838b6245a731a15e192c94a8d233",
+      "code_lines": 83,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Combine.lean": {
+      "code_sha256": "f05e63d44d028d1dc31e451ea8098951e0081bc18c6a7ff4ef2e5b8208acf77f",
+      "code_lines": 45,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Correct.lean": {
+      "code_sha256": "7e8c1728c20a094a7ff77415c893908faeea8a873eaab3716f53ecbd889acca3",
+      "code_lines": 61,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Cycles.lean": {
+      "code_sha256": "a44f9975e0bec6741f608087e88b30f815294e70add0877f10a8e2a971b5ee3f",
+      "code_lines": 78,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Defs.lean": {
+      "code_sha256": "d26816479d0fa07ef5bc2531f4e9dde74c5b2406edba7d8d4f0cda9023b992e0",
+      "code_lines": 34,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Encoder.lean": {
+      "code_sha256": "12213e3a273ce1511fbfc4ccf8ddb3b728f457ce67ca05106f4f472e1be7ed15",
+      "code_lines": 94,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Entropy.lean": {
+      "code_sha256": "8dc6d5b65af429200db4e9240f6a503da8ed14789c0417f2ecc3ed7c6f0a245d",
+      "code_lines": 152,
+      "doc_slots": [
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Extensions.lean": {
+      "code_sha256": "e34d7ed54dab6f41a340df9f179f464d1e44c621b9ef0a9aed4cdeef398e57ef",
+      "code_lines": 101,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Finish.lean": {
+      "code_sha256": "c969c07410e8303924802d3dab967f73d6ae9e7a840d876b6e5f9f8b19f0f3e2",
+      "code_lines": 46,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Finite.lean": {
+      "code_sha256": "8c3220f41c2980b5a9158d7adc65ccb8aeb758bbfe117f81ab65c099b3cc9a8a",
+      "code_lines": 113,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Frequency.lean": {
+      "code_sha256": "6ef8b2dcbededdd870b567ce02a58053f02d9ac87ec387b5c63fc2583c13be3d",
+      "code_lines": 171,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Gap.lean": {
+      "code_sha256": "5587f555bacdfa76d392736eab52c74b75478ad5502b509b7f7cb78e3d57e6b4",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Long.lean": {
+      "code_sha256": "7ac9960353d69d17fccc03c8cf6045361e9c2938bddab00953e125bb26d2d098",
+      "code_lines": 32,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Lower.lean": {
+      "code_sha256": "b3beaf5636b99b2bc2a8ad4a337cec4b60c9f9ce801f3dc279adbc322687c308",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Masks.lean": {
+      "code_sha256": "b269c255b6aba0710bb9f6ca658fdd7932341a50f93ec154b52865e0477f9af3",
+      "code_lines": 35,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Missing.lean": {
+      "code_sha256": "69ab508deab625b5771e6342dbd86fb05dcb66df74a7aaba75a32ad70f295de0",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          24,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Mobile.lean": {
+      "code_sha256": "0d3e451ce01c70de3a41a12c4c379c12d1b9729acc7700253a7433b43b12f1a9",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Phase.lean": {
+      "code_sha256": "6e484ff8bb090535f494138b6a3b8dff610f824eac375fb9a178174e471e40be",
+      "code_lines": 102,
+      "doc_slots": [
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Predecessor.lean": {
+      "code_sha256": "36a93f651db0590e9423d19e1c6fd02047e02327a63c92ea2049dee06a1ac1d5",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Prefix.lean": {
+      "code_sha256": "d623c8ae5cc35ddfb724ede1ad32b4a7d4df33874cd5ff18a9f31259cd088e95",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Readout.lean": {
+      "code_sha256": "6ddd1dbbade2c164b0d58b6ca2ab8ffd439cd361049991f8d29420356e991d4e",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Reduce.lean": {
+      "code_sha256": "63e82499194555ec0001380a49a4d5044a3c4a914471a0ce55a6386f131306e3",
+      "code_lines": 70,
+      "doc_slots": [
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Registers.lean": {
+      "code_sha256": "d2bc0aa7d63b564692b89313027e13ddc5335ac06bba3a99984415c348fd7b58",
+      "code_lines": 146,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Rows.lean": {
+      "code_sha256": "ba5fda37690dfae00e2df385e653b6cf91b632dd75e65b77734ccd623fc3236f",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Sanity.lean": {
+      "code_sha256": "5f61ded0967cb237bb517eb81bc5838540dc908741f902f3970e860aad595ef6",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Separation.lean": {
+      "code_sha256": "32b92d55164f531ca9fe9405f1a52afe54f607bfdbcfdf9c8e179f16b42d31b6",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Shrink.lean": {
+      "code_sha256": "d28aa0994640c28aba410970085b6f37d87e930e9359e0c3af449c5dd29296ca",
+      "code_lines": 49,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Skip.lean": {
+      "code_sha256": "5562d43c1b1424291dda440017f0f26e0a92383a0998b65046f87755ae8854c5",
+      "code_lines": 39,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Trail.lean": {
+      "code_sha256": "8d87b00acd44dde4f7e3f101b1ec657d6f09d124be3dd2fc9daa652d6c92633e",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Transfer.lean": {
+      "code_sha256": "36d232356307a5fdfe0e82adb1c3d437c5155cd13c2c45a1ec661f13164453dd",
+      "code_lines": 59,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Verify.lean": {
+      "code_sha256": "05aea183d5d1078652b1f3700d42ee5546c541d6955a41419a9e6d8498cba8b5",
+      "code_lines": 154,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Windows.lean": {
+      "code_sha256": "098d79fea8a739432b476b5482499af07f4aff0c1a4974a2fdf0b6b2720a1441",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c15e926eea3113cd6e562b59cbd8e53d9a8cfa0a005e245703538c14b66a6ba0",
+    "lakefile.toml": "73b3cedb7c06792caddc88de07def59b862206946b7cd525f62d032976be8f51"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "UndirectedThreshold.Sanity.threshold_no",
+      "UndirectedThreshold.Sanity.boundary",
+      "UndirectedThreshold.Sanity.arms_yes",
+      "UndirectedThreshold.Sanity.bits_no",
+      "UndirectedThreshold.Sanity.no_singleton",
+      "UndirectedThreshold.Sanity.rate_yes",
+      "UndirectedThreshold.Sanity.threshold_nonvacuous",
+      "UndirectedThreshold.Sanity.direct_no",
+      "UndirectedThreshold.Sanity.alpha_yes",
+      "UndirectedThreshold.Sanity.density_nonvacuous",
+      "UndirectedThreshold.Sanity.direct_yes",
+      "UndirectedThreshold.Sanity.beta_yes",
+      "UndirectedThreshold.Sanity.sites_yes",
+      "UndirectedThreshold.Sanity.reflected_no",
+      "UndirectedThreshold.Sanity.bits_yes",
+      "UndirectedThreshold.Sanity.lower_nonvacuous",
+      "UndirectedThreshold.Sanity.mobile_yes",
+      "UndirectedThreshold.Sanity.cycle_good",
+      "UndirectedThreshold.Sanity.growth_nonvacuous",
+      "UndirectedThreshold.Sanity.avoidable_yes",
+      "UndirectedThreshold.Sanity.alpha_no",
+      "UndirectedThreshold.Sanity.existence_nonvacuous",
+      "UndirectedThreshold.Sanity.good_no",
+      "UndirectedThreshold.Sanity.prefix_no",
+      "UndirectedThreshold.Sanity.mobile_no",
+      "UndirectedThreshold.Sanity.reflected_yes",
+      "UndirectedThreshold.Sanity.count_no",
+      "UndirectedThreshold.Sanity.block_yes",
+      "UndirectedThreshold.Sanity.rate_no",
+      "UndirectedThreshold.Sanity.threshold_yes",
+      "UndirectedThreshold.Sanity.count_yes",
+      "UndirectedThreshold.Sanity.upper_nonvacuous",
+      "UndirectedThreshold.Sanity.block_no",
+      "UndirectedThreshold.Sanity.arms_no",
+      "UndirectedThreshold.Sanity.prefix_yes",
+      "UndirectedThreshold.Sanity.avoidable_no",
+      "UndirectedThreshold.Sanity.sites_no",
+      "UndirectedThreshold.Sanity.beta_no"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 17,
+    "negative_tests": 15,
+    "errors": []
+  },
+  "declarations_verified": 152,
+  "axioms_stdout_sha256": "010fe4609defd2a588bf7180e45c038cb3db4077b53e816c411236d1365cf346",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "UndirectedThreshold.Row.edge.symm": "∀ {k r u v : Nat} {sw : Nat → Bool}, UndirectedThreshold.Row.edge k r sw u v → UndirectedThreshold.Row.edge k r sw v u",
+      "UndirectedThreshold.Control.Allowed.restrict": "∀ {a d n m : Nat} {b : Nat → Bool},   UndirectedThreshold.Control.Allowed a d n b → instLENat.le m n → UndirectedThreshold.Control.Allowed a d m b",
+      "UndirectedThreshold.Row.atCol_eq": "∀ (f : Nat → Nat) (j : Nat), Eq (UndirectedThreshold.Row.atCol f j) (f j)",
+      "UndirectedThreshold.density": "∀ (k : Nat),   instLENat.le 22 k →     And (instLENat.le (UndirectedThreshold.block k) (instHMul.hMul 63 (UndirectedThreshold.bits k)))       (Iff (Eq (UndirectedThreshold.block k) (instHMul.hMul 63 (UndirectedThreshold.bits k))) (Eq k 22))",
+      "UndirectedThreshold.suffix": "∀ {k : Nat} {w : Nat → Fin k},   UndirectedThreshold.Good w → ∀ (n : Nat), UndirectedThreshold.Good fun i => w (instHAdd.hAdd n i)",
+      "UndirectedThreshold.submultiplicative": "∀ (k n m : Nat),   instLENat.le (UndirectedThreshold.count k (instHAdd.hAdd n m))     (instHMul.hMul (UndirectedThreshold.count k n) (UndirectedThreshold.count k m))",
+      "UndirectedThreshold.above": "∀ {k : Nat},   instLENat.le 4 k →     ∀ {w : Nat → Fin k},       UndirectedThreshold.AtThreshold w →         ∀ {r : Real},           Real.instLT.lt (UndirectedThreshold.alpha k) r →             Real.instLE.le r 2 → Set.instMembership.mem (UndirectedThreshold.avoidable k) r",
+      "UndirectedThreshold.glb_of_word": "∀ {k : Nat},   instLENat.le 4 k →     ∀ {w : Nat → Fin k},       UndirectedThreshold.AtThreshold w →         (∀ (r : Real),             Set.instMembership.mem (UndirectedThreshold.avoidable k) r →               Real.instLE.le (UndirectedThreshold.alpha k) r) →           IsGLB (UndirectedThreshold.avoidable k) (UndirectedThreshold.alpha k)",
+      "UndirectedThreshold.density_error": "∀ (k : Nat),   instLENat.le 22 k →     instLENat.le (instHMul.hMul 5 (UndirectedThreshold.block k))       (instHAdd.hAdd (instHMul.hMul 36 (UndirectedThreshold.bits k)) (instHMul.hMul 382 (UndirectedThreshold.mobile k)))",
+      "UndirectedThreshold.density_lower": "∀ {k : Nat},   instLENat.le 22 k →     Real.instLE.le (instHSub.hSub (5 / 36) (instHDiv.hDiv 382 (instHMul.hMul 36 (instHSub.hSub k.cast 1))))       (instHDiv.hDiv (UndirectedThreshold.bits k).cast (UndirectedThreshold.block k).cast)",
+      "UndirectedThreshold.beta_limit": "Filter.Tendsto (fun k => UndirectedThreshold.beta (UndirectedThreshold.sites k)) Filter.atTop (nhds 2)",
+      "UndirectedThreshold.asymptotic_rate": "Filter.Tendsto   (fun k =>     instHMul.hMul (instHSub.hSub (5 / 36) (instHDiv.hDiv 382 (instHMul.hMul 36 (instHSub.hSub k.cast 1))))       (Real.logb 2 (UndirectedThreshold.beta (UndirectedThreshold.sites k))))   Filter.atTop (nhds (5 / 36))",
+      "UndirectedThreshold.positive_prefix": "∀ {k : Nat} (w : Nat → Fin k), UndirectedThreshold.Good w → ∀ (n : Nat), instLTNat.lt 0 (UndirectedThreshold.count k n)",
+      "UndirectedThreshold.rate_limit": "∀ {k : Nat} (w : Nat → Fin k),   UndirectedThreshold.Good w → Exists fun x => Filter.Tendsto (UndirectedThreshold.rate k) Filter.atTop (nhds x)",
+      "UndirectedThreshold.limit_lower": "∀ {k : Nat},   instLENat.le 22 k →     ∀ {x : Real},       Filter.Tendsto (UndirectedThreshold.rate k) Filter.atTop (nhds x) →         (∀ (n : Nat),             instLENat.le 1 n →               Real.instLE.le                 (instHPow.hPow (UndirectedThreshold.beta (UndirectedThreshold.sites k))                   (instHDiv.hDiv (instHMul.hMul n.cast (UndirectedThreshold.bits k).cast)                     (UndirectedThreshold.block k).cast))                 (UndirectedThreshold.count k n).cast) →           Real.instLE.le             (instHMul.hMul (instHDiv.hDiv (UndirectedThreshold.bits k).cast (UndirectedThreshold.block k).cast)               (Real.logb 2 (UndirectedThreshold.beta (UndirectedThreshold.sites k))))             x",
+      "UndirectedThreshold.word_of_growth": "∀ {k : Nat},   instLENat.le 22 k →     (∀ (n : Nat),         instLENat.le 1 n →           Real.instLE.le             (instHPow.hPow (UndirectedThreshold.beta (UndirectedThreshold.sites k))               (instHDiv.hDiv (instHMul.hMul n.cast (UndirectedThreshold.bits k).cast)                 (UndirectedThreshold.block k).cast))             (UndirectedThreshold.count k n).cast) →       Exists fun w => UndirectedThreshold.Good w",
+      "UndirectedThreshold.entropy_of_growth": "(∀ (k : Nat),     instLENat.le 22 k →       ∀ (n : Nat),         instLENat.le 1 n →           Real.instLE.le             (instHPow.hPow (UndirectedThreshold.beta (UndirectedThreshold.sites k))               (instHDiv.hDiv (instHMul.hMul n.cast (UndirectedThreshold.bits k).cast)                 (UndirectedThreshold.block k).cast))             (UndirectedThreshold.count k n).cast) →   Exists fun h =>     And       (∀ (k : Nat),         GE.ge k 22 →           And (Filter.Tendsto (UndirectedThreshold.rate k) Filter.atTop (nhds (h k)))             (Real.instLE.le (instHDiv.hDiv (Real.logb 2 (3 / 2)) 63) (h k)))       (∀ (ε : Real),         Real.instLT.lt 0 ε → Exists fun K => ∀ (k : Nat), GE.ge k K → Real.instLE.le (instHSub.hSub (5 / 36) ε) (h k))",
+      "UndirectedThreshold.Control.rejected_bound": "∀ (a d n t : Nat),   instLTNat.lt 0 a →     instLENat.le a d →       instLENat.le 1 t →         instLENat.le (UndirectedThreshold.Control.rejected a d n t).ncard           (ite (instLENat.le (instHMul.hMul a t) n)             (UndirectedThreshold.Control.N a d (instHSub.hSub n (instHMul.hMul a t))) 0)",
+      "UndirectedThreshold.Control.recurrence": "∀ (a d n : Nat),   instLTNat.lt 0 a →     instLENat.le a d →       instLENat.le (instHMul.hMul 2 (UndirectedThreshold.Control.N a d n))         (instHAdd.hAdd (UndirectedThreshold.Control.N a d (instHAdd.hAdd n 1))           (UndirectedThreshold.Control.charge a d (instHAdd.hAdd n 1) (instHAdd.hAdd n 1)))",
+      "UndirectedThreshold.Control.charge_bound": "∀ {a d : Nat} {b δ : Real},   instLENat.le 1 a →     Real.instLE.le 1 b →       Real.instLE.le 0 δ →         Eq (instHAdd.hAdd b δ) 2 →           Real.instLE.le 2 (instHMul.hMul δ (instHPow.hPow b a)) →             ∀ (T n : Nat),               (∀ (j : Nat),                   instLTNat.lt j n →                     Real.instLE.le (instHMul.hMul b (UndirectedThreshold.Control.N a d j).cast)                       (UndirectedThreshold.Control.N a d (instHAdd.hAdd j 1)).cast) →                 Real.instLE.le (UndirectedThreshold.Control.charge a d (instHAdd.hAdd n 1) T).cast                   (instHMul.hMul δ (UndirectedThreshold.Control.N a d n).cast)",
+      "UndirectedThreshold.Control.step_bound": "∀ (m d : Nat),   instLENat.le 1 m →     instLENat.le (instHMul.hMul 4 m) d →       ∀ (n : Nat),         Real.instLE.le           (instHMul.hMul (UndirectedThreshold.beta m) (UndirectedThreshold.Control.N (instHMul.hMul 4 m) d n).cast)           (UndirectedThreshold.Control.N (instHMul.hMul 4 m) d (instHAdd.hAdd n 1)).cast",
+      "UndirectedThreshold.Control.finite_growth": "∀ (m d : Nat),   instLENat.le 1 m →     instLENat.le (instHMul.hMul 4 m) d →       ∀ (n : Nat),         Real.instLE.le (instHPow.hPow (UndirectedThreshold.beta m) n)           (UndirectedThreshold.Control.N (instHMul.hMul 4 m) d n).cast",
+      "UndirectedThreshold.Control.compact_extension": "∀ {a d b : Nat} {x : Fin b → Bool},   (∀ (n : Nat),       Exists fun w =>         And (UndirectedThreshold.Control.Allowed a d n w) (Eq x (UndirectedThreshold.Control.truncate w))) →     Set.instMembership.mem (UndirectedThreshold.Control.extendible a d b) x",
+      "UndirectedThreshold.Control.eventual_extension": "∀ (a d b : Nat),   Exists fun n =>     ∀ (w : Nat → Bool),       UndirectedThreshold.Control.Allowed a d n w →         Set.instMembership.mem (UndirectedThreshold.Control.extendible a d b) (UndirectedThreshold.Control.truncate w)",
+      "UndirectedThreshold.Control.split_bound": "∀ (a d b : Nat),   Exists fun n =>     instLENat.le (UndirectedThreshold.Control.N a d (instHAdd.hAdd b n))       (instHMul.hMul (UndirectedThreshold.Control.extendible a d b).ncard (UndirectedThreshold.Control.N a d n))",
+      "UndirectedThreshold.Control.infinite_growth": "∀ (m d b : Nat),   instLENat.le 1 m →     instLENat.le (instHMul.hMul 4 m) d →       Real.instLE.le (instHPow.hPow (UndirectedThreshold.beta m) b)         (UndirectedThreshold.Control.extendible (instHMul.hMul 4 m) d b).ncard.cast",
+      "UndirectedThreshold.count_multiple": "∀ (k n b : Nat),   instLENat.le 1 b →     instLENat.le (UndirectedThreshold.count k (instHMul.hMul n b)) (instHPow.hPow (UndirectedThreshold.count k n) b)",
+      "UndirectedThreshold.injection_bound": "∀ {k a d b n : Nat} (f : (Nat → Bool) → Nat → Fin k),   (∀ (x : Nat → Bool), UndirectedThreshold.Control.infinite a d x → UndirectedThreshold.Good (f x)) →     (∀ (x y : Nat → Bool),         (∀ (i : Nat), instLTNat.lt i n → Eq (f x i) (f y i)) → ∀ (j : Nat), instLTNat.lt j b → Eq (x j) (y j)) →       instLENat.le (UndirectedThreshold.Control.extendible a d b).ncard (UndirectedThreshold.count k n)",
+      "UndirectedThreshold.growth_of_encoding": "∀ (k n : Nat),   instLENat.le 22 k →     ∀ (f : (Nat → Bool) → Nat → Fin k),       (∀ (x : Nat → Bool),           UndirectedThreshold.Control.infinite (instHMul.hMul 4 (UndirectedThreshold.sites k))               (instHMul.hMul 20 (UndirectedThreshold.bits k)) x →             UndirectedThreshold.Good (f x)) →         (∀ (x y : Nat → Bool),             (∀ (i : Nat), instLTNat.lt i (instHMul.hMul n (UndirectedThreshold.block k)) → Eq (f x i) (f y i)) →               ∀ (j : Nat), instLTNat.lt j (instHMul.hMul n (UndirectedThreshold.bits k)) → Eq (x j) (y j)) →           Real.instLE.le             (instHPow.hPow (UndirectedThreshold.beta (UndirectedThreshold.sites k))               (instHDiv.hDiv (instHMul.hMul n.cast (UndirectedThreshold.bits k).cast)                 (UndirectedThreshold.block k).cast))             (UndirectedThreshold.count k n).cast",
+      "UndirectedThreshold.clock_window": "∀ (k i : Nat),   instLENat.le 22 k →     Exists fun u =>       And (instLTNat.lt u (UndirectedThreshold.mobile k))         (Or (Eq (instHMod.hMod (instHAdd.hAdd i u) (instHSub.hSub k 1)) 4)           (Eq (instHMod.hMod (instHAdd.hAdd i u) (instHSub.hSub k 1)) (UndirectedThreshold.clockFive k)))",
+      "UndirectedThreshold.column_window": "∀ (L i j : Nat), instLTNat.lt j L → Exists fun u => And (instLTNat.lt u L) (Eq (instHMod.hMod (instHAdd.hAdd i u) L) j)",
+      "UndirectedThreshold.clock_divides": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (w : Nat → Fin k),       (∀ (j d : Nat),           Eq (instHMod.hMod j (instHSub.hSub k 1)) 4 →             Eq (w j) (w (instHAdd.hAdd j (instHMul.hMul d (UndirectedThreshold.block k)))) → Nat.instDvd.dvd 4 d) →         (∀ (j d : Nat),             Eq (instHMod.hMod j (instHSub.hSub k 1)) (UndirectedThreshold.clockFive k) →               Eq (w j) (w (instHAdd.hAdd j (instHMul.hMul d (UndirectedThreshold.block k)))) → Nat.instDvd.dvd 5 d) →           ∀ (i d a : Nat),             instLTNat.lt 0 d →               instLTNat.lt (instHMul.hMul d (UndirectedThreshold.block k)) (instHMul.hMul (instHSub.hSub k 2) a) →                 UndirectedThreshold.Direct w i (instHAdd.hAdd i (instHMul.hMul d (UndirectedThreshold.block k))) a →                   Nat.instDvd.dvd 20 d",
+      "UndirectedThreshold.data_window": "∀ {k a t : Nat},   instLENat.le 22 k →     instLENat.le 1 t →       instLTNat.lt (instHMul.hMul (instHMul.hMul 20 t) (UndirectedThreshold.block k))           (instHMul.hMul (instHSub.hSub k 2) a) →         instLTNat.lt (instHAdd.hAdd (instHSub.hSub k 1) (instHMul.hMul (instHMul.hMul 12 t) (instHSub.hSub k 1))) a",
+      "UndirectedThreshold.fixed_window": "∀ (k i : Nat),   instLENat.le 22 k →     Exists fun u =>       And (instLTNat.lt u 6) (UndirectedThreshold.stationary k (instHMod.hMod (instHAdd.hAdd i u) (instHSub.hSub k 1)))",
+      "UndirectedThreshold.no_reflection": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (w : Nat → Fin k),       (∀ (i j : Nat),           UndirectedThreshold.stationary k (instHMod.hMod i (instHSub.hSub k 1)) →             Eq (w i) (w j) → (instHSub.hSub k 1).ModEq i j) →         ∀ (i j a : Nat), instLENat.le 12 a → Not (UndirectedThreshold.Reflected w i j a)",
+      "UndirectedThreshold.same_column": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (w : Nat → Fin k),       (∀ (i j : Nat),           UndirectedThreshold.stationary k (instHMod.hMod i (instHSub.hSub k 1)) →             Eq (w i) (w j) → (instHSub.hSub k 1).ModEq i j) →         ∀ (i p a : Nat),           instLENat.le 6 a →             UndirectedThreshold.Direct w i (instHAdd.hAdd i p) a → Nat.instDvd.dvd (instHSub.hSub k 1) p",
+      "UndirectedThreshold.select_read": "∀ (reads : Nat → Bool) (i n q : Nat),   instLENat.le (UndirectedThreshold.tally reads i) q →     instLTNat.lt q (UndirectedThreshold.tally reads n) →       Exists fun j =>         And (instLENat.le i j)           (And (instLTNat.lt j n) (And (Eq (reads j) Bool.true) (Eq (UndirectedThreshold.tally reads j) q)))",
+      "UndirectedThreshold.shifted_tally": "∀ {reads : Nat → Bool} {B F : Nat},   (∀ (i : Nat),       Eq (UndirectedThreshold.tally reads (instHAdd.hAdd i B)) (instHAdd.hAdd (UndirectedThreshold.tally reads i) F)) →     ∀ (i d : Nat),       Eq (UndirectedThreshold.tally reads (instHAdd.hAdd i (instHMul.hMul d B)))         (instHAdd.hAdd (UndirectedThreshold.tally reads i) (instHMul.hMul d F))",
+      "UndirectedThreshold.recover_prefix": "∀ {k : Nat} (reads : Nat → Bool) (init : Nat → Fin k) (f : (Nat → Bool) → Nat → Fin k),   (∀ (i : Nat),       Eq (UndirectedThreshold.tally reads (instHAdd.hAdd i (UndirectedThreshold.block k)))         (instHAdd.hAdd (UndirectedThreshold.tally reads i) (UndirectedThreshold.bits k))) →     (∀ (x : Nat → Bool) (j : Nat),         Eq (reads j) Bool.true →           Eq (x (UndirectedThreshold.tally reads j)) (UndirectedThreshold.changed init (f x) j)) →       ∀ (n : Nat) (x y : Nat → Bool),         (∀ (i : Nat), instLTNat.lt i (instHMul.hMul n (UndirectedThreshold.block k)) → Eq (f x i) (f y i)) →           ∀ (q : Nat), instLTNat.lt q (instHMul.hMul n (UndirectedThreshold.bits k)) → Eq (x q) (y q)",
+      "UndirectedThreshold.exclude_long": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (reads : Nat → Bool) (init : Nat → Fin k) (x : Nat → Bool) (w : Nat → Fin k),       UndirectedThreshold.Control.infinite (instHMul.hMul 4 (UndirectedThreshold.sites k))           (instHMul.hMul 20 (UndirectedThreshold.bits k)) x →         (∀ (i : Nat),             Eq (UndirectedThreshold.tally reads (instHAdd.hAdd i (UndirectedThreshold.block k)))               (instHAdd.hAdd (UndirectedThreshold.tally reads i) (UndirectedThreshold.bits k))) →           (∀ (j t : Nat),               instLENat.le 1 t →                 instLENat.le                   (instHAdd.hAdd (UndirectedThreshold.tally reads j)                     (instHMul.hMul (instHMul.hMul 4 (UndirectedThreshold.sites k)) t))                   (UndirectedThreshold.tally reads                     (instHAdd.hAdd j (instHMul.hMul (instHMul.hMul 12 t) (instHSub.hSub k 1))))) →             (∀ (j : Nat),                 Eq (reads j) Bool.true →                   Eq (x (UndirectedThreshold.tally reads j)) (UndirectedThreshold.changed init w j)) →               ∀ (i t a : Nat),                 instLENat.le 1 t →                   UndirectedThreshold.Direct w i                       (instHAdd.hAdd i (instHMul.hMul (instHMul.hMul 20 t) (UndirectedThreshold.block k))) a →                     instLENat.le (instHMul.hMul (instHSub.hSub k 2) a)                       (instHMul.hMul (instHMul.hMul 20 t) (UndirectedThreshold.block k))",
+      "UndirectedThreshold.synchronized": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (w : Nat → Fin k),       (∀ (i j : Nat),           UndirectedThreshold.stationary k (instHMod.hMod i (instHSub.hSub k 1)) →             Eq (w i) (w j) → (instHSub.hSub k 1).ModEq i j) →         (∀ (i : Nat),             Exists fun u =>               And (instLTNat.lt u 12)                 (∀ (r : Nat),                   Eq (w (instHAdd.hAdd i u))                       (w (instHAdd.hAdd (instHAdd.hAdd i u) (instHMul.hMul r (instHSub.hSub k 1)))) →                     Nat.instDvd.dvd (UndirectedThreshold.mobile k) r)) →           ∀ (i p a : Nat),             instLENat.le 12 a →               UndirectedThreshold.Direct w i (instHAdd.hAdd i p) a → Nat.instDvd.dvd (UndirectedThreshold.block k) p",
+      "UndirectedThreshold.long_of_registers": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (reads : Nat → Bool) (init : Nat → Fin k) (x : Nat → Bool) (w : Nat → Fin k),       UndirectedThreshold.Control.infinite (instHMul.hMul 4 (UndirectedThreshold.sites k))           (instHMul.hMul 20 (UndirectedThreshold.bits k)) x →         (∀ (i j : Nat),             UndirectedThreshold.stationary k (instHMod.hMod i (instHSub.hSub k 1)) →               Eq (w i) (w j) → (instHSub.hSub k 1).ModEq i j) →           (∀ (i : Nat),               Exists fun u =>                 And (instLTNat.lt u 12)                   (∀ (r : Nat),                     Eq (w (instHAdd.hAdd i u))                         (w (instHAdd.hAdd (instHAdd.hAdd i u) (instHMul.hMul r (instHSub.hSub k 1)))) →                       Nat.instDvd.dvd (UndirectedThreshold.mobile k) r)) →             (∀ (j d : Nat),                 Eq (instHMod.hMod j (instHSub.hSub k 1)) 4 →                   Eq (w j) (w (instHAdd.hAdd j (instHMul.hMul d (UndirectedThreshold.block k)))) →                     Nat.instDvd.dvd 4 d) →               (∀ (j d : Nat),                   Eq (instHMod.hMod j (instHSub.hSub k 1)) (UndirectedThreshold.clockFive k) →                     Eq (w j) (w (instHAdd.hAdd j (instHMul.hMul d (UndirectedThreshold.block k)))) →                       Nat.instDvd.dvd 5 d) →                 (∀ (i : Nat),                     Eq (UndirectedThreshold.tally reads (instHAdd.hAdd i (UndirectedThreshold.block k)))                       (instHAdd.hAdd (UndirectedThreshold.tally reads i) (UndirectedThreshold.bits k))) →                   (∀ (j t : Nat),                       instLENat.le 1 t →                         instLENat.le                           (instHAdd.hAdd (UndirectedThreshold.tally reads j)                             (instHMul.hMul (instHMul.hMul 4 (UndirectedThreshold.sites k)) t))                           (UndirectedThreshold.tally reads                             (instHAdd.hAdd j (instHMul.hMul (instHMul.hMul 12 t) (instHSub.hSub k 1))))) →                     (∀ (j : Nat),                         Eq (reads j) Bool.true →                           Eq (x (UndirectedThreshold.tally reads j)) (UndirectedThreshold.changed init w j)) →                       ∀ (i p a : Nat),                         instLENat.le 12 a →                           UndirectedThreshold.Arms w i p a → instLENat.le (instHMul.hMul (instHSub.hSub k 2) a) p",
+      "UndirectedThreshold.Row.z_lt": "∀ {k : Nat},   instLENat.le 22 k → ∀ (r j : Nat), instLTNat.lt (UndirectedThreshold.Row.z k r j) (UndirectedThreshold.mobile k)",
+      "UndirectedThreshold.Row.addr_lt": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j : Nat), instLTNat.lt j (instHSub.hSub k 1) → instLTNat.lt (UndirectedThreshold.Row.addr k r j) k",
+      "UndirectedThreshold.Row.paired": "∀ {k j : Nat},   instLENat.le 22 k →     UndirectedThreshold.Row.site k j →       ∀ (r : Nat),         And (instLTNat.lt (instHAdd.hAdd j 2) (instHSub.hSub k 1))           (And             (Eq (UndirectedThreshold.Row.addr k r j) (instHAdd.hAdd (UndirectedThreshold.mobile k) (instHDiv.hDiv j 3)))             (And               (Eq (UndirectedThreshold.Row.addr k r (instHAdd.hAdd j 2))                 (UndirectedThreshold.Row.z k r (instHAdd.hAdd j 2)))               (instLTNat.lt (UndirectedThreshold.Row.base k (instHAdd.hAdd j 2)) (UndirectedThreshold.mobile k))))",
+      "UndirectedThreshold.Row.unique_partner": "∀ {k j l : Nat},   instLENat.le 22 k →     UndirectedThreshold.Row.site k j →       UndirectedThreshold.Row.site k l →         ∀ (r : Nat),           Eq (UndirectedThreshold.Row.z k r (instHAdd.hAdd j 2)) (UndirectedThreshold.Row.z k r (instHAdd.hAdd l 2)) →             Eq j l",
+      "UndirectedThreshold.Row.edge.unique": "∀ {k r u v y : Nat} {sw : Nat → Bool},   instLENat.le 22 k → UndirectedThreshold.Row.edge k r sw u v → UndirectedThreshold.Row.edge k r sw u y → Eq v y",
+      "UndirectedThreshold.Row.exchanged": "∀ {k r u v : Nat} {sw : Nat → Bool},   instLENat.le 22 k → UndirectedThreshold.Row.edge k r sw u v → Eq (UndirectedThreshold.Row.exchange k r sw u) v",
+      "UndirectedThreshold.Row.exchange_twice": "∀ {k : Nat},   instLENat.le 22 k → ∀ (r : Nat) (sw : Nat → Bool), Function.Involutive (UndirectedThreshold.Row.exchange k r sw)",
+      "UndirectedThreshold.Row.exchange_lt": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r : Nat) (sw : Nat → Bool) (u : Nat),       instLTNat.lt u k → instLTNat.lt (UndirectedThreshold.Row.exchange k r sw u) k",
+      "UndirectedThreshold.Row.distinct": "∀ {k : Nat},   instLENat.le 22 k → ∀ (sw : Nat → Nat → Bool) (r : Nat), Function.Injective (UndirectedThreshold.Row.state k sw r)",
+      "UndirectedThreshold.Row.state_lt": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (sw : Nat → Nat → Bool) (r u : Nat), instLTNat.lt u k → instLTNat.lt (UndirectedThreshold.Row.state k sw r u) k",
+      "UndirectedThreshold.Row.stays": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (sw : Nat → Nat → Bool) (u : Nat),       (∀ (r v : Nat), Not (UndirectedThreshold.Row.edge k r (sw r) u v)) →         ∀ (r : Nat), Eq (UndirectedThreshold.Row.state k sw r u) u",
+      "UndirectedThreshold.Row.fixed": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i j : Nat),   UndirectedThreshold.stationary k (instHMod.hMod i (instHSub.hSub k 1)) →     Eq (UndirectedThreshold.Row.printed hk sw i) (UndirectedThreshold.Row.printed hk sw j) →       (instHSub.hSub k 1).ModEq i j",
+      "UndirectedThreshold.Row.reversal_free": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i j a : Nat),   instLENat.le 12 a → Not (UndirectedThreshold.Reflected (UndirectedThreshold.Row.printed hk sw) i j a)",
+      "UndirectedThreshold.Row.idle": "∀ {k j r : Nat},   instLENat.le 22 k →     UndirectedThreshold.Row.site k j →       ∀ (sw : Nat → Bool),         Eq (sw j) Bool.false →           Eq             (UndirectedThreshold.Row.exchange k r sw (instHAdd.hAdd (UndirectedThreshold.mobile k) (instHDiv.hDiv j 3)))             (instHAdd.hAdd (UndirectedThreshold.mobile k) (instHDiv.hDiv j 3))",
+      "UndirectedThreshold.Row.swap_test": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (sw : Nat → Nat → Bool) (r j : Nat),       UndirectedThreshold.Row.site k j →         Eq (sw r j)           (instDecidableNot.decide             (Ne               (UndirectedThreshold.Row.state k sw (instHAdd.hAdd r 1)                 (instHAdd.hAdd (UndirectedThreshold.mobile k) (instHDiv.hDiv j 3)))               (UndirectedThreshold.Row.state k sw r                 (instHAdd.hAdd (UndirectedThreshold.mobile k) (instHDiv.hDiv j 3)))))",
+      "UndirectedThreshold.Row.previous": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i : Nat),   UndirectedThreshold.Row.site k (instHMod.hMod i (instHSub.hSub k 1)) →     Eq       (ite (instLTNat.lt i (instHSub.hSub k 1)) (UndirectedThreshold.Row.initial hk i)           (UndirectedThreshold.Row.printed hk sw (instHSub.hSub i (instHSub.hSub k 1)))).val       (UndirectedThreshold.Row.state k sw (instHDiv.hDiv i (instHSub.hSub k 1))         (instHAdd.hAdd (UndirectedThreshold.mobile k) (instHDiv.hDiv (instHMod.hMod i (instHSub.hSub k 1)) 3)))",
+      "UndirectedThreshold.Row.recovery": "∀ {k : Nat} (hk : instLENat.le 22 k) (x : Nat → Bool) (i : Nat),   Eq (UndirectedThreshold.Row.reads k i) Bool.true →     Eq (x (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) i))       (UndirectedThreshold.changed (UndirectedThreshold.Row.initial hk) (UndirectedThreshold.Row.encode hk x) i)",
+      "UndirectedThreshold.Row.mobile_fixed": "∀ {k v : Nat},   instLENat.le 22 k →     instLTNat.lt v (UndirectedThreshold.mobile k) →       UndirectedThreshold.Row.reserved (UndirectedThreshold.mobile k) v →         ∀ (x : Nat → Bool) (r : Nat), Eq (UndirectedThreshold.Row.state k (UndirectedThreshold.Row.swaps k x) r v) v",
+      "UndirectedThreshold.Row.read_period": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (i : Nat),       Eq (UndirectedThreshold.Row.reads k (instHAdd.hAdd i (UndirectedThreshold.block k)))         (UndirectedThreshold.Row.reads k i)",
+      "UndirectedThreshold.Row.block_shift": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (i : Nat),       Eq (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) (instHAdd.hAdd i (UndirectedThreshold.block k)))         (instHAdd.hAdd (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) i)           (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) (UndirectedThreshold.block k)))",
+      "UndirectedThreshold.Row.tally_sum": "∀ (s : Nat → Bool) (i n : Nat),   Eq (UndirectedThreshold.tally s (instHAdd.hAdd i n))     (instHAdd.hAdd (UndirectedThreshold.tally s i)       ((Finset.range n).sum fun j => UndirectedThreshold.Row.flag (Eq (s (instHAdd.hAdd i j)) Bool.true)))",
+      "UndirectedThreshold.Row.rows_sum": "∀ (s : Nat → Bool) (L R : Nat),   Eq (UndirectedThreshold.tally s (instHMul.hMul R L))     ((Finset.range R).sum fun r =>       (Finset.range L).sum fun j =>         UndirectedThreshold.Row.flag (Eq (s (instHAdd.hAdd (instHMul.hMul r L) j)) Bool.true))",
+      "UndirectedThreshold.Row.sum_flag": "∀ (P : Nat → Prop) [inst : DecidablePred P] (n : Nat),   Eq ((Finset.range n).sum fun j => UndirectedThreshold.Row.flag (P j)) (Finset.filter P (Finset.range n)).card",
+      "UndirectedThreshold.Row.reserve_count": "∀ (c : Nat),   instLENat.le 15 c →     Eq ((Finset.range c).sum fun v => UndirectedThreshold.Row.flag (UndirectedThreshold.Row.reserved c v))       (instHDiv.hDiv (instHAdd.hAdd c 5) 6)",
+      "UndirectedThreshold.Row.clock_count": "∀ (c : Nat),   instLENat.le 15 c →     Eq       ((Finset.range c).sum fun v =>         UndirectedThreshold.Row.flag (Or (UndirectedThreshold.Row.four v) (UndirectedThreshold.Row.five v)))       7",
+      "UndirectedThreshold.Row.free_count": "∀ {k : Nat},   instLENat.le 22 k →     Eq       ((Finset.range (UndirectedThreshold.mobile k)).sum fun v =>         UndirectedThreshold.Row.flag (UndirectedThreshold.Row.free k v))       (instHSub.hSub         (instHSub.hSub (UndirectedThreshold.mobile k)           (instHDiv.hDiv (instHAdd.hAdd (UndirectedThreshold.mobile k) 5) 6))         7)",
+      "UndirectedThreshold.Row.site_count": "∀ {k : Nat},   instLENat.le 22 k →     Eq       ((Finset.range (instHSub.hSub k 1)).sum fun j =>         UndirectedThreshold.Row.flag (UndirectedThreshold.Row.dataSite k j))       (UndirectedThreshold.sites k)",
+      "UndirectedThreshold.Row.residue_sum": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (j : Nat) (g : Nat → Nat),       Eq ((Finset.range (UndirectedThreshold.mobile k)).sum fun r => g (UndirectedThreshold.Row.z k r j))         ((Finset.range (UndirectedThreshold.mobile k)).sum fun v => g v)",
+      "UndirectedThreshold.Row.read_at": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j : Nat),       instLTNat.lt j (instHSub.hSub k 1) →         Iff (Eq (UndirectedThreshold.Row.reads k (instHAdd.hAdd (instHMul.hMul r (instHSub.hSub k 1)) j)) Bool.true)           (And (UndirectedThreshold.Row.dataSite k j)             (UndirectedThreshold.Row.free k (UndirectedThreshold.Row.z k r (instHAdd.hAdd j 2))))",
+      "UndirectedThreshold.Row.block_count": "∀ {k : Nat},   instLENat.le 22 k →     Eq (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) (UndirectedThreshold.block k))       (UndirectedThreshold.bits k)",
+      "UndirectedThreshold.Row.exact_period": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (i : Nat),       Eq (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) (instHAdd.hAdd i (UndirectedThreshold.block k)))         (instHAdd.hAdd (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) i) (UndirectedThreshold.bits k))",
+      "UndirectedThreshold.Row.prefix_recovery": "∀ {k : Nat} (hk : instLENat.le 22 k) (n : Nat) (x y : Nat → Bool),   (∀ (i : Nat),       instLTNat.lt i (instHMul.hMul n (UndirectedThreshold.block k)) →         Eq (UndirectedThreshold.Row.encode hk x i) (UndirectedThreshold.Row.encode hk y i)) →     ∀ (q : Nat), instLTNat.lt q (instHMul.hMul n (UndirectedThreshold.bits k)) → Eq (x q) (y q)",
+      "UndirectedThreshold.Row.z_add": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j : Nat),       (UndirectedThreshold.mobile k).ModEq (instHAdd.hAdd (UndirectedThreshold.Row.z k r j) r)         (UndirectedThreshold.Row.base k j)",
+      "UndirectedThreshold.Row.shifted_residue": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j d : Nat),       (UndirectedThreshold.mobile k).ModEq (instHAdd.hAdd (UndirectedThreshold.Row.z k (instHAdd.hAdd r d) j) d)         (UndirectedThreshold.Row.z k r j)",
+      "UndirectedThreshold.Row.free_triple": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j : Nat),       Exists fun d =>         And (instLTNat.lt d 3) (UndirectedThreshold.Row.free k (UndirectedThreshold.Row.z k (instHAdd.hAdd r d) j))",
+      "UndirectedThreshold.Row.hit_site": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (i j : Nat),       instLTNat.lt j (instHSub.hSub k 1) →         UndirectedThreshold.Row.dataSite k j →           Exists fun v =>             And (instLTNat.lt v (instHMul.hMul 3 (instHSub.hSub k 1)))               (And (Eq (instHMod.hMod (instHAdd.hAdd i v) (instHSub.hSub k 1)) j)                 (Eq (UndirectedThreshold.Row.reads k (instHAdd.hAdd i v)) Bool.true))",
+      "UndirectedThreshold.Row.three_rows": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (i : Nat),       instLENat.le         (instHAdd.hAdd (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) i) (UndirectedThreshold.sites k))         (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k)           (instHAdd.hAdd i (instHMul.hMul 3 (instHSub.hSub k 1))))",
+      "UndirectedThreshold.Row.dense": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (i t : Nat),       instLENat.le 1 t →         instLENat.le           (instHAdd.hAdd (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k) i)             (instHMul.hMul (instHMul.hMul 4 (UndirectedThreshold.sites k)) t))           (UndirectedThreshold.tally (UndirectedThreshold.Row.reads k)             (instHAdd.hAdd i (instHMul.hMul (instHMul.hMul 12 t) (instHSub.hSub k 1))))",
+      "UndirectedThreshold.Row.pair_base": "∀ (k t : Nat),   And (Ne (instHMod.hMod (UndirectedThreshold.Row.pairColumn t) 3) 1)     (Eq (UndirectedThreshold.Row.base k (UndirectedThreshold.Row.pairColumn t)) t)",
+      "UndirectedThreshold.Row.placement": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (h v : Nat),       instLTNat.lt h (instHSub.hSub k 1) →         instLTNat.lt v 6 →           Exists fun e =>             Exists fun j =>               And (instLTNat.lt j (instHSub.hSub k 1))                 (And (instLENat.le h (instHAdd.hAdd (instHMul.hMul e (instHSub.hSub k 1)) j))                   (And (instLTNat.lt (instHAdd.hAdd (instHMul.hMul e (instHSub.hSub k 1)) j) (instHAdd.hAdd h 12))                     (And (Ne (instHMod.hMod j 3) 1)                       ((UndirectedThreshold.mobile k).ModEq (UndirectedThreshold.Row.base k j)                         (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 (instHDiv.hDiv h 3)) v) e)))))",
+      "UndirectedThreshold.Row.six_hit": "∀ (c b : Nat),   instLENat.le 15 c →     Exists fun v => And (instLTNat.lt v 6) (UndirectedThreshold.Row.reserved c (instHMod.hMod (instHAdd.hAdd b v) c))",
+      "UndirectedThreshold.Row.mobile_window": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (i : Nat),       Exists fun u =>         And (instLTNat.lt u 12)           (And (Ne (instHMod.hMod (instHMod.hMod (instHAdd.hAdd i u) (instHSub.hSub k 1)) 3) 1)             (UndirectedThreshold.Row.reserved (UndirectedThreshold.mobile k)               (UndirectedThreshold.Row.z k (instHDiv.hDiv (instHAdd.hAdd i u) (instHSub.hSub k 1))                 (instHMod.hMod (instHAdd.hAdd i u) (instHSub.hSub k 1)))))",
+      "UndirectedThreshold.Row.anchor": "∀ {k : Nat} (hk : instLENat.le 22 k) (x : Nat → Bool) (i : Nat),   Exists fun u =>     And (instLTNat.lt u 12)       (∀ (d : Nat),         Eq (UndirectedThreshold.Row.encode hk x (instHAdd.hAdd i u))             (UndirectedThreshold.Row.encode hk x               (instHAdd.hAdd (instHAdd.hAdd i u) (instHMul.hMul d (instHSub.hSub k 1)))) →           Nat.instDvd.dvd (UndirectedThreshold.mobile k) d)",
+      "UndirectedThreshold.Row.phase_period": "∀ {k j m : Nat},   instLENat.le 22 k →     ∀ (P : Nat → Prop),       Eq ((Finset.range (UndirectedThreshold.mobile k)).sum fun v => UndirectedThreshold.Row.flag (P v)) m →         ∀ (r : Nat),           Eq (UndirectedThreshold.Row.phase k j P (instHAdd.hAdd r (UndirectedThreshold.mobile k)))             (instHAdd.hAdd (UndirectedThreshold.Row.phase k j P r) m)",
+      "UndirectedThreshold.Row.z_inj": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (j r t : Nat),       Eq (UndirectedThreshold.Row.z k r j) (UndirectedThreshold.Row.z k t j) → (UndirectedThreshold.mobile k).ModEq r t",
+      "UndirectedThreshold.Row.phase_invariant": "∀ {k j m : Nat},   instLENat.le 22 k →     UndirectedThreshold.Row.site k j →       ∀ (P : Nat → Prop),         Eq ((Finset.range (UndirectedThreshold.mobile k)).sum fun v => UndirectedThreshold.Row.flag (P v)) m →           ∀ (sw : Nat → Nat → Bool),             (∀ (r : Nat), Iff (Eq (sw r j) Bool.true) (P (UndirectedThreshold.Row.z k r (instHAdd.hAdd j 2)))) →               (∀ (r l : Nat),                   UndirectedThreshold.Row.site k l →                     Eq (sw r l) Bool.true → P (UndirectedThreshold.Row.z k r (instHAdd.hAdd l 2)) → Eq l j) →                 Exists fun color =>                   ∀ (r : Nat),                     (instHAdd.hAdd m 1).ModEq                       (color                         (UndirectedThreshold.Row.state k sw r                           (instHAdd.hAdd (UndirectedThreshold.mobile k) (instHDiv.hDiv j 3))))                       (UndirectedThreshold.Row.phase k j P r)",
+      "UndirectedThreshold.Row.clock_return": "∀ {k j m : Nat} (hk : instLENat.le 22 k),   UndirectedThreshold.Row.site k j →     ∀ (P : Nat → Prop),       Eq ((Finset.range (UndirectedThreshold.mobile k)).sum fun v => UndirectedThreshold.Row.flag (P v)) m →         ∀ (sw : Nat → Nat → Bool),           (∀ (r : Nat), Iff (Eq (sw r j) Bool.true) (P (UndirectedThreshold.Row.z k r (instHAdd.hAdd j 2)))) →             (∀ (r l : Nat),                 UndirectedThreshold.Row.site k l →                   Eq (sw r l) Bool.true → P (UndirectedThreshold.Row.z k r (instHAdd.hAdd l 2)) → Eq l j) →               ∀ (i d : Nat),                 Eq (instHMod.hMod i (instHSub.hSub k 1)) j →                   Eq (UndirectedThreshold.Row.printed hk sw i)                       (UndirectedThreshold.Row.printed hk sw                         (instHAdd.hAdd i (instHMul.hMul d (UndirectedThreshold.block k)))) →                     Nat.instDvd.dvd (instHAdd.hAdd m 1) d",
+      "UndirectedThreshold.Row.clock_sites": "∀ {k : Nat},   instLENat.le 22 k →     And (UndirectedThreshold.Row.site k 4)       (And (UndirectedThreshold.Row.site k (UndirectedThreshold.clockFive k)) (Ne (UndirectedThreshold.clockFive k) 4))",
+      "UndirectedThreshold.Row.only_clock": "∀ {k : Nat} (x : Nat → Bool) (r l : Nat),   Eq (UndirectedThreshold.Row.swaps k x r l) Bool.true →     And (UndirectedThreshold.Row.four (UndirectedThreshold.Row.z k r (instHAdd.hAdd l 2)) → Eq l 4)       (UndirectedThreshold.Row.five (UndirectedThreshold.Row.z k r (instHAdd.hAdd l 2)) →         Eq l (UndirectedThreshold.clockFive k))",
+      "UndirectedThreshold.Row.return_four": "∀ {k : Nat} (hk : instLENat.le 22 k) (x : Nat → Bool) (i d : Nat),   Eq (instHMod.hMod i (instHSub.hSub k 1)) 4 →     Eq (UndirectedThreshold.Row.encode hk x i)         (UndirectedThreshold.Row.encode hk x (instHAdd.hAdd i (instHMul.hMul d (UndirectedThreshold.block k)))) →       Nat.instDvd.dvd 4 d",
+      "UndirectedThreshold.Row.return_five": "∀ {k : Nat} (hk : instLENat.le 22 k) (x : Nat → Bool) (i d : Nat),   Eq (instHMod.hMod i (instHSub.hSub k 1)) (UndirectedThreshold.clockFive k) →     Eq (UndirectedThreshold.Row.encode hk x i)         (UndirectedThreshold.Row.encode hk x (instHAdd.hAdd i (instHMul.hMul d (UndirectedThreshold.block k)))) →       Nat.instDvd.dvd 5 d",
+      "UndirectedThreshold.Row.long_bound": "∀ {k : Nat} (hk : instLENat.le 22 k) (x : Nat → Bool),   UndirectedThreshold.Control.infinite (instHMul.hMul 4 (UndirectedThreshold.sites k))       (instHMul.hMul 20 (UndirectedThreshold.bits k)) x →     ∀ (i p a : Nat),       instLENat.le 12 a →         UndirectedThreshold.Arms (UndirectedThreshold.Row.encode hk x) i p a →           instLENat.le (instHMul.hMul (instHSub.hSub k 2) a) p",
+      "UndirectedThreshold.Row.good_of_short": "∀ {k : Nat} (hk : instLENat.le 22 k) (x : Nat → Bool),   UndirectedThreshold.Control.infinite (instHMul.hMul 4 (UndirectedThreshold.sites k))       (instHMul.hMul 20 (UndirectedThreshold.bits k)) x →     (∀ (i p a : Nat),         instLENat.le a 11 →           UndirectedThreshold.Arms (UndirectedThreshold.Row.encode hk x) i p a →             instLENat.le (instHMul.hMul (instHSub.hSub k 2) a) p) →       UndirectedThreshold.Good (UndirectedThreshold.Row.encode hk x)",
+      "UndirectedThreshold.Row.growth_of_short": "∀ (k n : Nat) (hk : instLENat.le 22 k),   (∀ (x : Nat → Bool) (i p a : Nat),       instLENat.le a 11 →         UndirectedThreshold.Arms (UndirectedThreshold.Row.encode hk x) i p a →           instLENat.le (instHMul.hMul (instHSub.hSub k 2) a) p) →     Real.instLE.le       (instHPow.hPow (UndirectedThreshold.beta (UndirectedThreshold.sites k))         (instHDiv.hDiv (instHMul.hMul n.cast (UndirectedThreshold.bits k).cast) (UndirectedThreshold.block k).cast))       (UndirectedThreshold.count k n).cast",
+      "UndirectedThreshold.Row.gap_range": "∀ {k j g : Nat},   instLENat.le 22 k →     UndirectedThreshold.Row.gap k j g → And (instLENat.le (instHSub.hSub k 2) g) (instLENat.le g (instHAdd.hAdd k 3))",
+      "UndirectedThreshold.Row.base_lt": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (j : Nat),       instLTNat.lt j (instHSub.hSub k 1) →         instLTNat.lt (UndirectedThreshold.Row.base k j) (UndirectedThreshold.mobile k)",
+      "UndirectedThreshold.Row.base_eq": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r l j : Nat),       instLTNat.lt l (instHSub.hSub k 1) →         instLTNat.lt j (instHSub.hSub k 1) →           Eq (UndirectedThreshold.Row.z k r l) (UndirectedThreshold.Row.z k r j) →             Eq (UndirectedThreshold.Row.base k l) (UndirectedThreshold.Row.base k j)",
+      "UndirectedThreshold.Row.same_row": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r l j : Nat),       instLTNat.lt l j →         instLTNat.lt j (instHSub.hSub k 1) →           Eq (UndirectedThreshold.Row.addr k r l) (UndirectedThreshold.Row.addr k r j) →             And (Eq l 0) (And (Eq j (instHSub.hSub k 2)) (Eq (instHMod.hMod j 3) 2))",
+      "UndirectedThreshold.Row.previous_base": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r l j : Nat),       instLTNat.lt l (instHSub.hSub k 1) →         instLTNat.lt j (instHSub.hSub k 1) →           Eq (UndirectedThreshold.Row.z k r l) (UndirectedThreshold.Row.z k (instHAdd.hAdd r 1) j) →             Or (Eq (instHAdd.hAdd (UndirectedThreshold.Row.base k l) 1) (UndirectedThreshold.Row.base k j))               (And (Eq (instHAdd.hAdd (UndirectedThreshold.Row.base k l) 1) (UndirectedThreshold.mobile k))                 (Eq (UndirectedThreshold.Row.base k j) 0))",
+      "UndirectedThreshold.Row.previous_gap": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r l j : Nat) (sw : Nat → Bool),       instLTNat.lt l (instHSub.hSub k 1) →         instLTNat.lt j (instHSub.hSub k 1) →           Eq (UndirectedThreshold.Row.addr k r l)               (UndirectedThreshold.Row.exchange k (instHAdd.hAdd r 1) sw                 (UndirectedThreshold.Row.addr k (instHAdd.hAdd r 1) j)) →             (∀ (t : Nat),                 instLTNat.lt l t →                   instLTNat.lt t (instHSub.hSub k 1) →                     Ne (UndirectedThreshold.Row.addr k r l) (UndirectedThreshold.Row.addr k r t)) →               UndirectedThreshold.Row.gap k j (instHSub.hSub (instHAdd.hAdd (instHSub.hSub k 1) j) l)",
+      "UndirectedThreshold.Row.separated": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i n : Nat),   instLTNat.lt i n →     Eq (UndirectedThreshold.Row.printed hk sw i) (UndirectedThreshold.Row.printed hk sw n) →       instLENat.le (instHAdd.hAdd i (instHSub.hSub k 2)) n",
+      "UndirectedThreshold.Row.single_arm": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i p : Nat),   UndirectedThreshold.Arms (UndirectedThreshold.Row.printed hk sw) i p 1 →     instLENat.le (instHMul.hMul (instHSub.hSub k 2) 1) p",
+      "UndirectedThreshold.Row.z_match": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r l j d : Nat),       (UndirectedThreshold.mobile k).ModEq (instHAdd.hAdd (UndirectedThreshold.Row.base k l) d)           (UndirectedThreshold.Row.base k j) →         Eq (UndirectedThreshold.Row.z k r l) (UndirectedThreshold.Row.z k (instHAdd.hAdd r d) j)",
+      "UndirectedThreshold.Row.behind": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j : Nat),       instLTNat.lt j (instHSub.hSub k 1) →         instLENat.le 6 j →           Eq (instHMod.hMod j 3) 0 →             Eq (UndirectedThreshold.Row.addr k r (instHSub.hSub j 4))               (UndirectedThreshold.Row.z k (instHAdd.hAdd r 1) j)",
+      "UndirectedThreshold.Row.missing": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j : Nat),       instLTNat.lt j (instHSub.hSub k 1) →         ∀ (sw : Nat → Nat → Bool),           (∀ (l : Nat),               instLTNat.lt l (instHSub.hSub k 1) →                 Ne (UndirectedThreshold.Row.addr k r l)                   (UndirectedThreshold.Row.exchange k (instHAdd.hAdd r 1) (sw (instHAdd.hAdd r 1))                     (UndirectedThreshold.Row.addr k (instHAdd.hAdd r 1) j))) →             Not (And (Eq j (instHSub.hSub k 2)) (Eq (instHMod.hMod j 3) 2)) →               And (Or (Eq j 0) (And (Eq j 3) (Eq (instHMod.hMod k 3) 1)))                 (And                   (Eq                     (UndirectedThreshold.Row.exchange k (instHAdd.hAdd r 1) (sw (instHAdd.hAdd r 1))                       (UndirectedThreshold.Row.addr k (instHAdd.hAdd r 1) j))                     (UndirectedThreshold.Row.z k (instHAdd.hAdd r 1) j))                   (Eq (UndirectedThreshold.Row.exchange k r (sw r) (UndirectedThreshold.Row.z k (instHAdd.hAdd r 1) j))                     (UndirectedThreshold.Row.z k (instHAdd.hAdd r 1) j)))",
+      "UndirectedThreshold.Row.previous_two": "∀ {k : Nat},   instLENat.le 22 k →     ∀ (r j : Nat),       Or (Eq j 0) (And (Eq j 3) (Eq (instHMod.hMod k 3) 1)) →         Exists fun l =>           And (instLTNat.lt l (instHSub.hSub k 1))             (And (Eq (UndirectedThreshold.Row.addr k r l) (UndirectedThreshold.Row.z k (instHAdd.hAdd r 2) j))               (UndirectedThreshold.Row.gap k j                 (instHSub.hSub (instHAdd.hAdd (instHMul.hMul 2 (instHSub.hSub k 1)) j) l)))",
+      "UndirectedThreshold.Row.printed_at": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (r j : Nat),   instLTNat.lt j (instHSub.hSub k 1) →     Eq (UndirectedThreshold.Row.printed hk sw (instHAdd.hAdd (instHMul.hMul r (instHSub.hSub k 1)) j)).val       (UndirectedThreshold.Row.state k sw (instHAdd.hAdd r 1) (UndirectedThreshold.Row.addr k r j))",
+      "UndirectedThreshold.Row.predecessor": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i n : Nat),   instLTNat.lt i n →     Eq (UndirectedThreshold.Row.printed hk sw i) (UndirectedThreshold.Row.printed hk sw n) →       (∀ (t : Nat),           instLTNat.lt i t →             instLTNat.lt t n → Ne (UndirectedThreshold.Row.printed hk sw t) (UndirectedThreshold.Row.printed hk sw n)) →         UndirectedThreshold.Row.gap k (instHMod.hMod n (instHSub.hSub k 1)) (instHSub.hSub n i)",
+      "UndirectedThreshold.Row.rows": "Eq (UndirectedThreshold.Row.allBelow 99 fun i => UndirectedThreshold.Row.clearRow (instHAdd.hAdd 22 i)) Bool.true",
+      "UndirectedThreshold.Row.Trail.bit": "∀ {k j m b : Nat},   UndirectedThreshold.Row.Trail k j m b →     ∀ {t : Nat}, instLENat.le b t → Eq ((UndirectedThreshold.Row.paths k t j).testBit m) Bool.true",
+      "UndirectedThreshold.Row.finite_exclusion": "∀ {k : Nat}, instLENat.le 22 k → instLENat.le k 120 → Not (UndirectedThreshold.Row.Obstruction k)",
+      "UndirectedThreshold.Row.decrease": "∀ {k : Nat},   instLENat.le 121 k → UndirectedThreshold.Row.Obstruction k → UndirectedThreshold.Row.Obstruction (instHSub.hSub k 6)",
+      "UndirectedThreshold.Row.obstruction_of_match": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i p a : Nat),   instLENat.le a 11 →     UndirectedThreshold.Arms (UndirectedThreshold.Row.printed hk sw) i p a →       instLTNat.lt p (instHMul.hMul (instHSub.hSub k 2) a) → UndirectedThreshold.Row.Obstruction k",
+      "UndirectedThreshold.Row.no_obstruction": "∀ (k : Nat), instLENat.le 22 k → Not (UndirectedThreshold.Row.Obstruction k)",
+      "UndirectedThreshold.Row.short_bound": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (i p a : Nat),   instLENat.le a 11 →     UndirectedThreshold.Arms (UndirectedThreshold.Row.printed hk sw) i p a →       instLENat.le (instHMul.hMul (instHSub.hSub k 2) a) p",
+      "UndirectedThreshold.growth": "∀ (k n : Nat),   instLENat.le 22 k →     instLENat.le 1 n →       Real.instLE.le         (instHPow.hPow (UndirectedThreshold.beta (UndirectedThreshold.sites k))           (instHDiv.hDiv (instHMul.hMul n.cast (UndirectedThreshold.bits k).cast) (UndirectedThreshold.block k).cast))         (UndirectedThreshold.count k n).cast",
+      "UndirectedThreshold.existence": "∀ (k : Nat), instLENat.le 22 k → Exists fun w => UndirectedThreshold.Good w",
+      "UndirectedThreshold.entropy": "Exists fun h =>   And     (∀ (k : Nat),       GE.ge k 22 →         And (Filter.Tendsto (UndirectedThreshold.rate k) Filter.atTop (nhds (h k)))           (Real.instLE.le (instHDiv.hDiv (Real.logb 2 (3 / 2)) 63) (h k)))     (∀ (ε : Real),       Real.instLT.lt 0 ε → Exists fun K => ∀ (k : Nat), GE.ge k K → Real.instLE.le (instHSub.hSub (5 / 36) ε) (h k))",
+      "UndirectedThreshold.upper": "∀ (k : Nat),   instLENat.le 22 k →     ∀ (r : Real),       Real.instLT.lt (UndirectedThreshold.alpha k) r →         Real.instLE.le r 2 → Set.instMembership.mem (UndirectedThreshold.avoidable k) r",
+      "UndirectedThreshold.threshold": "∀ (k : Nat),   instLENat.le 4 k →     (instLENat.le k 21 → Exists fun w => UndirectedThreshold.AtThreshold w) →       IsGLB (UndirectedThreshold.avoidable k) (UndirectedThreshold.alpha k)",
+      "UndirectedThreshold.Control.Allowed.shift": "∀ {a d b n : Nat} {w : Nat → Bool},   UndirectedThreshold.Control.Allowed a d (instHAdd.hAdd b n) w →     UndirectedThreshold.Control.Allowed a d n fun i => w (instHAdd.hAdd b i)",
+      "UndirectedThreshold.Control.charge_step": "∀ (a d n T : Nat),   instLENat.le a n →     Eq (UndirectedThreshold.Control.charge a d n (instHAdd.hAdd T 1))       (instHAdd.hAdd (UndirectedThreshold.Control.charge a d (instHSub.hSub n a) T)         (UndirectedThreshold.Control.N a d (instHSub.hSub n a)))",
+      "UndirectedThreshold.Control.charge_zero": "∀ (a d n T : Nat), instLTNat.lt n a → Eq (UndirectedThreshold.Control.charge a d n T) 0",
+      "UndirectedThreshold.Control.cover": "∀ (a d n T : Nat),   instLTNat.lt 0 a →     instLENat.le a d →       instLENat.le         (Set.ofPred fun x =>             Exists fun t =>               And (instLTNat.lt t T)                 (Set.instMembership.mem (UndirectedThreshold.Control.rejected a d n (instHAdd.hAdd t 1)) x)).ncard         (UndirectedThreshold.Control.charge a d n T)",
+      "UndirectedThreshold.Control.discount": "∀ (m : Nat),   instLENat.le 1 m →     Real.instLE.le 2       (instHMul.hMul (instHPow.hPow (1 / 2) m) (instHPow.hPow (UndirectedThreshold.beta m) (instHMul.hMul 4 m)))",
+      "UndirectedThreshold.Control.extend_injective": "∀ {n : Nat}, Function.Injective UndirectedThreshold.Control.extend",
+      "UndirectedThreshold.Control.iterate_bound": "∀ {b : Real},   Real.instLE.le 0 b →     ∀ {f : Nat → Real} {n : Nat},       (∀ (j : Nat), instLTNat.lt j n → Real.instLE.le (instHMul.hMul b (f j)) (f (instHAdd.hAdd j 1))) →         ∀ (i l : Nat),           instLENat.le (instHAdd.hAdd i l) n →             Real.instLE.le (instHMul.hMul (instHPow.hPow b l) (f i)) (f (instHAdd.hAdd i l))",
+      "UndirectedThreshold.Control.mem_words": "∀ {a d n : Nat} {x : Fin n → Bool},   Iff (Set.instMembership.mem (UndirectedThreshold.Control.words a d n) x)     (UndirectedThreshold.Control.Allowed a d n (UndirectedThreshold.Control.readBit x))",
+      "UndirectedThreshold.Control.read_truncate": "∀ {n i : Nat} (b : Nat → Bool),   instLTNat.lt i n → Eq (UndirectedThreshold.Control.readBit (UndirectedThreshold.Control.truncate b) i) (b i)",
+      "UndirectedThreshold.Control.truncate_read": "∀ {n : Nat} (x : Fin n → Bool), Eq (UndirectedThreshold.Control.truncate (UndirectedThreshold.Control.readBit x)) x",
+      "UndirectedThreshold.Control.truncation_iff": "∀ {a d n : Nat} {w : Nat → Bool},   Iff (Set.instMembership.mem (UndirectedThreshold.Control.words a d n) (UndirectedThreshold.Control.truncate w))     (UndirectedThreshold.Control.Allowed a d n w)",
+      "UndirectedThreshold.Row.Trail.bounds": "∀ {k j m b : Nat},   UndirectedThreshold.Row.Trail k j m b →     instLENat.le 22 k →       And (instLENat.le (instHMul.hMul (instHSub.hSub k 2) b) m)         (instLENat.le m (instHAdd.hAdd (instHMul.hMul (instHSub.hSub k 2) b) (instHMul.hMul 5 b)))",
+      "UndirectedThreshold.Row.below_of_all": "∀ {n : Nat} {f : Nat → Bool},   Eq (UndirectedThreshold.Row.allBelow n f) Bool.true → ∀ {i : Nat}, instLTNat.lt i n → Eq (f i) Bool.true",
+      "UndirectedThreshold.Row.checked_window": "∀ {k j n : Nat},   instLENat.le 22 k →     instLENat.le k 120 →       instLTNat.lt j (instHSub.hSub k 1) → instLENat.le n 10 → Eq (UndirectedThreshold.Row.emptyWindow k j n) Bool.true",
+      "UndirectedThreshold.Row.choose_cut": "∀ {k j : Nat},   instLENat.le 121 k →     instLTNat.lt j (instHSub.hSub k 1) →       Exists fun c =>         And (instLENat.le 4 c) (And (instLENat.le (instHAdd.hAdd c 17) k) (UndirectedThreshold.Row.Safe k c j 44 21))",
+      "UndirectedThreshold.Row.less_three_mod": "∀ (x L : Nat),   instLTNat.lt x (instHMul.hMul 3 L) →     Eq (instHMod.hMod x L)       (ite (instLTNat.lt x L) x         (ite (instLTNat.lt x (instHMul.hMul 2 L)) (instHSub.hSub x L) (instHSub.hSub x (instHMul.hMul 2 L))))",
+      "UndirectedThreshold.Row.less_two_mod": "∀ (x L : Nat),   instLTNat.lt x (instHMul.hMul 2 L) → Eq (instHMod.hMod x L) (ite (instLTNat.lt x L) x (instHSub.hSub x L))",
+      "UndirectedThreshold.Row.overlap_bit": "∀ {k j n e d : Nat},   instLTNat.lt j (instHSub.hSub k 1) →     (∀ (u : Nat),         instLENat.le u n →           Exists fun b =>             And (instLENat.le b 11)               (UndirectedThreshold.Row.Trail k (instHMod.hMod (instHAdd.hAdd j u) (instHSub.hSub k 1))                 (instHAdd.hAdd (instHMul.hMul e u) d) b)) →       Eq ((UndirectedThreshold.Row.overlap k j e n).testBit d) Bool.true",
+      "UndirectedThreshold.Row.paths_succ": "∀ (k t j : Nat),   Eq (UndirectedThreshold.Row.paths k (instHAdd.hAdd t 1) j)     (instHOrOfOrOp.hOr       (instHOrOfOrOp.hOr 1         (instHShiftLeftOfShiftLeft.hShiftLeft           (UndirectedThreshold.Row.paths k t             (UndirectedThreshold.Row.backCol k j (UndirectedThreshold.Row.ordinary k j)))           (UndirectedThreshold.Row.ordinary k j)))       (ite (Eq (UndirectedThreshold.Row.pair k j) Bool.true)         (instHShiftLeftOfShiftLeft.hShiftLeft           (UndirectedThreshold.Row.paths k t (UndirectedThreshold.Row.backCol k j (instHAdd.hAdd k 1)))           (instHAdd.hAdd k 1))         0))",
+      "UndirectedThreshold.Row.safe_move": "∀ {k c j l r x y l' r' : Nat},   instLENat.le 121 k →     instLENat.le 4 c →       instLENat.le (instHAdd.hAdd c 17) k →         UndirectedThreshold.Row.Safe k c j l r →           instLENat.le (instHAdd.hAdd (instHAdd.hAdd j (instHSub.hSub k 1)) l') (instHAdd.hAdd x l) →             instLENat.le (instHAdd.hAdd x r') (instHAdd.hAdd (instHAdd.hAdd j (instHSub.hSub k 1)) r) →               Eq (instHAdd.hAdd (instHAdd.hAdd y j) 6) (instHAdd.hAdd x (UndirectedThreshold.Row.trim c j)) →                 instLENat.le l 44 →                   instLENat.le r 21 →                     And (UndirectedThreshold.Row.Safe k c (instHMod.hMod x (instHSub.hSub k 1)) l' r')                       (Eq (UndirectedThreshold.Row.trim c (instHMod.hMod x (instHSub.hSub k 1)))                         (instHMod.hMod y (instHSub.hSub (instHSub.hSub k 6) 1)))",
+      "UndirectedThreshold.Row.same_steps": "∀ {k j j' d b b' u e : Nat},   instLENat.le 121 k →     UndirectedThreshold.Row.Trail k j d b →       UndirectedThreshold.Row.Trail k j' (instHAdd.hAdd (instHMul.hMul e u) d) b' →         instLENat.le b 11 → instLENat.le b' 11 → Or (Eq e 0) (Eq e 2) → instLENat.le u 10 → Eq b' b",
+      "UndirectedThreshold.Row.trail_of_match": "∀ {k : Nat} (hk : instLENat.le 22 k) (sw : Nat → Nat → Bool) (n i : Nat),   instLENat.le i n →     Eq (UndirectedThreshold.Row.printed hk sw i) (UndirectedThreshold.Row.printed hk sw n) →       Exists fun b => UndirectedThreshold.Row.Trail k (instHMod.hMod n (instHSub.hSub k 1)) (instHSub.hSub n i) b",
+      "UndirectedThreshold.Row.trim_gap": "∀ {k c j g l r : Nat},   instLENat.le 121 k →     instLENat.le 4 c →       instLENat.le (instHAdd.hAdd c 17) k →         UndirectedThreshold.Row.Safe k c j l r →           UndirectedThreshold.Row.gap k j g →             UndirectedThreshold.Row.gap (instHSub.hSub k 6) (UndirectedThreshold.Row.trim c j) (instHSub.hSub g 6)",
+      "UndirectedThreshold.Row.trim_trail": "∀ {k c j m b : Nat},   instLENat.le 121 k →     instLENat.le 4 c →       instLENat.le (instHAdd.hAdd c 17) k →         UndirectedThreshold.Row.Trail k j m b →           instLENat.le b 11 →             UndirectedThreshold.Row.Safe k c j (instHMul.hMul 4 b) b →               UndirectedThreshold.Row.Trail (instHSub.hSub k 6) (UndirectedThreshold.Row.trim c j)                 (instHSub.hSub m (instHMul.hMul 6 b)) b",
+      "UndirectedThreshold.beta_lower": "∀ {m : Nat}, instLENat.le 1 m → Real.instLE.le (3 / 2) (UndirectedThreshold.beta m)",
+      "UndirectedThreshold.block_pos": "∀ {k : Nat}, instLENat.le 22 k → instLTNat.lt 0 (UndirectedThreshold.block k)",
+      "UndirectedThreshold.sites_pos": "∀ {k : Nat}, instLENat.le 22 k → instLENat.le 1 (UndirectedThreshold.sites k)",
+      "UndirectedThreshold.missing_unique": "∀ {k : Nat} (w : Nat → Fin k) (i : Nat) (x y : Fin k),   (∀ (a b : Nat), instLTNat.lt a b → instLENat.le b (instHAdd.hAdd a (instHSub.hSub k 2)) → Ne (w a) (w b)) →     (∀ (t : Nat), instLTNat.lt i t → instLTNat.lt t (instHAdd.hAdd i k) → Ne x (w t)) →       (∀ (t : Nat), instLTNat.lt i t → instLTNat.lt t (instHAdd.hAdd i k) → Ne y (w t)) → Eq x y",
+      "UndirectedThreshold.short_repeat": "∀ {k : Nat},   instLENat.le 4 k →     ∀ (w : Nat → Fin k),       Exists fun i =>         Exists fun p =>           Exists fun a => And (UndirectedThreshold.Arms w i p a) (instLENat.le p (instHMul.hMul (instHSub.hSub k 2) a))",
+      "UndirectedThreshold.lower": "∀ (k : Nat),   instLENat.le 4 k →     ∀ (r : Real),       Set.instMembership.mem (UndirectedThreshold.avoidable k) r → Real.instLE.le (UndirectedThreshold.alpha k) r"
+    },
+    "verify_axiom_queries_count": 152,
+    "trusted_definition_surface": [
+      "UndirectedThreshold.Arms (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.AtThreshold (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.Control.Allowed (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Control.N (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Control.charge (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Control.extend (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Control.extendible (UndirectedThreshold.Extensions)",
+      "UndirectedThreshold.Control.infinite (UndirectedThreshold.Extensions)",
+      "UndirectedThreshold.Control.readBit (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Control.rejected (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Control.truncate (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Control.words (UndirectedThreshold.Binary)",
+      "UndirectedThreshold.Direct (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.Good (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.Reflected (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.Row.Obstruction (UndirectedThreshold.Trail)",
+      "UndirectedThreshold.Row.Safe (UndirectedThreshold.Shrink)",
+      "UndirectedThreshold.Row.Trail (UndirectedThreshold.Trail)",
+      "UndirectedThreshold.Row.addr (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.allBelow (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.atCol (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.backCol (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.base (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.clearRow (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.data (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.dataSite (UndirectedThreshold.Frequency)",
+      "UndirectedThreshold.Row.edge (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.emptyWindow (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.encode (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.exchange (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.five (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.flag (UndirectedThreshold.Frequency)",
+      "UndirectedThreshold.Row.floorGap (UndirectedThreshold.Trail)",
+      "UndirectedThreshold.Row.four (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.free (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.gap (UndirectedThreshold.Gap)",
+      "UndirectedThreshold.Row.initial (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.initial._proof_3 (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.ordinary (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.overlap (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.pair (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.pairColumn (UndirectedThreshold.Mobile)",
+      "UndirectedThreshold.Row.paths (UndirectedThreshold.Masks)",
+      "UndirectedThreshold.Row.phase (UndirectedThreshold.Phase)",
+      "UndirectedThreshold.Row.printed (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.printed._proof_3 (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.reads (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.reserved (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.site (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.state (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.state._f (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.state.match_1 (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.Row.swaps (UndirectedThreshold.Encoder)",
+      "UndirectedThreshold.Row.trim (UndirectedThreshold.Shrink)",
+      "UndirectedThreshold.Row.z (UndirectedThreshold.Registers)",
+      "UndirectedThreshold.alpha (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.avoidable (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.beta (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.beta._proof_1 (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.bits (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.block (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.changed (UndirectedThreshold.Readout)",
+      "UndirectedThreshold.clockFive (UndirectedThreshold.Clocks)",
+      "UndirectedThreshold.count (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.mobile (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.prefixes (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.rate (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.sites (UndirectedThreshold.Defs)",
+      "UndirectedThreshold.stationary (UndirectedThreshold.Anchors)",
+      "UndirectedThreshold.tally (UndirectedThreshold.Readout)",
+      "UndirectedThreshold.tally._f (UndirectedThreshold.Readout)",
+      "UndirectedThreshold.tally.match_1 (UndirectedThreshold.Readout)"
+    ],
+    "custom_definition_count": 72,
+    "spec_comparator_checked": 23,
+    "spec_comparator_theorems_checked": 8,
+    "spec_comparator_definitions_checked": 15,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "UndirectedThreshold.density": "∀ (k : ℕ), 22 ≤ k → UndirectedThreshold.block k ≤ 63 * UndirectedThreshold.bits k ∧ (UndirectedThreshold.block k = 63 * UndirectedThreshold.bits k ↔ k = 22)",
+      "UndirectedThreshold.submultiplicative": "∀ (k n m : ℕ), UndirectedThreshold.count k (n + m) ≤ UndirectedThreshold.count k n * UndirectedThreshold.count k m",
+      "UndirectedThreshold.growth": "∀ (k n : ℕ), 22 ≤ k → 1 ≤ n → UndirectedThreshold.beta (UndirectedThreshold.sites k) ^ (↑n * ↑(UndirectedThreshold.bits k) / ↑(UndirectedThreshold.block k)) ≤ ↑(UndirectedThreshold.count k n)",
+      "UndirectedThreshold.existence": "∀ (k : ℕ), 22 ≤ k → ∃ (w : ℕ → Fin k), UndirectedThreshold.Good w",
+      "UndirectedThreshold.entropy": "∃ (h : ℕ → ℝ), (∀ k ≥ 22, Filter.Tendsto (UndirectedThreshold.rate k) Filter.atTop (nhds (h k)) ∧ Real.logb 2 (3 / 2) / 63 ≤ h k) ∧ ∀ (ε : ℝ), 0 < ε → ∃ (K : ℕ), ∀ k ≥ K, 5 / 36 - ε ≤ h k",
+      "UndirectedThreshold.upper": "∀ (k : ℕ), 22 ≤ k → ∀ (r : ℝ), UndirectedThreshold.alpha k < r → r ≤ 2 → r ∈ UndirectedThreshold.avoidable k",
+      "UndirectedThreshold.lower": "∀ (k : ℕ), 4 ≤ k → ∀ r ∈ UndirectedThreshold.avoidable k, UndirectedThreshold.alpha k ≤ r",
+      "UndirectedThreshold.threshold": "∀ (k : ℕ), 4 ≤ k → (k ≤ 21 → ∃ (w : ℕ → Fin k), UndirectedThreshold.AtThreshold w) → IsGLB (UndirectedThreshold.avoidable k) (UndirectedThreshold.alpha k)"
+    },
+    "statement_sha256": {
+      "UndirectedThreshold.density": "1a243f1d70bc284c9b46a6ed2ad4d7b78064f8d6abeb75003dca316d120fd3b1",
+      "UndirectedThreshold.submultiplicative": "4d909f6a4a4018ea6f1ccd0edf9208abf7f7e2564535d03b7e485d9fe23a3b0f",
+      "UndirectedThreshold.growth": "7f7b194931a6322cee674da80f0b44f0c3fef8bae82ed9dbaba8a54bfe9997ce",
+      "UndirectedThreshold.existence": "4f52b3f168d12b88e8157ab6818d513d41102f022395db6623306f79e10b233a",
+      "UndirectedThreshold.entropy": "afbb484b0dd02bcc72aa3544cf98a5fea08dda1be0c6afb8708b0f847f61621a",
+      "UndirectedThreshold.upper": "992afbd147dc245da508565f0260ed847aecc408761b006b38f3a5093e8d3bab",
+      "UndirectedThreshold.lower": "da878b930227c2b8fe94054d2e75871780926518f0767ae760f9a8d6cfc62618",
+      "UndirectedThreshold.threshold": "1aeac25fb665e27da77e422e0b5ae91382700b1c900a8172070241263e818fcc"
+    },
+    "binders": {
+      "UndirectedThreshold.density": 2,
+      "UndirectedThreshold.submultiplicative": 3,
+      "UndirectedThreshold.growth": 4,
+      "UndirectedThreshold.existence": 2,
+      "UndirectedThreshold.entropy": 0,
+      "UndirectedThreshold.upper": 5,
+      "UndirectedThreshold.lower": 4,
+      "UndirectedThreshold.threshold": 3
+    },
+    "witness_coverage": {
+      "UndirectedThreshold.density": "required",
+      "UndirectedThreshold.submultiplicative": "inapplicable",
+      "UndirectedThreshold.growth": "required",
+      "UndirectedThreshold.existence": "required",
+      "UndirectedThreshold.entropy": "inapplicable",
+      "UndirectedThreshold.upper": "required",
+      "UndirectedThreshold.lower": "required",
+      "UndirectedThreshold.threshold": "required"
+    },
+    "nonvacuity": {
+      "UndirectedThreshold.density": "∃ (k : ℕ) (_ : 22 ≤ k), True",
+      "UndirectedThreshold.submultiplicative": "∃ (k : ℕ) (n : ℕ) (m : ℕ), True",
+      "UndirectedThreshold.growth": "∃ (k : ℕ) (n : ℕ) (_ : 22 ≤ k) (_ : 1 ≤ n), True",
+      "UndirectedThreshold.existence": "∃ (k : ℕ) (_ : 22 ≤ k), True",
+      "UndirectedThreshold.entropy": "True",
+      "UndirectedThreshold.upper": "∃ (k : ℕ) (_ : 22 ≤ k) (r : ℝ) (_ : UndirectedThreshold.alpha k < r) (_ : r ≤ 2), True",
+      "UndirectedThreshold.lower": "∃ (k : ℕ) (_ : 4 ≤ k) (r : ℝ) (_ : r ∈ UndirectedThreshold.avoidable k), True",
+      "UndirectedThreshold.threshold": "∃ (k : ℕ) (_ : 4 ≤ k) (_ : k ≤ 21 → ∃ (w : ℕ → Fin k), UndirectedThreshold.AtThreshold w), True"
+    },
+    "witnesses": {
+      "UndirectedThreshold.density": [
+        "UndirectedThreshold.Sanity.density_nonvacuous",
+        "UndirectedThreshold.Sanity.existence_nonvacuous"
+      ],
+      "UndirectedThreshold.entropy": [],
+      "UndirectedThreshold.existence": [
+        "UndirectedThreshold.Sanity.density_nonvacuous",
+        "UndirectedThreshold.Sanity.existence_nonvacuous"
+      ],
+      "UndirectedThreshold.growth": [
+        "UndirectedThreshold.Sanity.growth_nonvacuous"
+      ],
+      "UndirectedThreshold.lower": [
+        "UndirectedThreshold.Sanity.lower_nonvacuous"
+      ],
+      "UndirectedThreshold.submultiplicative": [],
+      "UndirectedThreshold.threshold": [
+        "UndirectedThreshold.Sanity.threshold_nonvacuous"
+      ],
+      "UndirectedThreshold.upper": [
+        "UndirectedThreshold.Sanity.upper_nonvacuous"
+      ]
+    },
+    "surface": [
+      "UndirectedThreshold.bits",
+      "UndirectedThreshold.mobile",
+      "UndirectedThreshold.sites",
+      "UndirectedThreshold.block",
+      "UndirectedThreshold.count",
+      "UndirectedThreshold.prefixes",
+      "UndirectedThreshold.Good",
+      "UndirectedThreshold.Reflected",
+      "UndirectedThreshold.AtThreshold",
+      "UndirectedThreshold.Arms",
+      "UndirectedThreshold.Direct",
+      "UndirectedThreshold.beta",
+      "UndirectedThreshold.rate",
+      "UndirectedThreshold.avoidable",
+      "UndirectedThreshold.alpha"
+    ],
+    "domain_model_surface": [
+      "UndirectedThreshold.bits",
+      "UndirectedThreshold.mobile",
+      "UndirectedThreshold.sites",
+      "UndirectedThreshold.block",
+      "UndirectedThreshold.count",
+      "UndirectedThreshold.prefixes",
+      "UndirectedThreshold.Good",
+      "UndirectedThreshold.Reflected",
+      "UndirectedThreshold.AtThreshold",
+      "UndirectedThreshold.Arms",
+      "UndirectedThreshold.Direct",
+      "UndirectedThreshold.beta",
+      "UndirectedThreshold.rate",
+      "UndirectedThreshold.avoidable",
+      "UndirectedThreshold.alpha"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "UndirectedThreshold.AtThreshold",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "UndirectedThreshold.Reflected",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.alpha",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.avoidable",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.beta",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.bits",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "UndirectedThreshold.bits",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "shadows_library_name",
+        "declaration": "UndirectedThreshold.bits",
+        "details": [
+          "Nat.bits"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "UndirectedThreshold.block",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UndirectedThreshold.count",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "shadows_library_name",
+        "declaration": "UndirectedThreshold.count",
+        "details": [
+          "Nat.count"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.entropy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UndirectedThreshold.entropy",
+        "details": [
+          "Real.logb"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.growth",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.mobile",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "UndirectedThreshold.mobile",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.rate",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "UndirectedThreshold.rate",
+        "details": [
+          "Real.logb"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "UndirectedThreshold.sites",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "UndirectedThreshold.sites",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.AtThreshold"
+        ],
+        "name": "UndirectedThreshold.Sanity.threshold_no",
+        "statement": "¬UndirectedThreshold.AtThreshold fun (x : ℕ) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.alpha"
+        ],
+        "name": "UndirectedThreshold.Sanity.boundary",
+        "statement": "22 ≤ 22 ∧ 1 ≤ 1 ∧ UndirectedThreshold.alpha 22 < 2 ∧ 2 ≤ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.Arms",
+          "UndirectedThreshold.Sanity.cycle"
+        ],
+        "name": "UndirectedThreshold.Sanity.arms_yes",
+        "statement": "UndirectedThreshold.Arms UndirectedThreshold.Sanity.cycle 0 3 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.bits"
+        ],
+        "name": "UndirectedThreshold.Sanity.bits_no",
+        "statement": "UndirectedThreshold.bits 23 ≠ 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.count"
+        ],
+        "name": "UndirectedThreshold.Sanity.no_singleton",
+        "statement": "UndirectedThreshold.count 1 12 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.rate"
+        ],
+        "name": "UndirectedThreshold.Sanity.rate_yes",
+        "statement": "UndirectedThreshold.rate 1 12 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.AtThreshold"
+        ],
+        "name": "UndirectedThreshold.Sanity.threshold_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 4 ≤ k) (_ : k ≤ 21 → ∃ (w : ℕ → Fin k), UndirectedThreshold.AtThreshold w), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.Direct",
+          "UndirectedThreshold.Sanity.cycle"
+        ],
+        "name": "UndirectedThreshold.Sanity.direct_no",
+        "statement": "¬UndirectedThreshold.Direct UndirectedThreshold.Sanity.cycle 0 1 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.alpha"
+        ],
+        "name": "UndirectedThreshold.Sanity.alpha_yes",
+        "statement": "UndirectedThreshold.alpha 22 = 21 / 20"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "UndirectedThreshold.Sanity.density_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 22 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.Direct",
+          "UndirectedThreshold.Sanity.cycle"
+        ],
+        "name": "UndirectedThreshold.Sanity.direct_yes",
+        "statement": "UndirectedThreshold.Direct UndirectedThreshold.Sanity.cycle 0 3 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.beta"
+        ],
+        "name": "UndirectedThreshold.Sanity.beta_yes",
+        "statement": "UndirectedThreshold.beta 1 = 3 / 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.sites"
+        ],
+        "name": "UndirectedThreshold.Sanity.sites_yes",
+        "statement": "UndirectedThreshold.sites 22 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.Reflected",
+          "UndirectedThreshold.Sanity.cycle"
+        ],
+        "name": "UndirectedThreshold.Sanity.reflected_no",
+        "statement": "¬UndirectedThreshold.Reflected UndirectedThreshold.Sanity.cycle 0 0 12"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.bits"
+        ],
+        "name": "UndirectedThreshold.Sanity.bits_yes",
+        "statement": "UndirectedThreshold.bits 22 = 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.avoidable"
+        ],
+        "name": "UndirectedThreshold.Sanity.lower_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 4 ≤ k) (r : ℝ) (_ : r ∈ UndirectedThreshold.avoidable k), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.mobile"
+        ],
+        "name": "UndirectedThreshold.Sanity.mobile_yes",
+        "statement": "UndirectedThreshold.mobile 22 = 15"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.Good",
+          "UndirectedThreshold.Sanity.cycle"
+        ],
+        "name": "UndirectedThreshold.Sanity.cycle_good",
+        "statement": "UndirectedThreshold.Good UndirectedThreshold.Sanity.cycle"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "UndirectedThreshold.Sanity.growth_nonvacuous",
+        "statement": "∃ (k : ℕ) (n : ℕ) (_ : 22 ≤ k) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.avoidable"
+        ],
+        "name": "UndirectedThreshold.Sanity.avoidable_yes",
+        "statement": "2 ∈ UndirectedThreshold.avoidable 22"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.alpha"
+        ],
+        "name": "UndirectedThreshold.Sanity.alpha_no",
+        "statement": "UndirectedThreshold.alpha 4 ≠ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "UndirectedThreshold.Sanity.existence_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 22 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.Good"
+        ],
+        "name": "UndirectedThreshold.Sanity.good_no",
+        "statement": "¬UndirectedThreshold.Good fun (x : ℕ) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.prefixes"
+        ],
+        "name": "UndirectedThreshold.Sanity.prefix_no",
+        "statement": "(fun (x : Fin 12) => 0) ∉ UndirectedThreshold.prefixes 3 12"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.mobile"
+        ],
+        "name": "UndirectedThreshold.Sanity.mobile_no",
+        "statement": "UndirectedThreshold.mobile 23 ≠ 15"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.Reflected"
+        ],
+        "name": "UndirectedThreshold.Sanity.reflected_yes",
+        "statement": "UndirectedThreshold.Reflected (fun (x : ℕ) => 0) 0 0 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.count"
+        ],
+        "name": "UndirectedThreshold.Sanity.count_no",
+        "statement": "UndirectedThreshold.count 1 12 = 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.block"
+        ],
+        "name": "UndirectedThreshold.Sanity.block_yes",
+        "statement": "UndirectedThreshold.block 22 = 315"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.rate"
+        ],
+        "name": "UndirectedThreshold.Sanity.rate_no",
+        "statement": "UndirectedThreshold.rate 1 12 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.AtThreshold",
+          "UndirectedThreshold.Sanity.cycle"
+        ],
+        "name": "UndirectedThreshold.Sanity.threshold_yes",
+        "statement": "UndirectedThreshold.AtThreshold UndirectedThreshold.Sanity.cycle"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.count"
+        ],
+        "name": "UndirectedThreshold.Sanity.count_yes",
+        "statement": "0 < UndirectedThreshold.count 3 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.alpha"
+        ],
+        "name": "UndirectedThreshold.Sanity.upper_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 22 ≤ k) (r : ℝ) (_ : UndirectedThreshold.alpha k < r) (_ : r ≤ 2), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.block"
+        ],
+        "name": "UndirectedThreshold.Sanity.block_no",
+        "statement": "UndirectedThreshold.block 22 ≠ 330"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.Arms"
+        ],
+        "name": "UndirectedThreshold.Sanity.arms_no",
+        "statement": "¬UndirectedThreshold.Arms (fun (x : ℕ) => 0) 0 2 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "UndirectedThreshold.prefixes",
+          "UndirectedThreshold.Sanity.cycle"
+        ],
+        "name": "UndirectedThreshold.Sanity.prefix_yes",
+        "statement": "(fun (i : Fin 3) => UndirectedThreshold.Sanity.cycle ↑i) ∈ UndirectedThreshold.prefixes 3 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.avoidable"
+        ],
+        "name": "UndirectedThreshold.Sanity.avoidable_no",
+        "statement": "1 ∉ UndirectedThreshold.avoidable 22"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.sites"
+        ],
+        "name": "UndirectedThreshold.Sanity.sites_no",
+        "statement": "UndirectedThreshold.sites 27 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "UndirectedThreshold.beta"
+        ],
+        "name": "UndirectedThreshold.Sanity.beta_no",
+        "statement": "UndirectedThreshold.beta 2 ≠ 3 / 2"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "UndirectedThreshold.Sanity.alpha_yes",
+        "UndirectedThreshold.Sanity.arms_yes",
+        "UndirectedThreshold.Sanity.avoidable_yes",
+        "UndirectedThreshold.Sanity.beta_yes",
+        "UndirectedThreshold.Sanity.bits_yes",
+        "UndirectedThreshold.Sanity.block_yes",
+        "UndirectedThreshold.Sanity.boundary",
+        "UndirectedThreshold.Sanity.count_no",
+        "UndirectedThreshold.Sanity.count_yes",
+        "UndirectedThreshold.Sanity.cycle_good",
+        "UndirectedThreshold.Sanity.direct_yes",
+        "UndirectedThreshold.Sanity.mobile_yes",
+        "UndirectedThreshold.Sanity.prefix_yes",
+        "UndirectedThreshold.Sanity.rate_yes",
+        "UndirectedThreshold.Sanity.reflected_yes",
+        "UndirectedThreshold.Sanity.sites_yes",
+        "UndirectedThreshold.Sanity.threshold_yes"
+      ],
+      "negative": [
+        "UndirectedThreshold.Sanity.alpha_no",
+        "UndirectedThreshold.Sanity.arms_no",
+        "UndirectedThreshold.Sanity.avoidable_no",
+        "UndirectedThreshold.Sanity.beta_no",
+        "UndirectedThreshold.Sanity.bits_no",
+        "UndirectedThreshold.Sanity.block_no",
+        "UndirectedThreshold.Sanity.direct_no",
+        "UndirectedThreshold.Sanity.good_no",
+        "UndirectedThreshold.Sanity.mobile_no",
+        "UndirectedThreshold.Sanity.no_singleton",
+        "UndirectedThreshold.Sanity.prefix_no",
+        "UndirectedThreshold.Sanity.rate_no",
+        "UndirectedThreshold.Sanity.reflected_no",
+        "UndirectedThreshold.Sanity.sites_no",
+        "UndirectedThreshold.Sanity.threshold_no"
+      ]
+    }
+  }
+}

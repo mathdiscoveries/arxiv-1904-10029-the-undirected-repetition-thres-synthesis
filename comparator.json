@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "UndirectedThreshold.density",
+    "UndirectedThreshold.submultiplicative",
+    "UndirectedThreshold.growth",
+    "UndirectedThreshold.existence",
+    "UndirectedThreshold.entropy",
+    "UndirectedThreshold.upper",
+    "UndirectedThreshold.lower",
+    "UndirectedThreshold.threshold"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.Arms",
+      "type": "{k : ℕ} → (ℕ → Fin k) → ℕ → ℕ → ℕ → Prop",
+      "value": "fun {k : ℕ} (w : ℕ → Fin k) (i p a : ℕ) =>\n  0 < a ∧ a ≤ p ∧ (UndirectedThreshold.Direct w i (i + p) a ∨ UndirectedThreshold.Reflected w i (i + p) a)"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.AtThreshold",
+      "type": "{k : ℕ} → (ℕ → Fin k) → Prop",
+      "value": "fun {k : ℕ} (w : ℕ → Fin k) => ∀ (i p a : ℕ), UndirectedThreshold.Arms w i p a → (k - 2) * a ≤ p"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.Direct",
+      "type": "{k : ℕ} → (ℕ → Fin k) → ℕ → ℕ → ℕ → Prop",
+      "value": "fun {k : ℕ} (w : ℕ → Fin k) (i j a : ℕ) => ∀ u < a, w (i + u) = w (j + u)"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.Good",
+      "type": "{k : ℕ} → (ℕ → Fin k) → Prop",
+      "value": "fun {k : ℕ} (w : ℕ → Fin k) => UndirectedThreshold.AtThreshold w ∧ ∀ (i j : ℕ), ¬UndirectedThreshold.Reflected w i j 12"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.Reflected",
+      "type": "{k : ℕ} → (ℕ → Fin k) → ℕ → ℕ → ℕ → Prop",
+      "value": "fun {k : ℕ} (w : ℕ → Fin k) (i j a : ℕ) => ∀ u < a, w (i + u) = w (j + (a - 1 - u))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "UndirectedThreshold.alpha",
+      "type": "ℕ → ℝ",
+      "value": "fun (k : ℕ) => (↑k - 1) / (↑k - 2)",
+      "value_typed": "fun (k : ℕ) => ((↑k : ℝ) - 1) / ((↑k : ℝ) - 2)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "UndirectedThreshold.avoidable",
+      "type": "ℕ → Set ℝ",
+      "value": "fun (k : ℕ) =>\n  {r : ℝ | 1 < r ∧ r ≤ 2 ∧ ∃ (w : ℕ → Fin k), ∀ (i p a : ℕ), UndirectedThreshold.Arms w i p a → 1 + ↑a / ↑p < r}",
+      "value_typed": "fun (k : ℕ) =>\n  {r : ℝ |\n    1 < r ∧ r ≤ 2 ∧ ∃ (w : ℕ → Fin k), ∀ (i p a : ℕ), UndirectedThreshold.Arms w i p a → 1 + (↑a : ℝ) / (↑p : ℝ) < r}"
+    },
+    {
+      "equations": [
+        {
+          "name": "UndirectedThreshold.beta.eq_1",
+          "statement": "∀ (m : ℕ), UndirectedThreshold.beta m = 2 - (1 / 2) ^ m"
+        }
+      ],
+      "kind": "def",
+      "name": "UndirectedThreshold.beta",
+      "type": "ℕ → ℝ",
+      "value": "fun (m : ℕ) => 2 - (1 / 2) ^ m"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.bits",
+      "type": "ℕ → ℕ",
+      "value": "fun (k : ℕ) => UndirectedThreshold.sites k * (UndirectedThreshold.mobile k - (UndirectedThreshold.mobile k + 5) / 6 - 7)"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.block",
+      "type": "ℕ → ℕ",
+      "value": "fun (k : ℕ) => UndirectedThreshold.mobile k * (k - 1)"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.count",
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (k n : ℕ) => (UndirectedThreshold.prefixes k n).ncard"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.mobile",
+      "type": "ℕ → ℕ",
+      "value": "fun (k : ℕ) => k - k / 3"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.prefixes",
+      "type": "(k n : ℕ) → Set (Fin n → Fin k)",
+      "value": "fun (k n : ℕ) => {x : Fin n → Fin k | ∃ (w : ℕ → Fin k), UndirectedThreshold.Good w ∧ ∀ (i : Fin n), x i = w ↑i}",
+      "value_typed": "fun (k n : ℕ) => {x : Fin n → Fin k | ∃ (w : ℕ → Fin k), UndirectedThreshold.Good w ∧ ∀ (i : Fin n), x i = w (↑i : ℕ)}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "UndirectedThreshold.rate",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (k n : ℕ) => Real.logb 2 ↑(UndirectedThreshold.count k n) / ↑n",
+      "value_typed": "fun (k n : ℕ) => Real.logb 2 (↑(UndirectedThreshold.count k n) : ℝ) / (↑n : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "UndirectedThreshold.sites",
+      "type": "ℕ → ℕ",
+      "value": "fun (k : ℕ) => (k - 4) / 6 - 2"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "UndirectedThreshold.AtThreshold",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "UndirectedThreshold.Reflected",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "UndirectedThreshold.alpha",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.avoidable",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.beta",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.bits",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.bits",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "UndirectedThreshold.bits",
+      "details": [
+        "Nat.bits"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "UndirectedThreshold.block",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "UndirectedThreshold.count",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "UndirectedThreshold.count",
+      "details": [
+        "Nat.count"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "UndirectedThreshold.entropy",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.entropy",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "UndirectedThreshold.growth",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.mobile",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.mobile",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "UndirectedThreshold.rate",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.rate",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "UndirectedThreshold.sites",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "UndirectedThreshold.sites",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "UndirectedThreshold.density",
+      "statement": "∀ (k : ℕ), 22 ≤ k → UndirectedThreshold.block k ≤ 63 * UndirectedThreshold.bits k ∧ (UndirectedThreshold.block k = 63 * UndirectedThreshold.bits k ↔ k = 22)",
+      "statement_sha256": "1a243f1d70bc284c9b46a6ed2ad4d7b78064f8d6abeb75003dca316d120fd3b1"
+    },
+    {
+      "name": "UndirectedThreshold.entropy",
+      "statement": "∃ (h : ℕ → ℝ), (∀ k ≥ 22, Filter.Tendsto (UndirectedThreshold.rate k) Filter.atTop (nhds (h k)) ∧ Real.logb 2 (3 / 2) / 63 ≤ h k) ∧ ∀ (ε : ℝ), 0 < ε → ∃ (K : ℕ), ∀ k ≥ K, 5 / 36 - ε ≤ h k",
+      "statement_sha256": "afbb484b0dd02bcc72aa3544cf98a5fea08dda1be0c6afb8708b0f847f61621a"
+    },
+    {
+      "name": "UndirectedThreshold.existence",
+      "statement": "∀ (k : ℕ), 22 ≤ k → ∃ (w : ℕ → Fin k), UndirectedThreshold.Good w",
+      "statement_sha256": "4f52b3f168d12b88e8157ab6818d513d41102f022395db6623306f79e10b233a"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "UndirectedThreshold.growth",
+      "statement": "∀ (k n : ℕ), 22 ≤ k → 1 ≤ n → UndirectedThreshold.beta (UndirectedThreshold.sites k) ^ (↑n * ↑(UndirectedThreshold.bits k) / ↑(UndirectedThreshold.block k)) ≤ ↑(UndirectedThreshold.count k n)",
+      "statement_sha256": "7f7b194931a6322cee674da80f0b44f0c3fef8bae82ed9dbaba8a54bfe9997ce",
+      "statement_typed": "∀ (k n : ℕ), 22 ≤ k → 1 ≤ n → UndirectedThreshold.beta (UndirectedThreshold.sites k) ^ ((↑n : ℝ) * (↑(UndirectedThreshold.bits k) : ℝ) / (↑(UndirectedThreshold.block k) : ℝ)) ≤ (↑(UndirectedThreshold.count k n) : ℝ)"
+    },
+    {
+      "name": "UndirectedThreshold.lower",
+      "statement": "∀ (k : ℕ), 4 ≤ k → ∀ r ∈ UndirectedThreshold.avoidable k, UndirectedThreshold.alpha k ≤ r",
+      "statement_sha256": "da878b930227c2b8fe94054d2e75871780926518f0767ae760f9a8d6cfc62618"
+    },
+    {
+      "name": "UndirectedThreshold.submultiplicative",
+      "statement": "∀ (k n m : ℕ), UndirectedThreshold.count k (n + m) ≤ UndirectedThreshold.count k n * UndirectedThreshold.count k m",
+      "statement_sha256": "4d909f6a4a4018ea6f1ccd0edf9208abf7f7e2564535d03b7e485d9fe23a3b0f"
+    },
+    {
+      "name": "UndirectedThreshold.threshold",
+      "statement": "∀ (k : ℕ), 4 ≤ k → (k ≤ 21 → ∃ (w : ℕ → Fin k), UndirectedThreshold.AtThreshold w) → IsGLB (UndirectedThreshold.avoidable k) (UndirectedThreshold.alpha k)",
+      "statement_sha256": "1aeac25fb665e27da77e422e0b5ae91382700b1c900a8172070241263e818fcc"
+    },
+    {
+      "name": "UndirectedThreshold.upper",
+      "statement": "∀ (k : ℕ), 22 ≤ k → ∀ (r : ℝ), UndirectedThreshold.alpha k < r → r ≤ 2 → r ∈ UndirectedThreshold.avoidable k",
+      "statement_sha256": "992afbd147dc245da508565f0260ed847aecc408761b006b38f3a5093e8d3bab"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+# Exponential growth at the undirected threshold on at least 22 letters
+
+For an alphabet of size **k ≥ 22**, how many length-n prefixes extend to
+infinite words avoiding all undirected powers strictly above (k−1)/(k−2)?
+Even if we also forbid every pair of reversed length-12 factors, the
+number grows exponentially. Equal exponents at the threshold are allowed.
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+
+## What is proved
+
+Lean checks 8 of 8 statements listed in `comparator.json` and exported by
+`Solution.lean`. These comprise three theorems, three corollaries and two
+supporting lemmas. Seven require no external mathematical input.
+The eighth, `threshold`, takes a small-alphabet construction as an explicit
+hypothesis. The namespace is `UndirectedThreshold`.
+
+* `density` gives F/B ≥ 1/63 for k ≥ 22, with equality exactly at 22.
+  Here m = ⌊(k−4)/6⌋−2, c = k−⌊k/3⌋, B = c(k−1), and F = m(c−⌈c/6⌉−7).
+* `submultiplicative` bounds the prefix count at n+t by the product of
+  the two shorter counts. We count distinct extendible prefixes once each.
+* `growth` gives Pₖ(n) ≥ (2−2⁻ᵐ)^(nF/B) for every k ≥ 22 and n ≥ 1.
+  `existence` gives an infinite word satisfying both avoidance conditions.
+* `entropy` proves that log₂(Pₖ(n))/n has a limit for each k ≥ 22.
+  Each limit is at least log₂(3/2)/63, and the lower limit as k grows
+  is at least 5/36.
+* `upper` proves avoidability for k ≥ 22 at every real exponent above
+  (k−1)/(k−2) and at most 2. `lower` proves that every avoidable exponent
+  is at least this ratio for k ≥ 4.
+* `threshold` identifies the greatest lower bound for k ≥ 4. For
+  4 ≤ k ≤ 21 it requires the existence of an infinite word avoiding
+  exponents strictly above the ratio, as in Currie and Mol's construction.
+  Neither growth nor the extra reversal condition is asserted in that range.
+
+## Proof and trust boundary
+
+The construction uses rows of k−1 letters. Binary choices exchange register
+pairs, while fixed columns and two clocks constrain long matches. For short
+matches, `Trail.lean` converts equal letters into walks along predecessor
+gaps. `Rows.lean` checks 152,460 combinations of alphabet size, starting
+column, arm length and orientation by kernel reduction. `Reduce.lean`
+transfers a hypothetical violation from k ≥ 121 to k−6 by deleting six
+unused columns. No external computation certificate is assumed.
+
+The lower bound uses only one- and two-letter arms. In the absence of
+a close single-letter repeat, k−1 consecutive symbols are distinct.
+A return at distance k−1 either repeats a pair or forces a reversed pair.
+Without such returns, two adjacent letters recur at distance k.
+
+Build with `lake build` using Lean 4.35.0 and Mathlib v4.35.0, then run
+`lake env lean UndirectedThreshold/Verify.lean`. The eight intentional
+`sorry` placeholders in `Challenge.lean` specify the comparison targets.
+The solution proofs contain no `sorry` or `native_decide`. The 152 explicit
+axiom queries in `Verify.lean` cover the eight targets and 144 supporting
+declarations. The permitted axioms are `propext`, `Classical.choice` and
+`Quot.sound`. `Sanity.lean` tests the definitions and witnesses the
+conditional threshold premises at 22, outside the small-alphabet range.
+
+[Companion result](https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis) · Apache-2.0
+
+## Prior Work and Antecedents
+
+- **James D. Currie and Lucas Mol** (2019), *"The undirected repetition threshold"* (`https://doi.org/10.1007/978-3-030-28796-2_11`) (`arXiv:1904.10029v2`) — Source of the conjecture and lower bound. The lower bound is proved in Lean using short repetitions.
+- **James D. Currie and Lucas Mol** (2021), *"The undirected repetition threshold and undirected pattern avoidance"* (`https://doi.org/10.1016/j.tcs.2021.03.010`) (`arXiv:2006.07474`) — The construction for 4 ≤ k ≤ 21 enters the threshold theorem as an explicit hypothesis.
+- Arseny M. Shur (2023), [publisher abstract of *Approaching Repetition Thresholds via Local Resampling and Entropy Compression*](https://doi.org/10.1007/978-3-031-33264-7_18). The abstract reports the alphabet bound d + O(1) for avoiding undirected powers of exponent 1 + 1/d.
+- Arseny M. Shur (2024), [publisher abstract of *Non-Constructive Upper Bounds for Repetition Thresholds*](https://doi.org/10.1007/s00224-024-10187-7). The abstract describes reversible resampling and the d + O(1) bound.
+
+Only the publisher abstracts of these two works by Shur were consulted. The full articles were unavailable. Their role is to place the problem in context. Neither is a premise of any formal statement.
+
+### Ordinary threshold languages
+
+- Arseny M. Shur and Irina A. Gorbunova, [*On the growth rates of complexity of threshold languages*](https://doi.org/10.1051/ita/2010012), RAIRO - Theoretical Informatics and Applications 44 (2010), 175–192. Regular upper approximations and preservation of the growth rate under two-sided extension. The limiting ordinary base near 1.242 is conjectured.
+- Roman Kolpakov and Michaël Rao, [*On the number of Dejean words over alphabets of 5, 6, 7, 8, 9 and 10 letters*](https://doi.org/10.1016/j.tcs.2011.08.006), Theoretical Computer Science 412 (2011), 6507–6516. Weighted suffix counts and lower bounds on the ordinary exponential base for 5 through 10 letters, including 1.239287 at 10.
+- James D. Currie, Lucas Mol and Narad Rampersad, [*The Number of Threshold Words on n Letters Grows Exponentially for Every n ≥ 27*](https://arxiv.org/abs/1911.05779v1), arXiv preprint (2019). Ordinary threshold growth from 27 letters, with distinct constructions for 27 through 32 and from 33 upwards. The latter loses a factor of four and the uniform expansion factor in the exponent.
+- Mikhail Gruznov, [*Pure threshold words and Ochem's exponential growth conjecture*](https://arxiv.org/abs/2612.29453v1), arXiv preprint (2026). Four choices per input letter followed by Pansiot decoding. The preprint reports at least 2^(n/2500) pure ordinary words for even alphabet sizes 12 through 26. The external computation was not rerun.
+
+These comparisons explain the different avoidance conditions. No result in the formalization uses these ordinary growth estimates.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

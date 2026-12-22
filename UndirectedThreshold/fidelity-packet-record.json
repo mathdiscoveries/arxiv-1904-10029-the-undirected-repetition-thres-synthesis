@@ -1,0 +1,189 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "ff84621164df60dbee1e04634a5d70650e449c000ba8649832cd7743457e561d",
+    "lake-manifest.json": "c15e926eea3113cd6e562b59cbd8e53d9a8cfa0a005e245703538c14b66a6ba0",
+    "lakefile.toml": "73b3cedb7c06792caddc88de07def59b862206946b7cd525f62d032976be8f51",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "f7839a8e5de46f4f2e8cf5c4309211afc2aa769a6675d05d158de95eb48a71ab",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "UndirectedThreshold.AtThreshold",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UndirectedThreshold.Reflected",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UndirectedThreshold.alpha",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.avoidable",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.beta",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.bits",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.bits",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UndirectedThreshold.bits",
+        "details": [
+          "Nat.bits"
+        ],
+        "kind": "shadows_library_name"
+      },
+      {
+        "declaration": "UndirectedThreshold.block",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UndirectedThreshold.count",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UndirectedThreshold.count",
+        "details": [
+          "Nat.count"
+        ],
+        "kind": "shadows_library_name"
+      },
+      {
+        "declaration": "UndirectedThreshold.entropy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.entropy",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UndirectedThreshold.growth",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.mobile",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.mobile",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UndirectedThreshold.rate",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.rate",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UndirectedThreshold.sites",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UndirectedThreshold.sites",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "UndirectedThreshold.density": "∃ (k : ℕ) (_ : 22 ≤ k), True",
+      "UndirectedThreshold.entropy": "True",
+      "UndirectedThreshold.existence": "∃ (k : ℕ) (_ : 22 ≤ k), True",
+      "UndirectedThreshold.growth": "∃ (k : ℕ) (n : ℕ) (_ : 22 ≤ k) (_ : 1 ≤ n), True",
+      "UndirectedThreshold.lower": "∃ (k : ℕ) (_ : 4 ≤ k) (r : ℝ) (_ : r ∈ UndirectedThreshold.avoidable k), True",
+      "UndirectedThreshold.submultiplicative": "∃ (k : ℕ) (n : ℕ) (m : ℕ), True",
+      "UndirectedThreshold.threshold": "∃ (k : ℕ) (_ : 4 ≤ k) (_ : k ≤ 21 → ∃ (w : ℕ → Fin k), UndirectedThreshold.AtThreshold w), True",
+      "UndirectedThreshold.upper": "∃ (k : ℕ) (_ : 22 ≤ k) (r : ℝ) (_ : UndirectedThreshold.alpha k < r) (_ : r ≤ 2), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "UndirectedThreshold.density": "1a243f1d70bc284c9b46a6ed2ad4d7b78064f8d6abeb75003dca316d120fd3b1",
+      "UndirectedThreshold.entropy": "afbb484b0dd02bcc72aa3544cf98a5fea08dda1be0c6afb8708b0f847f61621a",
+      "UndirectedThreshold.existence": "4f52b3f168d12b88e8157ab6818d513d41102f022395db6623306f79e10b233a",
+      "UndirectedThreshold.growth": "7f7b194931a6322cee674da80f0b44f0c3fef8bae82ed9dbaba8a54bfe9997ce",
+      "UndirectedThreshold.lower": "da878b930227c2b8fe94054d2e75871780926518f0767ae760f9a8d6cfc62618",
+      "UndirectedThreshold.submultiplicative": "4d909f6a4a4018ea6f1ccd0edf9208abf7f7e2564535d03b7e485d9fe23a3b0f",
+      "UndirectedThreshold.threshold": "1aeac25fb665e27da77e422e0b5ae91382700b1c900a8172070241263e818fcc",
+      "UndirectedThreshold.upper": "992afbd147dc245da508565f0260ed847aecc408761b006b38f3a5093e8d3bab"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "UndirectedThreshold"
+}

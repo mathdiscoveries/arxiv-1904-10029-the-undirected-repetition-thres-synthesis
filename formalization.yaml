@@ -1,0 +1,146 @@
+version: "v0.4"
+
+project:
+  name: "Exponential Growth at the Undirected Threshold on at Least 22 Letters"
+  description: "For k ≥ 22, infinitely extendible prefixes avoiding undirected powers strictly above (k−1)/(k−2) grow exponentially, even with reversed length-12 factors forbidden. The limiting binary entropy is at least log₂(3/2)/63 and its lower limit as k grows is at least 5/36. The proof bounds short matches by kernel-checked finite intersections and reduces larger alphabets by deleting six unused columns. For k ≥ 4, the matching lower bound follows from one- and two-letter repetitions. Identifying the threshold for all k ≥ 4 takes the cited Currie–Mol construction for 4 ≤ k ≤ 21 as one explicit hypothesis. AI systems produced the formalization. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis"
+  authors: ["Tyler B. Hughes"]
+  responsible_maintainers: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["68R15", "05A16"]
+
+sources:
+  - title: "Exponential Growth at the Undirected Threshold on at Least 22 Letters"
+    authors: ["Tyler B. Hughes"]
+    type: original-proof
+    id: "https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis"
+    location: "https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis"
+    relationship: other
+    author_endorsement: participated
+    note: "Companion result. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "The undirected repetition threshold"
+    authors: ["James D. Currie", "Lucas Mol"]
+    id: "https://doi.org/10.1007/978-3-030-28796-2_11"
+    location: "WORDS 2019, arXiv:1904.10029v2"
+    type: paper
+    relationship: background
+    author_endorsement: n/a
+    note: "Source of the conjecture and lower bound. The lower bound is proved in Lean using short repetitions."
+  - title: "The undirected repetition threshold and undirected pattern avoidance"
+    authors: ["James D. Currie", "Lucas Mol"]
+    id: "https://doi.org/10.1016/j.tcs.2021.03.010"
+    location: "Theoretical Computer Science 866 (2021), 56–69, arXiv:2006.07474"
+    type: paper
+    relationship: background
+    author_endorsement: n/a
+    note: "The construction for 4 ≤ k ≤ 21 enters the threshold theorem as an explicit hypothesis."
+  - title: "Approaching repetition thresholds via local resampling and entropy compression"
+    authors: ["Arseny M. Shur"]
+    id: "https://doi.org/10.1007/978-3-031-33264-7_18"
+    type: paper
+    location: "https://doi.org/10.1007/978-3-031-33264-7_18"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "DLT 2023. Publisher abstract read for the comparison with entropy compression. The proof here uses no result from the full text."
+  - title: "Non-Constructive Upper Bounds for Repetition Thresholds"
+    authors: ["Arseny M. Shur"]
+    id: "https://doi.org/10.1007/s00224-024-10187-7"
+    type: paper
+    location: "https://doi.org/10.1007/s00224-024-10187-7"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theory of Computing Systems 68 (2024). Publisher abstract read for the comparison with entropy compression. The proof here uses no result from the full text."
+  - title: "On the growth rates of complexity of threshold languages"
+    authors: ["Arseny M. Shur", "Irina A. Gorbunova"]
+    id: "https://doi.org/10.1051/ita/2010012"
+    type: paper
+    location: "RAIRO - Theoretical Informatics and Applications 44 (2010), 175–192"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text consulted in the primary journal PDF, pp. 178 and 190–191, Theorem 1.1 and Conjecture 4.1. Regular upper approximations and preservation of the growth rate under two-sided extension. The limiting ordinary base near 1.242 is conjectured."
+  - title: "On the number of Dejean words over alphabets of 5, 6, 7, 8, 9 and 10 letters"
+    authors: ["Roman Kolpakov", "Michaël Rao"]
+    id: "https://doi.org/10.1016/j.tcs.2011.08.006"
+    type: paper
+    location: "Theoretical Computer Science 412 (2011), 6507–6516"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text consulted in the primary PDF arXiv:1105.3116v1, pp. 3–4 and 11, equation (3) and the table in Section 3. Weighted suffix counts and lower bounds on the ordinary exponential base for 5 through 10 letters, including 1.239287 at 10."
+  - title: "The Number of Threshold Words on n Letters Grows Exponentially for Every n ≥ 27"
+    authors: ["James D. Currie", "Lucas Mol", "Narad Rampersad"]
+    id: "https://arxiv.org/abs/1911.05779v1"
+    type: paper
+    location: "arXiv preprint (2019)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text consulted in the primary PDF arXiv:1911.05779v1, pp. 3, 5–6 and 9–11, Theorem 2 and its proof. Published in Journal of Integer Sequences 23 (2020), Article 20.3.1. Ordinary threshold growth from 27 letters, with distinct constructions for 27 through 32 and from 33 upwards. The latter loses a factor of four and the uniform expansion factor in the exponent."
+  - title: "Pure threshold words and Ochem's exponential growth conjecture"
+    authors: ["Mikhail Gruznov"]
+    id: "https://arxiv.org/abs/2612.29453v1"
+    type: paper
+    location: "arXiv preprint (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text consulted in the primary PDF arXiv:2612.29453v1, pp. 1–2 and 6, Theorem 1, equation (2), Corollary 2 and Section 5. Four choices per input letter followed by Pansiot decoding. The preprint reports at least 2^(n/2500) pure ordinary words for even alphabet sizes 12 through 26. The external computation was not rerun."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35.0 proofs for 8 of 8 comparison statements in Challenge.lean, exported through Solution.lean. These comprise three theorems, three corollaries and two supporting lemmas. Verify.lean queries 152 declarations including the 8 targets. Only threshold requires a cited external construction, for 4 ≤ k ≤ 21. Growth, existence, entropy and the upper bound require k ≥ 22. The lower bound holds for k ≥ 4."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems built the word construction, counting and threshold proofs using Lean 4.35.0 and Mathlib. The Lean kernel checked proof terms and evaluated the finite intersections."
+      prompting_notes: "The human maintainer operated the automated research workflow. AI systems wrote the Lean proofs. Raw prompt and session transcripts are not included."
+      cost:
+        spend_usd: "not tracked"
+        wall_time: "not tracked"
+        hardware: "cloud build"
+    - method: agent
+      models: []
+      framework: "AI systems (statement fidelity)"
+      tool_setup: "The auditor compared the Lean statements and definitions against the informal proof after a separate packet-only translation and a blind source reading."
+      prompting_notes: "The review examined quantifiers, domain restrictions, premise witnesses and the explicit small-alphabet construction hypothesis."
+      cost:
+        spend_usd: "not tracked"
+        wall_time: "not tracked"
+        hardware: "automated review"
+  spend_usd: "not tracked"
+  notes: "The human maintainer built and operated the workflow. AI systems handled mathematical discovery, Lean 4 formalization and automated checking. Lean 4.35.0 checked the proof terms. Model entries cover the Lean formalization and checking stages. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The corollary uses IsGLB over avoidable real exponents in (1,2]. The small-alphabet construction is a premise for k ≤ 21. The lower bound is proved in Lean. The asymptotic lower bound uses eventual inequalities for every positive epsilon."
+
+review:
+  status: agent-reviewed
+  reviewers: ["AI systems (automated statement-fidelity review)"]
+  notes: "AI systems performed a separate statement-fidelity review. The blind auditor compared the Lean theorem statements and definitions against the informal claims and proof, reconciled a packet-only backtranslation with an independent first reading, and examined witnesses, arithmetic conventions and the small-alphabet hypothesis. The report in UndirectedThreshold/fidelity.json records the assessment of all eight statements. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "UndirectedThreshold"
+  theorems:
+    - name: "density"
+      informal: "At k ≥ 22 the free bit ratio is at least 1/63, with equality exactly at 22."
+    - name: "submultiplicative"
+      informal: "Counting extendible prefixes gives a submultiplicative sequence."
+    - name: "growth"
+      informal: "For k ≥ 22 and n ≥ 1 the prefix count is at least (2−2⁻ᵐ)^(nF/B)."
+    - name: "existence"
+      informal: "For every k ≥ 22 an infinite threshold word also avoids reversed length-12 factors."
+    - name: "entropy"
+      informal: "The limiting binary entropy exists at k ≥ 22, is at least log₂(3/2)/63 and has lower limit at least 5/36 as k increases."
+    - name: "upper"
+      informal: "For k ≥ 22 every real exponent above (k−1)/(k−2) through 2 is avoidable."
+    - name: "lower"
+      informal: "For every k ≥ 4 each avoidable exponent is at least (k−1)/(k−2)."
+    - name: "threshold"
+      informal: "For k ≥ 4 the greatest lower bound is (k−1)/(k−2), assuming the cited construction when k ≤ 21."
+

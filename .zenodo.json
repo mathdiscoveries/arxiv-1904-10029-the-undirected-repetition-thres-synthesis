@@ -1,0 +1,58 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Exponential Growth at the Undirected Threshold on at Least 22 Letters",
+  "description": "For k ≥ 22, infinitely extendible prefixes avoiding undirected powers strictly above (k−1)/(k−2) grow exponentially, even with reversed length-12 factors forbidden. The limiting binary entropy is at least log₂(3/2)/63 and its lower limit as k grows is at least 5/36. The proof bounds short matches by kernel-checked finite intersections and reduces larger alphabets by deleting six unused columns. For k ≥ 4, the matching lower bound follows from one- and two-letter repetitions. Identifying the threshold for all k ≥ 4 takes the cited Currie–Mol construction for 4 ≤ k ≤ 21 as one explicit hypothesis. AI systems produced the formalization. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-030-28796-2_11",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.tcs.2021.03.010",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-031-33264-7_18",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00224-024-10187-7",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1051/ita/2010012",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.tcs.2011.08.006",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."
+}

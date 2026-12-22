@@ -1,0 +1,358 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "b563fcc539de9d9bcd4b903782ee914f86b4ca370a4cfcf404c65c52679eddd4",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 152,
+    "specification_definitions": 15,
+    "compared_theorems": 8,
+    "supporting": 144,
+    "note": "UndirectedThreshold/Verify.lean queries #print axioms on 152 explicitly named theorems (all 8 compared theorems in comparator.json plus 144 supporting theorems in UndirectedThreshold/*.lean), all depending solely on propext, Quot.sound, and Classical.choice with zero sorry and allow_native_decide: false. The 72 project-local definitions (15 specification definitions in Challenge.lean/Defs.lean and 57 proof-internal definitions/inductives) do not carry standalone #print axioms queries; the 38 calibration and non-vacuity theorems in UndirectedThreshold/Sanity.lean are verified separately in receipt.json kernel_fidelity.sanity_theorems."
+  },
+  "claims": [
+    {
+      "claim_id": "density",
+      "informal_statement": "At k ≥ 22 the free bit ratio is at least 1/63, with equality exactly at 22.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "UndirectedThreshold.density",
+      "lean_statement_sha256": "1a243f1d70bc284c9b46a6ed2ad4d7b78064f8d6abeb75003dca316d120fd3b1",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "UndirectedThreshold.Sanity.density_nonvacuous"
+    },
+    {
+      "claim_id": "submultiplicative",
+      "informal_statement": "Counting extendible prefixes gives a submultiplicative sequence.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "UndirectedThreshold.submultiplicative",
+      "lean_statement_sha256": "4d909f6a4a4018ea6f1ccd0edf9208abf7f7e2564535d03b7e485d9fe23a3b0f",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "growth",
+      "informal_statement": "For k ≥ 22 and n ≥ 1 the prefix count is at least (2−2⁻ᵐ)^(nF/B).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "UndirectedThreshold.growth",
+      "lean_statement_sha256": "7f7b194931a6322cee674da80f0b44f0c3fef8bae82ed9dbaba8a54bfe9997ce",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "UndirectedThreshold.Sanity.growth_nonvacuous"
+    },
+    {
+      "claim_id": "existence",
+      "informal_statement": "For every k ≥ 22 an infinite threshold word also avoids reversed length-12 factors.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "UndirectedThreshold.existence",
+      "lean_statement_sha256": "4f52b3f168d12b88e8157ab6818d513d41102f022395db6623306f79e10b233a",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "UndirectedThreshold.Sanity.existence_nonvacuous"
+    },
+    {
+      "claim_id": "entropy",
+      "informal_statement": "The limiting binary entropy exists at k ≥ 22, is at least log₂(3/2)/63 and has lower limit at least 5/36 as k increases.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "UndirectedThreshold.entropy",
+      "lean_statement_sha256": "afbb484b0dd02bcc72aa3544cf98a5fea08dda1be0c6afb8708b0f847f61621a",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "upper",
+      "informal_statement": "For k ≥ 22 every real exponent above (k−1)/(k−2) through 2 is avoidable.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "UndirectedThreshold.upper",
+      "lean_statement_sha256": "992afbd147dc245da508565f0260ed847aecc408761b006b38f3a5093e8d3bab",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "UndirectedThreshold.Sanity.upper_nonvacuous"
+    },
+    {
+      "claim_id": "lower",
+      "informal_statement": "For every k ≥ 4 each avoidable exponent is at least (k−1)/(k−2).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "UndirectedThreshold.lower",
+      "lean_statement_sha256": "da878b930227c2b8fe94054d2e75871780926518f0767ae760f9a8d6cfc62618",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "UndirectedThreshold.Sanity.lower_nonvacuous"
+    },
+    {
+      "claim_id": "threshold",
+      "informal_statement": "For k ≥ 4 the greatest lower bound is (k−1)/(k−2), assuming the cited construction when k ≤ 21.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "UndirectedThreshold.threshold",
+      "lean_statement_sha256": "1aeac25fb665e27da77e422e0b5ae91382700b1c900a8172070241263e818fcc",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "UndirectedThreshold.Sanity.threshold_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "UndirectedThreshold.AtThreshold",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction (k - 2) in (k - 2) * a <= p is only instantiated for k >= 4 (in lower, threshold) or k >= 22 (in existence, growth, entropy, upper), where k - 2 >= 2 never truncates; Prefix.above and Lower.lower explicitly lift ((k - 2 : Nat) : Real) to (k : Real) - 2 under 2 <= k."
+    },
+    {
+      "declaration": "UndirectedThreshold.Reflected",
+      "kind": "nat_truncating_sub",
+      "justification": "The expression a - 1 - u is guarded by the quantifier u < a, so u + 1 <= a and neither natural-number subtraction truncates; j + (a - 1 - u) traverses the exact reversed indices of the length-a factor."
+    },
+    {
+      "declaration": "UndirectedThreshold.alpha",
+      "kind": "division_operator",
+      "justification": "Real division ((k : Real) - 1) / ((k : Real) - 2) uses explicit casts to Real, and every theorem referencing alpha (upper, lower, threshold) requires k >= 4, ensuring denominator (k : Real) - 2 >= 2 > 0 with no division-by-zero junk."
+    },
+    {
+      "declaration": "UndirectedThreshold.alpha",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on real subtraction: both ((k : Real) - 1) and ((k : Real) - 2) are evaluated in Real, not Nat, so no natural-number truncation can occur."
+    },
+    {
+      "declaration": "UndirectedThreshold.avoidable",
+      "kind": "division_operator",
+      "justification": "Real division (a : Real) / p is guarded by Arms w i p a, which asserts 0 < a and a <= p, guaranteeing (p : Real) >= 1 > 0 so division by zero cannot occur."
+    },
+    {
+      "declaration": "UndirectedThreshold.beta",
+      "kind": "division_operator",
+      "justification": "Real division (1 / 2 : Real) has constant nonzero denominator 2, producing exact 1/2 in Real."
+    },
+    {
+      "declaration": "UndirectedThreshold.beta",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on real subtraction: 2 - (1 / 2 : Real) ^ m is evaluated in Real, not Nat, so no natural-number truncation can occur."
+    },
+    {
+      "declaration": "UndirectedThreshold.bits",
+      "kind": "division_operator",
+      "justification": "Natural-number floor division (mobile k + 5) / 6 intentionally computes the exact ceiling ceil(c / 6) for natural c = mobile k, matching F = m(c - ceil(c/6) - 7)."
+    },
+    {
+      "declaration": "UndirectedThreshold.bits",
+      "kind": "nat_truncating_sub",
+      "justification": "Every theorem using bits (density, growth) requires k >= 22, where mobile k >= 15 and mobile k - (mobile k + 5) / 6 - 7 >= 15 - 3 - 7 = 5 > 0, so neither natural subtraction truncates."
+    },
+    {
+      "declaration": "UndirectedThreshold.bits",
+      "kind": "shadows_library_name",
+      "justification": "Scoped under namespace UndirectedThreshold as UndirectedThreshold.bits; it does not collide with Nat.bits and the the formal specification comparator resolves the local declaration unambiguously."
+    },
+    {
+      "declaration": "UndirectedThreshold.block",
+      "kind": "nat_truncating_sub",
+      "justification": "Every theorem using block (density, growth) requires k >= 22, where k - 1 >= 21 > 0 and no truncation occurs."
+    },
+    {
+      "declaration": "UndirectedThreshold.count",
+      "kind": "junk_value_api",
+      "justification": "Set.ncard is applied to prefixes k n : Set (Fin n -> Fin k), a subset of a finite type, so prefixes k n is always finite and Set.ncard returns its exact cardinality without ever triggering the infinite-set junk value 0."
+    },
+    {
+      "declaration": "UndirectedThreshold.count",
+      "kind": "shadows_library_name",
+      "justification": "Scoped under namespace UndirectedThreshold as UndirectedThreshold.count; it does not collide with Nat.count and the the formal specification comparator resolves the local declaration unambiguously."
+    },
+    {
+      "declaration": "UndirectedThreshold.entropy",
+      "kind": "division_operator",
+      "justification": "All real divisions in entropy (3 / 2, Real.logb 2 (3 / 2) / 63, and 5 / 36) have constant nonzero denominators 2, 63, and 36."
+    },
+    {
+      "declaration": "UndirectedThreshold.entropy",
+      "kind": "junk_value_api",
+      "justification": "Real.logb 2 (3 / 2) has base 2 > 1 and positive argument 3/2, giving genuine log_2(3/2); in Filter.Tendsto (rate k) Filter.atTop for k >= 22, growth ensures count k n >= 1 for all n >= 1 so logb 2 0 is never hit along the tail."
+    },
+    {
+      "declaration": "UndirectedThreshold.entropy",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on real subtraction: 5 / 36 - eps is evaluated in Real, not Nat, so no natural-number truncation can occur."
+    },
+    {
+      "declaration": "UndirectedThreshold.growth",
+      "kind": "division_operator",
+      "justification": "Real division (n : Real) * bits k / block k is guarded by 22 <= k, which implies block k >= 315 > 0, so no division by zero occurs."
+    },
+    {
+      "declaration": "UndirectedThreshold.mobile",
+      "kind": "division_operator",
+      "justification": "Natural-number floor division k / 3 intentionally matches floor(k / 3) in c = k - floor(k / 3)."
+    },
+    {
+      "declaration": "UndirectedThreshold.mobile",
+      "kind": "nat_truncating_sub",
+      "justification": "Because k / 3 <= k for every natural number k, k - k / 3 never truncates for any k."
+    },
+    {
+      "declaration": "UndirectedThreshold.rate",
+      "kind": "division_operator",
+      "justification": "Real division Real.logb 2 (count k n) / n is only evaluated as n -> atTop in entropy (where n >= 1 eventually); the junk value rate k 0 = 0 at n = 0 cannot affect the limit."
+    },
+    {
+      "declaration": "UndirectedThreshold.rate",
+      "kind": "junk_value_api",
+      "justification": "Real.logb 2 (count k n) has base 2 > 1; in entropy it is evaluated only for k >= 22 as n -> atTop, where growth guarantees count k n >= (3/2)^(n/63) > 1 for every n >= 1, so Real.logb 2 0 is never invoked along the limit."
+    },
+    {
+      "declaration": "UndirectedThreshold.sites",
+      "kind": "division_operator",
+      "justification": "Natural-number floor division (k - 4) / 6 intentionally matches floor((k - 4) / 6) in m = floor((k - 4) / 6) - 2."
+    },
+    {
+      "declaration": "UndirectedThreshold.sites",
+      "kind": "nat_truncating_sub",
+      "justification": "Every theorem referencing sites (density, growth) requires k >= 22, where k - 4 >= 18, (k - 4) / 6 >= 3, and sites k >= 1, so neither natural subtraction truncates."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "UndirectedThreshold.Direct",
+      "discipline": "pure-math",
+      "canonical_reference": "Currie and Mol (2019), Section 1: equal length-a factors x = x' at positions i and j in an infinite word over Sigma_k.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Matches factor equality for arbitrary positions i, j and length a in w : Nat -> Fin k with no narrowing restrictions."
+    },
+    {
+      "decl": "UndirectedThreshold.Reflected",
+      "discipline": "pure-math",
+      "canonical_reference": "Currie and Mol (2019), Section 1 and the informal claim ledger Condition 2: reversed length-a factors x' = x^R at arbitrary starts i, j.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Allows arbitrary starts including coincident i = j (palindromes) and overlapping factors; a - 1 - u is exact under u < a."
+    },
+    {
+      "decl": "UndirectedThreshold.Arms",
+      "discipline": "pure-math",
+      "canonical_reference": "Currie and Mol (2019), Section 1: undirected r-power xyx' with nonempty arm x (a = |x| > 0), separation p = |xy| >= a (exponent 1 + a/p in (1, 2]), and x' in {x, x^R}.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Non-overlapping condition a <= p allows empty middle word y (p = a, exponent 2) and matches the published definition of undirected r-powers for 1 < r <= 2."
+    },
+    {
+      "decl": "UndirectedThreshold.AtThreshold",
+      "discipline": "pure-math",
+      "canonical_reference": "Currie and Mol (2019), Section 1 and the informal claim ledger Condition 1: undirected alpha_k^+-freeness for alpha_k = (k - 1)/(k - 2), i.e., p >= (k - 2)a for every arm triple.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Non-strict inequality (k - 2) * a <= p allows exponent equality 1 + 1/(k - 2) and forbids strictly larger exponents, matching alpha_k^+-freeness for all k >= 4."
+    },
+    {
+      "decl": "UndirectedThreshold.Good",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger Conditions 1 and 2: set W_k of infinite alpha_k^+-free words over Sigma_k containing no length-12 factor whose reversal occurs anywhere in the word.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Combines AtThreshold w with global length-12 reversal exclusion across all i, j (including palindromes at i = j)."
+    },
+    {
+      "decl": "UndirectedThreshold.prefixes",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger: set of distinct length-n prefixes of infinite words w in W_k.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Quantifies over all infinite words w satisfying Good w, not any constructed subfamily."
+    },
+    {
+      "decl": "UndirectedThreshold.count",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger: prefix complexity function P_k(n) counting distinct length-n prefixes of words in W_k.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Set.ncard of prefixes k n inside the finite type Fin n -> Fin k yields the exact cardinality P_k(n)."
+    },
+    {
+      "decl": "UndirectedThreshold.sites",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger Main Theorem: parameter m = floor((k - 4) / 6) - 2.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact natural-number formula for all k >= 22 (where m >= 1)."
+    },
+    {
+      "decl": "UndirectedThreshold.mobile",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger Main Theorem: parameter c = k - floor(k / 3).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact for all natural numbers k."
+    },
+    {
+      "decl": "UndirectedThreshold.block",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger Main Theorem: parameter B = cL = c(k - 1).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact for all k >= 1 (used for k >= 22)."
+    },
+    {
+      "decl": "UndirectedThreshold.bits",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger Main Theorem: parameter F = m(c - ceil(c / 6) - 7).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Uses (c + 5) / 6 = ceil(c / 6); exact without truncation for all k >= 22 (where c >= 15 and F >= 5)."
+    },
+    {
+      "decl": "UndirectedThreshold.beta",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger Main Theorem: exponential growth base beta = 2 - 2^(-m).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact real expression 2 - (1 / 2 : Real) ^ m."
+    },
+    {
+      "decl": "UndirectedThreshold.rate",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger Main Theorem: finite-prefix binary entropy rate log_2(P_k(n)) / n.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact real entropy rate for n >= 1 and count k n >= 1; only used in the n -> infinity limit for k >= 22."
+    },
+    {
+      "decl": "UndirectedThreshold.avoidable",
+      "discipline": "pure-math",
+      "canonical_reference": "Currie and Mol (2019), Section 1 and the informal claim ledger: set of real exponents r in (1, 2] for which undirected r-powers are k-avoidable.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Quantifies over arbitrary infinite words w : Nat -> Fin k and forbids all undirected powers with exponent 1 + a/p >= r (equivalently requires 1 + a/p < r for every arm triple)."
+    },
+    {
+      "decl": "UndirectedThreshold.alpha",
+      "discipline": "pure-math",
+      "canonical_reference": "Currie and Mol (2019), Conjecture 2 and the informal claim ledger: proposed undirected repetition threshold alpha_k = (k - 1)/(k - 2) for k >= 4.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact real quotient ((k : Real) - 1) / ((k : Real) - 2) for all k >= 4."
+    }
+  ]
+}
