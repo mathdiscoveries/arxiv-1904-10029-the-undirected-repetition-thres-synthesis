@@ -114,7 +114,7 @@ automation:
         wall_time: "not tracked"
         hardware: "automated review"
   spend_usd: "not tracked"
-  notes: "The human maintainer built and operated the workflow. AI systems handled mathematical discovery, Lean 4 formalization and automated checking. Lean 4.35.0 checked the proof terms. Model entries cover the Lean formalization and checking stages. No human mathematician has yet refereed the proof."
+  notes: "The human maintainer built and operated the workflow. AI systems handled mathematical discovery, Lean 4 formalization and automated checking. Lean 4.35.0 checked the proof terms. Individual model identifiers are omitted from the public export. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "The corollary uses IsGLB over avoidable real exponents in (1,2]. The small-alphabet construction is a premise for k ≤ 21. The lower bound is proved in Lean. The asymptotic lower bound uses eventual inequalities for every positive epsilon."

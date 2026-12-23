@@ -52,18 +52,10 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "141dff0752e03afb88b90b293aec1e9a60000f17c964a691eab3d6db63061c54",
+      "source_sha256": "9bfbd037cadf4c3f5986c9c9678d493bb79a17d7278421f1893b57a3c7fbdd89",
       "source_lines": 146,
-      "reader_sha256": "e92de4493b577220a83f01ceb63d2aa2ccbe126eb5a847856efc4849dd27f566",
+      "reader_sha256": "0146e9f21be730133b388d7c57faf61440f7b1df040045cedcc46cfa416fb0dd",
       "reader_lines": 146,
-      "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "sources/proof.md",
-      "source_sha256": "6375d184ed405a3df9abd7f49b067eb37a2830f86b777c05a0cae31dff9027e8",
-      "source_lines": 551,
-      "reader_sha256": "396aa05a35e701f160dc55b96c5d23a0e8443d26cd006fd0e0c4fbe244872648",
-      "reader_lines": 551,
       "summary": "standalone reader metadata export"
     }
   ]
