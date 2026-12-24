@@ -42,6 +42,31 @@ column, arm length and orientation by kernel reduction. `Reduce.lean`
 transfers a hypothetical violation from k ≥ 121 to k−6 by deleting six
 unused columns. No external computation certificate is assumed.
 
+To obtain the stated exponential growth bound `growth`, the binary control
+stream obeys the avoidance rule `Control.Allowed` (`Binary.lean`,
+`Finite.lean`) with parameters `a = 4m` and `d = 20F`: for every `t ≥ 1`, no
+two equal factors of length `at` occur at displacement `dt`. Each rejected
+one-bit extension at period `t` is fixed by its prefix of length `n − at`,
+giving the finite step bound `N(a, d, j + 1) ≥ β(m) N(a, d, j)` with
+`β(m) = 2 − 2⁻ᵐ`. In `Extensions.lean`, compactness (`compact_extension`)
+turns arbitrarily long admissible continuations into infinite admissible
+controls (`Control.extendible`), so for any prefix length `b` there is a
+single sufficiently long suffix length `n` such that every admissible word of
+length `b + n` has an infinitely extendible length-`b` prefix (`split_bound`:
+`N(b + n) ≤ |extendible(b)| · N(n)`). Iterating the finite step bound gives
+`β(m)^b N(n) ≤ N(b + n) ≤ |extendible(b)| · N(n)`, and cancelling `N(n) > 0`
+yields `|extendible(b)| ≥ (2 − 2⁻ᵐ)^b` (`infinite_growth`). Note that Lean
+obtains this infinitely extendible count by splitting at one sufficiently
+long suffix and cancelling its count, whereas Lemma 9(2) of the companion
+written proof uses repeated block splitting and a limit. Finally, in
+`Readout.lean`, each length-`B` block consumes exactly `F` control bits at
+fixed read positions (`tally`, `shifted_tally`), and at every read position
+`j` the control bit is recovered directly from whether the printed letter
+`w j` differs from the preceding stationary letter (`changed`,
+`recover_prefix`). Distinct `nF`-bit prefixes of infinitely extendible
+controls therefore produce distinct `nB`-letter prefixes of infinite
+threshold words, giving `Pₖ(n) ≥ (2 − 2⁻ᵐ)^(nF/B)`.
+
 The lower bound uses only one- and two-letter arms. In the absence of
 a close single-letter repeat, k−1 consecutive symbols are distinct.
 A return at distance k−1 either repeats a pair or forces a reversed pair.
@@ -60,7 +85,7 @@ conditional threshold premises at 22, outside the small-alphabet range.
 
 ## Prior Work and Antecedents
 
-- **James D. Currie and Lucas Mol** (2019), *"The undirected repetition threshold"* (`https://doi.org/10.1007/978-3-030-28796-2_11`) (`arXiv:1904.10029v2`) — Source of the conjecture and lower bound. The lower bound is proved in Lean using short repetitions.
+- **James D. Currie and Lucas Mol** (2019), *"The undirected repetition threshold"* (`https://doi.org/10.1007/978-3-030-28796-2_11`) (`arXiv:1904.10029v2`) — Source of the undirected repetition threshold conjecture and the `k ≥ 4` lower bound formalized in `lower` (`UndirectedThreshold/Lower.lean`) via one- and two-letter repetitions; the exponential growth, binary entropy, reversed length-12 avoidance, and `k ≥ 22` upper-bound results are original contributions of the companion preprint.
 - **James D. Currie and Lucas Mol** (2021), *"The undirected repetition threshold and undirected pattern avoidance"* (`https://doi.org/10.1016/j.tcs.2021.03.010`) (`arXiv:2006.07474`) — The construction for 4 ≤ k ≤ 21 enters the threshold theorem as an explicit hypothesis.
 - Arseny M. Shur (2023), [publisher abstract of *Approaching Repetition Thresholds via Local Resampling and Entropy Compression*](https://doi.org/10.1007/978-3-031-33264-7_18). The abstract reports the alphabet bound d + O(1) for avoiding undirected powers of exponent 1 + 1/d.
 - Arseny M. Shur (2024), [publisher abstract of *Non-Constructive Upper Bounds for Repetition Thresholds*](https://doi.org/10.1007/s00224-024-10187-7). The abstract describes reversible resampling and the d + O(1) bound.

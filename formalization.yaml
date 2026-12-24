@@ -14,20 +14,20 @@ classification:
 sources:
   - title: "Exponential Growth at the Undirected Threshold on at Least 22 Letters"
     authors: ["Tyler B. Hughes"]
-    type: original-proof
+    type: paper
     id: "https://doi.org/10.5281/zenodo.25513986"
     location: "https://doi.org/10.5281/zenodo.25513986"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
-    note: "Companion result. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis."
+    note: "Companion preprint presenting the original exponential growth, limiting binary entropy, reversed length-12 avoidance, and k ≥ 22 threshold upper-bound results formalized here (density, submultiplicative, growth, existence, entropy, upper, and the k ≥ 22 side of threshold). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis."
   - title: "The undirected repetition threshold"
     authors: ["James D. Currie", "Lucas Mol"]
     id: "https://doi.org/10.1007/978-3-030-28796-2_11"
     location: "WORDS 2019, arXiv:1904.10029v2"
     type: paper
-    relationship: background
-    author_endorsement: n/a
-    note: "Source of the conjecture and lower bound. The lower bound is proved in Lean using short repetitions."
+    relationship: formalizes
+    author_endorsement: not-contacted
+    note: "Source of the undirected repetition threshold conjecture and the k ≥ 4 lower bound formalized in lower (UndirectedThreshold/Lower.lean) via one- and two-letter repetitions; the exponential growth, binary entropy, reversed length-12 avoidance, and k ≥ 22 upper-bound results in this package are original contributions of the companion preprint."
   - title: "The undirected repetition threshold and undirected pattern avoidance"
     authors: ["James D. Currie", "Lucas Mol"]
     id: "https://doi.org/10.1016/j.tcs.2021.03.010"
