@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "intersection_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "data_rows",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "swap",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hold",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "slack",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "block_len": {
+      "auxiliary": false,
+      "key": "block_len",
+      "note": "Positions in that block",
+      "ratio": null,
+      "raw": "315",
+      "tex": "315",
+      "word": "three hundred fifteen"
+    },
+    "intersections": {
+      "auxiliary": false,
+      "key": "intersections",
+      "note": "Empty short-arm tests",
+      "ratio": null,
+      "raw": "152460",
+      "tex": "152{,}460",
+      "word": "one hundred fifty-two thousand four hundred sixty"
+    },
+    "readings": {
+      "auxiliary": false,
+      "key": "readings",
+      "note": "Bits per block at k=22",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    }
+  }
+}
