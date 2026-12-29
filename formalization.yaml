@@ -33,9 +33,9 @@ sources:
     id: "https://doi.org/10.1016/j.tcs.2021.03.010"
     location: "Theoretical Computer Science 866 (2021), 56–69, arXiv:2006.07474"
     type: paper
-    relationship: background
-    author_endorsement: n/a
-    note: "The construction for 4 ≤ k ≤ 21 enters the threshold theorem as an explicit hypothesis."
+    relationship: formalizes
+    author_endorsement: not-contacted
+    note: "lower formalizes the inequality URT(k) ≥ (k−1)/(k−2) for k ≥ 4 in Theorem 3, which restates Theorem 6 of the 2019 paper. The other part of that theorem, that the longest undirected (k−1)/(k−2)-free word has length k+3, is not formalized. Theorem 5, the construction for 4 ≤ k ≤ 21, is not proved in Lean. It enters the threshold theorem as an explicit hypothesis."
   - title: "Approaching repetition thresholds via local resampling and entropy compression"
     authors: ["Arseny M. Shur"]
     id: "https://doi.org/10.1007/978-3-031-33264-7_18"
@@ -114,7 +114,7 @@ automation:
         wall_time: "not tracked"
         hardware: "automated review"
   spend_usd: "not tracked"
-  notes: "The human maintainer built and operated the workflow. AI systems handled mathematical discovery, Lean 4 formalization and automated checking. Lean 4.35.0 checked the proof terms. Individual model identifiers are omitted from the public export. No human mathematician has yet refereed the proof."
+  notes: "The human maintainer built and operated the workflow. AI systems handled mathematical discovery, Lean 4 formalization and automated checking. Lean 4.35.0 checked the proof terms. Individual model identifiers are omitted from the manuscript; this metadata file records them in automation.methods. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "The corollary uses IsGLB over avoidable real exponents in (1,2]. The small-alphabet construction is a premise for k ≤ 21. The lower bound is proved in Lean. The asymptotic lower bound uses eventual inequalities for every positive epsilon."
