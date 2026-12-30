@@ -1,6 +1,13 @@
 # Proof: Exponential growth at the Currie–Mol undirected repetition threshold
 
-Fix an integer $k \ge 22$ and set
+For every integer $k \ge 0$, let $\Sigma_k = \{0,\ldots,k-1\}$ and $D = \max(k-2,0)$. Write $\mathcal{W}_k$ for the set of right-infinite good words over $\Sigma_k$, indexed from zero. A word is good if it satisfies both of the following conditions.
+
+1. **Condition 1.** The word is a threshold word. Whenever two equal or mutually reversed factors of length $a \ge 1$ start $p \ge a$ positions apart, $Da \le p$. Such a pair of arms forms an undirected power of exponent $1+a/p$.
+2. **Condition 2.** No two length-$12$ factors are reversals of each other, even at overlapping or coincident starts.
+
+For $n \ge 0$, let $P_k(n)$ count the distinct length-$n$ prefixes of words in $\mathcal{W}_k$.
+
+For the construction, fix an integer $k \ge 22$ and set
 $$
 D = k - 2,\quad L = k - 1,\quad q = \lfloor k/3 \rfloor,\quad c = k - q,\quad
 M = \lfloor (L - 3)/6 \rfloor = \lfloor (k - 4)/6 \rfloor,\quad m = M - 2,\quad B = cL.
@@ -22,7 +29,9 @@ The proof constructs an explicit map $\Phi_k : \{0, 1\}^{\mathbb{N}} \to \Sigma_
 3. **Section 3 (Fixed anchors, global reversal exclusion, and mod-$B$ synchronization, Lemmas 4–5):** Fixes $\lceil c/6 \rceil$ mobile registers $H$ and the non-site $A$-registers, proving symbolically for all $k \ge 22$ that Condition 2 (zero length-$12$ reversed pairs anywhere) holds and every ordinary match of length $a \ge 12$ has separation $p = dB$ for a positive integer $d$.
 4. **Section 4 (Mod-$4$ and mod-$5$ clock columns, case split on $d$, and bit recovery, Lemmas 6–8):** Assigns two sites $j_4, j_5$ to deterministic period-$4$ and period-$5$ clock cycles, proves by an explicit $d = 1$ vs. $d \ge 2$ case split that any violation at separation $p = dB$ has $d = 20t$ ($t \ge 1$), proves exact bit recovery and prefix injectivity of $\Phi_k$, and reduces any violation at $p = 20tB$ to an equal pair of length $4mt$ at separation $20tF$ in the binary control sequence $\mathbf{b}$.
 5. **Section 5 (Binary control counting, right-infinite extensions, and uniform entropy bounds, Lemmas 9–11):** Proves via an exact rational geometric-series bound (with exact slack $\frac{17}{130}$ at the smallest parameter $m = 1$) that admissible binary control sequences exist and have $E_b \ge (2 - 2^{-m})^b$ right-infinite extendible prefixes of length $b$, deduces $P_k(n) \ge (2 - 2^{-m})^{nF/B}$ for every $n \ge 1$ by submultiplicativity, and proves analytically that $h_k \ge \frac{\log_2(3/2)}{63}$ for all $k \ge 22$ and $\liminf_{k \to \infty} h_k \ge \frac{5}{36}$.
-6. **Section 6 (Threshold corollary):** Combines the Theorem for $k \ge 22$ with the published results of Currie and Mol (Theorem 6 of `arXiv:1904.10029v2` for the lower bound on $k \ge 4$, and Theorem 5 of `arXiv:2006.07474` for $4 \le k \le 21$) to conclude $\mathrm{URT}(k) = \frac{k-1}{k-2}$ for every integer $k \ge 4$.
+6. **Section 6 (Threshold corollary):** Derives the upper bound for $k \ge 22$ from the construction, proves the lower bound for $k \ge 4$ using arms of lengths one and two, and invokes the assumed threshold word for $4 \le k \le 21$ to complete the threshold proof.
+
+The lemma numbers below are internal to the proof. The density calculation in Lemma 11 proves Statement 1, and the cutting argument before Lemma 10 proves Statement 2. Lemma 10 gives Statement 3, Lemmas 9(2) and 8 give Statement 4, and Lemmas 10 and 11 give Statement 5. Section 6 proves Statements 6, 7 and 8 in order.
 
 ---
 
@@ -457,6 +466,16 @@ $$
 $$
 Taking $u$-th roots gives $E_b \ge \beta^b (\beta/2)^{R/u}$. Letting $u \to \infty$, we obtain $E_b \ge \beta^b$. $\square$
 
+### Cutting prefixes (Statement 2)
+
+Here $k,n,v$ are arbitrary nonnegative integers. Every infinite suffix of a good word is good. Indeed, shifting the starts of any two factors in the suffix $w[n..\infty)$ forward by $n$ gives the same factors in $w$ with the same separation. Since $D=\max(k-2,0)$ depends only on $k$, a violation of either condition in the suffix would be a violation in $w$.
+
+Cut a prefix counted by $P_k(n+v)$ into $xy$ with $|x|=n$ and $|y|=v$. If $w \in \mathcal{W}_k$ extends $xy$, then $x$ is a prefix of $w$ and $y$ is a prefix of $w[n..\infty)$. Concatenation recovers $xy$ from $(x,y)$, so the cut is injective and
+$$
+P_k(n+v) \le P_k(n)P_k(v).
+$$
+If $\mathcal{W}_k$ is nonempty, then $P_k(0)=1$ since the empty prefix is unique. Otherwise all the counts are zero, as for $k=0$ (no infinite word) and $k=1$ (the constant word has a length-$12$ palindrome). Thus equality holds whenever $n=0$ or $v=0$. $\square$
+
 ### Lemma 10 (Prefix lower bound for every $n \ge 1$ and existence of $h_k$)
 *For every integer $k \ge 22$ and every integer $n \ge 1$,*
 $$
@@ -469,11 +488,7 @@ $$
 P_k(uB) \ \ge\ E_{uF} \ \ge\ \beta^{uF} \qquad \text{for every } u \ge 1.
 $$
 
-Next, observe that both Conditions 1 and 2 are factor-avoidance properties, so $\mathcal{W}_k$ is closed under taking infinite suffixes: if $w \in \mathcal{W}_k$ has prefix $xy$ with $|x| = n$ and $|y| = n'$, then $x$ is a length-$n$ prefix of $w \in \mathcal{W}_k$ and $y$ is a length-$n'$ prefix of the suffix $w[n..\infty) \in \mathcal{W}_k$. Hence
-$$
-P_k(n + n') \ \le\ P_k(n) P_k(n') \qquad \text{for all } n, n' \ge 1.
-$$
-By induction on the multiplier $B$, $P_k(nB) \le P_k(n)^B$ for every $n \ge 1$. Taking $u = n$ above yields
+By Statement 2 and induction on the multiplier $B$, $P_k(nB) \le P_k(n)^B$ for every $n \ge 1$. Taking $u = n$ above yields
 $$
 P_k(n)^B \ \ge\ P_k(nB) \ \ge\ \beta^{nF},
 $$
@@ -525,20 +540,40 @@ $$
 \qquad \square
 $$
 
-Lemmas 10 and 11 complete the proof of the Theorem.
+Since $B>0$, the minimum of $F/B$ above gives $B \le 63F$ with equality exactly at $k=22$ (Statement 1). Taking $h(k)=h_k$ for $k \ge 22$ and $h(k)=0$ otherwise gives the sequence in Statement 5 by Lemmas 10 and 11.
 
 ---
 
 ## 6. Proof of the Threshold Corollary
 
-For every integer $k \ge 22$, Lemma 9(2) and Lemma 8 produce an infinite word $w \in \mathcal{W}_k$, which is undirected $\alpha_k^+$-free for $\alpha_k = \frac{k - 1}{k - 2} \in (1, 2)$. For every real (or rational) $r \in (\alpha_k, 2]$, every undirected $r'$-power with rational exponent $r' \ge r$ satisfies $r' > \alpha_k$ and is therefore absent from $w$; hence $w$ is undirected $r$-free, so undirected $r$-powers are $k$-avoidable. Taking the infimum in the Section 1 definition yields
+For $k \ge 4$, put $\alpha_k = (k-1)/(k-2)$. In this section $\mathcal{A}_k$ denotes the set of avoidable real exponents $r \in (1,2]$, those for which some right-infinite word over $\Sigma_k$ has every undirected power of exponent strictly less than $r$. Write $\mathrm{URT}(k)=\inf\mathcal{A}_k$.
+
+### Upper bound (Statement 6)
+
+For every integer $k \ge 22$, Lemma 9(2) and Lemma 8 produce an infinite word $w \in \mathcal{W}_k$, which is undirected $\alpha_k^+$-free for $\alpha_k = \frac{k - 1}{k - 2} \in (1, 2)$. For every real (or rational) $r \in (\alpha_k, 2]$, every undirected $r'$-power with rational exponent $r' \ge r$ satisfies $r' > \alpha_k$ and is therefore absent from $w$; hence $w$ is undirected $r$-free, so undirected $r$-powers are $k$-avoidable. Thus $(\alpha_k,2] \subseteq \mathcal{A}_k$, giving
 $$
 \mathrm{URT}(k) \ \le\ \inf(\alpha_k, 2] = \frac{k - 1}{k - 2} \qquad \text{for all } k \ge 22.
 $$
 
-For $4 \le k \le 21$, Theorem 5 of Currie and Mol (*The undirected repetition threshold and undirected pattern avoidance*, *Theoret. Comput. Sci.* 866 (2021), 56–69, `arXiv:2006.07474`) constructs an infinite undirected $\big(\frac{k-1}{k-2}\big)^+$-free word over $\Sigma_k$, giving $\mathrm{URT}(k) \le \frac{k - 1}{k - 2}$ for $4 \le k \le 21$.
+### Lower bound (Statement 7)
 
-Finally, for every integer $k \ge 4$, Theorem 6 of Currie and Mol (*The undirected repetition threshold*, `arXiv:1904.10029v2`, June 2019; restated as Theorem 3 of `arXiv:2006.07474`) proves the matching lower bound $\mathrm{URT}(k) \ge \frac{k - 1}{k - 2}$ (showing that the longest $k$-ary undirected $\frac{k-1}{k-2}$-free word has length $k + 3$). Combining the upper and lower bounds gives
+We prove the lower bound of Currie and Mol (Theorem 6 of `arXiv:1904.10029v2`, Theorem 3 of `arXiv:2006.07474`). Fix $k \ge 4$ and suppose that some $r \in \mathcal{A}_k$ satisfies $r < \alpha_k$. In a word $w$ witnessing avoidability, every undirected power then satisfies $1+a/p < \alpha_k$, so $p > (k-2)a$.
+
+With arms of length one this forces every window of $k-1$ consecutive letters to have distinct entries. For each $i \ge 0$, consider the window $w_i \cdots w_{i+k-2}$. The next letter $w_{i+k-1}$ differs from the last $k-2$ entries of this window. Assign the bit $b_i=1$ if it equals the outgoing letter $w_i$, and $b_i=0$ if it equals the unique missing letter. These exhaust the possibilities. Sliding the window one place leaves the missing letter unchanged for bit $1$ and makes $w_i$ the new missing letter for bit $0$.
+
+Write $x=w_i$, $y=w_{i+1}$ and let $z$ be the letter missing from this window. The first two outgoing letters are $x$ and $y$. Consider three bit patterns starting at $i$.
+
+- $11$ appends $xy$ starting at $i+k-1$, repeating $xy$ at distance $k-1$.
+- $000$ appends $zxy$ starting at $i+k-1$, since the first two slides make $x$ and then $y$ missing. Thus $xy$ repeats at distance $k$.
+- $010$ appends $zyx$ starting at $i+k-1$, since the second slide appends $y$ and leaves $x$ missing. Thus $yx$ occurs at distance $k$ from $xy$.
+
+Each case gives arms of length two with $2 \le p \le k \le 2(k-2)$, a contradiction. Yet every five consecutive bits contain one of these patterns. In the absence of $11$, any $1$ among the middle three bits is flanked by zeros, giving $010$. If there is no such $1$, the middle three bits are $000$. This proves $\alpha_k \le r$ for every $r \in \mathcal{A}_k$. $\square$
+
+### Threshold (Statement 8)
+
+For $4 \le k \le 21$, assume as in Statement 8 that a right-infinite threshold word exists over $\Sigma_k$. Its powers have exponent at most $\alpha_k$, so it gives $(\alpha_k,2] \subseteq \mathcal{A}_k$ just as in Statement 6. Theorem 5 of Currie and Mol (*The undirected repetition threshold and undirected pattern avoidance*, *Theoret. Comput. Sci.* 866 (2021), 56–69, `arXiv:2006.07474`) supplies this hypothesis.
+
+Thus for every $k \ge 4$, Statement 7 makes $\alpha_k$ a lower bound of $\mathcal{A}_k$, and no larger number is a lower bound since $\alpha_k < 2$ and $(\alpha_k,2] \subseteq \mathcal{A}_k$. Hence
 $$
 \mathrm{URT}(k) = \frac{k - 1}{k - 2} \qquad \text{for every integer } k \ge 4,
 $$
