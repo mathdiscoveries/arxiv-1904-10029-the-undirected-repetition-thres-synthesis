@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "UndirectedThreshold/Verify.lean",
-  "declarations_verified": 152,
-  "axioms_stdout_sha256": "010fe4609defd2a588bf7180e45c038cb3db4077b53e816c411236d1365cf346",
+  "print_axioms_statements": 152,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -347,6 +346,908 @@
     },
     "errors": []
   },
+  "target": "UndirectedThreshold",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "UndirectedThreshold/Sanity.lean",
+  "source_files": 35,
+  "sources_sha256": "b563fcc539de9d9bcd4b903782ee914f86b4ca370a4cfcf404c65c52679eddd4",
+  "per_file_sha256": {
+    "UndirectedThreshold.lean": "14b75119800c33ba208e47b659249f809ba68361474eeb5178d2405fd0b8e654",
+    "UndirectedThreshold/Anchors.lean": "e7da8ab2ddf9b88c13e0b17462c1f3c35d91eefd2f0e58145237a25dbf909b2a",
+    "UndirectedThreshold/Binary.lean": "b1b15f196deb14b45fd04fd42448d03a281ab665446a10024f7e7998f7f8ec6d",
+    "UndirectedThreshold/Clocks.lean": "02a753e2a1ec66f5fcbf645e8a13b846b81d658f6aa86f04884cc7ada2778257",
+    "UndirectedThreshold/Combine.lean": "c219e1722ba3f900588f1ecb503c0bce2b9c779ea925991e86a20166b1217d52",
+    "UndirectedThreshold/Correct.lean": "20171365f6d628a2bfb44394e891eba481641cb6830923f649d260f3b37e362a",
+    "UndirectedThreshold/Cycles.lean": "5f1063ab62710c630f4c9632cf2553b4ccb3dac3fbcc5841fff6662c111f6aff",
+    "UndirectedThreshold/Defs.lean": "93cdbd777fa83205ebe1eef664d647f8445687c45917794fb0dd9de0b6ecd923",
+    "UndirectedThreshold/Encoder.lean": "730a664c90b6c0071c1521f38fd8b600768cff7ca64a932af044f090d514cd23",
+    "UndirectedThreshold/Entropy.lean": "289ea1746aa7c4d00c22e31a0f1e77e161b45da0dd08b8089cbf91dfd86024ed",
+    "UndirectedThreshold/Extensions.lean": "f0559f20f01277be19b1036b2e2c138338e9b4e5819445b62a9817706a469014",
+    "UndirectedThreshold/Finish.lean": "6de84dd991da1b36d39b7178956053ff3f7f495004ad6f13fb3ed40c2471417e",
+    "UndirectedThreshold/Finite.lean": "4933f3cefc934459a33534d494985e95b0621aa6289b029865ca5b24c5205f9b",
+    "UndirectedThreshold/Frequency.lean": "1ca51fb3ff5f809ff7d9167a3284ca34f22270a9e67fa7927b991af9315af9db",
+    "UndirectedThreshold/Gap.lean": "8077c2d3983cd6251c1db5a7e3885021efce87c2c549e3085ed709bb6b76bd95",
+    "UndirectedThreshold/Long.lean": "6a0b10dba51927e12659b0f041b5c743fa256ac3e6731807153313c5ec68e920",
+    "UndirectedThreshold/Lower.lean": "54a91f03aae52ec47120240aa3fc2499adece483d5d712633f5e812c8a5391fd",
+    "UndirectedThreshold/Masks.lean": "2980c7279f39a388913aec725269a8007a7077dc73b615341fd539883f80a280",
+    "UndirectedThreshold/Missing.lean": "aa12430a882b6e2254a2998798cb23faef6da2b125f4c0b3618cf921c535335d",
+    "UndirectedThreshold/Mobile.lean": "6d078bb8bb96288ea51945b8ebabe4ea77dc9faf51cc08e8642eda5e354a92e0",
+    "UndirectedThreshold/Phase.lean": "bc51dc1ea481374c05928f300a6684be3a7cca3bcd02c7fb61e3dcc63e98e651",
+    "UndirectedThreshold/Predecessor.lean": "f53e9d03328f105af6ad105c13301a512f3f649bc8e42397d2cb3ad782a9acf3",
+    "UndirectedThreshold/Prefix.lean": "b2e7b4bd315deb0fcfe861aaee78cabc048890c26dee880fdb0b249237afc97a",
+    "UndirectedThreshold/Readout.lean": "8d97a501bfeaa8d232ef6e8bff933a703e051714fc0ef9e4976a70618b904926",
+    "UndirectedThreshold/Reduce.lean": "4e42d90f2649fce795b41ea7c0e844e69bc37d9d4945ad6d5d537b5edeb3eeb8",
+    "UndirectedThreshold/Registers.lean": "a8aeee33af60cc4cf654591dec7233c483e01dff40f3f02a97dab20dec4f326c",
+    "UndirectedThreshold/Rows.lean": "d0716127a52cf93791b19170186f3022c1c4dd766444e4f997ead37059570bb2",
+    "UndirectedThreshold/Sanity.lean": "c9802115e75581795fcf24986a555a6729ec9aa49382ab042f48db8f2ab16432",
+    "UndirectedThreshold/Separation.lean": "0421e71731587d0c705d94e7911ac3e9ee8013891e49b3694ae739d95d780468",
+    "UndirectedThreshold/Shrink.lean": "16a8372ed3ca6c53ae65389b4fc6502b16b9e315157ce25edc348b4099c7b7ec",
+    "UndirectedThreshold/Skip.lean": "f3b23c71d18c80d2a577214329465438247985b2c20acb821d95a5d20862bc9d",
+    "UndirectedThreshold/Trail.lean": "38beecaeb998d34f0e9c470274ffdb00b16dc5d487ba93f7abf63768b2809da6",
+    "UndirectedThreshold/Transfer.lean": "0b40b95069ae648515f9810c334b2dbc76cb95b6e41a80bd7d530ae741545c7b",
+    "UndirectedThreshold/Verify.lean": "ea1e39e3f4b46b3bebcc79de9a8f793ab614966c0293cfad9a3ac0d369017b56",
+    "UndirectedThreshold/Windows.lean": "ef7286b0392377e4883e9391b9eb9836e3057866af555d54c03a4af396a8c694"
+  },
+  "inputs_sha256": {
+    "UndirectedThreshold/Verify.lean": "ea1e39e3f4b46b3bebcc79de9a8f793ab614966c0293cfad9a3ac0d369017b56",
+    "UndirectedThreshold.lean": "14b75119800c33ba208e47b659249f809ba68361474eeb5178d2405fd0b8e654",
+    "UndirectedThreshold/Anchors.lean": "e7da8ab2ddf9b88c13e0b17462c1f3c35d91eefd2f0e58145237a25dbf909b2a",
+    "UndirectedThreshold/Binary.lean": "b1b15f196deb14b45fd04fd42448d03a281ab665446a10024f7e7998f7f8ec6d",
+    "UndirectedThreshold/Clocks.lean": "02a753e2a1ec66f5fcbf645e8a13b846b81d658f6aa86f04884cc7ada2778257",
+    "UndirectedThreshold/Combine.lean": "c219e1722ba3f900588f1ecb503c0bce2b9c779ea925991e86a20166b1217d52",
+    "UndirectedThreshold/Correct.lean": "20171365f6d628a2bfb44394e891eba481641cb6830923f649d260f3b37e362a",
+    "UndirectedThreshold/Cycles.lean": "5f1063ab62710c630f4c9632cf2553b4ccb3dac3fbcc5841fff6662c111f6aff",
+    "UndirectedThreshold/Defs.lean": "93cdbd777fa83205ebe1eef664d647f8445687c45917794fb0dd9de0b6ecd923",
+    "UndirectedThreshold/Encoder.lean": "730a664c90b6c0071c1521f38fd8b600768cff7ca64a932af044f090d514cd23",
+    "UndirectedThreshold/Entropy.lean": "289ea1746aa7c4d00c22e31a0f1e77e161b45da0dd08b8089cbf91dfd86024ed",
+    "UndirectedThreshold/Extensions.lean": "f0559f20f01277be19b1036b2e2c138338e9b4e5819445b62a9817706a469014",
+    "UndirectedThreshold/Finish.lean": "6de84dd991da1b36d39b7178956053ff3f7f495004ad6f13fb3ed40c2471417e",
+    "UndirectedThreshold/Finite.lean": "4933f3cefc934459a33534d494985e95b0621aa6289b029865ca5b24c5205f9b",
+    "UndirectedThreshold/Frequency.lean": "1ca51fb3ff5f809ff7d9167a3284ca34f22270a9e67fa7927b991af9315af9db",
+    "UndirectedThreshold/Gap.lean": "8077c2d3983cd6251c1db5a7e3885021efce87c2c549e3085ed709bb6b76bd95",
+    "UndirectedThreshold/Long.lean": "6a0b10dba51927e12659b0f041b5c743fa256ac3e6731807153313c5ec68e920",
+    "UndirectedThreshold/Lower.lean": "54a91f03aae52ec47120240aa3fc2499adece483d5d712633f5e812c8a5391fd",
+    "UndirectedThreshold/Masks.lean": "2980c7279f39a388913aec725269a8007a7077dc73b615341fd539883f80a280",
+    "UndirectedThreshold/Missing.lean": "aa12430a882b6e2254a2998798cb23faef6da2b125f4c0b3618cf921c535335d",
+    "UndirectedThreshold/Mobile.lean": "6d078bb8bb96288ea51945b8ebabe4ea77dc9faf51cc08e8642eda5e354a92e0",
+    "UndirectedThreshold/Phase.lean": "bc51dc1ea481374c05928f300a6684be3a7cca3bcd02c7fb61e3dcc63e98e651",
+    "UndirectedThreshold/Predecessor.lean": "f53e9d03328f105af6ad105c13301a512f3f649bc8e42397d2cb3ad782a9acf3",
+    "UndirectedThreshold/Prefix.lean": "b2e7b4bd315deb0fcfe861aaee78cabc048890c26dee880fdb0b249237afc97a",
+    "UndirectedThreshold/Readout.lean": "8d97a501bfeaa8d232ef6e8bff933a703e051714fc0ef9e4976a70618b904926",
+    "UndirectedThreshold/Reduce.lean": "4e42d90f2649fce795b41ea7c0e844e69bc37d9d4945ad6d5d537b5edeb3eeb8",
+    "UndirectedThreshold/Registers.lean": "a8aeee33af60cc4cf654591dec7233c483e01dff40f3f02a97dab20dec4f326c",
+    "UndirectedThreshold/Rows.lean": "d0716127a52cf93791b19170186f3022c1c4dd766444e4f997ead37059570bb2",
+    "UndirectedThreshold/Separation.lean": "0421e71731587d0c705d94e7911ac3e9ee8013891e49b3694ae739d95d780468",
+    "UndirectedThreshold/Shrink.lean": "16a8372ed3ca6c53ae65389b4fc6502b16b9e315157ce25edc348b4099c7b7ec",
+    "UndirectedThreshold/Skip.lean": "f3b23c71d18c80d2a577214329465438247985b2c20acb821d95a5d20862bc9d",
+    "UndirectedThreshold/Trail.lean": "38beecaeb998d34f0e9c470274ffdb00b16dc5d487ba93f7abf63768b2809da6",
+    "UndirectedThreshold/Transfer.lean": "0b40b95069ae648515f9810c334b2dbc76cb95b6e41a80bd7d530ae741545c7b",
+    "UndirectedThreshold/Windows.lean": "ef7286b0392377e4883e9391b9eb9836e3057866af555d54c03a4af396a8c694",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c15e926eea3113cd6e562b59cbd8e53d9a8cfa0a005e245703538c14b66a6ba0"
+  },
+  "per_file_code_signatures": {
+    "UndirectedThreshold.lean": {
+      "code_sha256": "b623b116721341163fc7cec0961b83a30b7b1cef5e478c72b1150991537f3df1",
+      "code_lines": 2,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Anchors.lean": {
+      "code_sha256": "0cf53ea76893759c80947bdb108afb9b48303cc5ebea67cbebc0fcc1c29401ff",
+      "code_lines": 53,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Binary.lean": {
+      "code_sha256": "ae5c90d98465a0b7cf928abf829b0d4babb4eca71c37e0a3a211ae00a9e057b9",
+      "code_lines": 131,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Clocks.lean": {
+      "code_sha256": "c4d934fc7dc5c857f394d7cfc673f9cf3c1d838b6245a731a15e192c94a8d233",
+      "code_lines": 83,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Combine.lean": {
+      "code_sha256": "f05e63d44d028d1dc31e451ea8098951e0081bc18c6a7ff4ef2e5b8208acf77f",
+      "code_lines": 45,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Correct.lean": {
+      "code_sha256": "7e8c1728c20a094a7ff77415c893908faeea8a873eaab3716f53ecbd889acca3",
+      "code_lines": 61,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Cycles.lean": {
+      "code_sha256": "a44f9975e0bec6741f608087e88b30f815294e70add0877f10a8e2a971b5ee3f",
+      "code_lines": 78,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Defs.lean": {
+      "code_sha256": "d26816479d0fa07ef5bc2531f4e9dde74c5b2406edba7d8d4f0cda9023b992e0",
+      "code_lines": 34,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Encoder.lean": {
+      "code_sha256": "12213e3a273ce1511fbfc4ccf8ddb3b728f457ce67ca05106f4f472e1be7ed15",
+      "code_lines": 94,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Entropy.lean": {
+      "code_sha256": "8dc6d5b65af429200db4e9240f6a503da8ed14789c0417f2ecc3ed7c6f0a245d",
+      "code_lines": 152,
+      "doc_slots": [
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Extensions.lean": {
+      "code_sha256": "e34d7ed54dab6f41a340df9f179f464d1e44c621b9ef0a9aed4cdeef398e57ef",
+      "code_lines": 101,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Finish.lean": {
+      "code_sha256": "c969c07410e8303924802d3dab967f73d6ae9e7a840d876b6e5f9f8b19f0f3e2",
+      "code_lines": 46,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Finite.lean": {
+      "code_sha256": "8c3220f41c2980b5a9158d7adc65ccb8aeb758bbfe117f81ab65c099b3cc9a8a",
+      "code_lines": 113,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Frequency.lean": {
+      "code_sha256": "6ef8b2dcbededdd870b567ce02a58053f02d9ac87ec387b5c63fc2583c13be3d",
+      "code_lines": 171,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Gap.lean": {
+      "code_sha256": "5587f555bacdfa76d392736eab52c74b75478ad5502b509b7f7cb78e3d57e6b4",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Long.lean": {
+      "code_sha256": "7ac9960353d69d17fccc03c8cf6045361e9c2938bddab00953e125bb26d2d098",
+      "code_lines": 32,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Lower.lean": {
+      "code_sha256": "b3beaf5636b99b2bc2a8ad4a337cec4b60c9f9ce801f3dc279adbc322687c308",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Masks.lean": {
+      "code_sha256": "b269c255b6aba0710bb9f6ca658fdd7932341a50f93ec154b52865e0477f9af3",
+      "code_lines": 35,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Missing.lean": {
+      "code_sha256": "69ab508deab625b5771e6342dbd86fb05dcb66df74a7aaba75a32ad70f295de0",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          24,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Mobile.lean": {
+      "code_sha256": "0d3e451ce01c70de3a41a12c4c379c12d1b9729acc7700253a7433b43b12f1a9",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Phase.lean": {
+      "code_sha256": "6e484ff8bb090535f494138b6a3b8dff610f824eac375fb9a178174e471e40be",
+      "code_lines": 102,
+      "doc_slots": [
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Predecessor.lean": {
+      "code_sha256": "36a93f651db0590e9423d19e1c6fd02047e02327a63c92ea2049dee06a1ac1d5",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Prefix.lean": {
+      "code_sha256": "d623c8ae5cc35ddfb724ede1ad32b4a7d4df33874cd5ff18a9f31259cd088e95",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Readout.lean": {
+      "code_sha256": "6ddd1dbbade2c164b0d58b6ca2ab8ffd439cd361049991f8d29420356e991d4e",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Reduce.lean": {
+      "code_sha256": "63e82499194555ec0001380a49a4d5044a3c4a914471a0ce55a6386f131306e3",
+      "code_lines": 70,
+      "doc_slots": [
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Registers.lean": {
+      "code_sha256": "d2bc0aa7d63b564692b89313027e13ddc5335ac06bba3a99984415c348fd7b58",
+      "code_lines": 146,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Rows.lean": {
+      "code_sha256": "ba5fda37690dfae00e2df385e653b6cf91b632dd75e65b77734ccd623fc3236f",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Sanity.lean": {
+      "code_sha256": "5f61ded0967cb237bb517eb81bc5838540dc908741f902f3970e860aad595ef6",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Separation.lean": {
+      "code_sha256": "32b92d55164f531ca9fe9405f1a52afe54f607bfdbcfdf9c8e179f16b42d31b6",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Shrink.lean": {
+      "code_sha256": "d28aa0994640c28aba410970085b6f37d87e930e9359e0c3af449c5dd29296ca",
+      "code_lines": 49,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Skip.lean": {
+      "code_sha256": "5562d43c1b1424291dda440017f0f26e0a92383a0998b65046f87755ae8854c5",
+      "code_lines": 39,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Trail.lean": {
+      "code_sha256": "8d87b00acd44dde4f7e3f101b1ec657d6f09d124be3dd2fc9daa652d6c92633e",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Transfer.lean": {
+      "code_sha256": "36d232356307a5fdfe0e82adb1c3d437c5155cd13c2c45a1ec661f13164453dd",
+      "code_lines": 59,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Verify.lean": {
+      "code_sha256": "05aea183d5d1078652b1f3700d42ee5546c541d6955a41419a9e6d8498cba8b5",
+      "code_lines": 154,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "UndirectedThreshold/Windows.lean": {
+      "code_sha256": "098d79fea8a739432b476b5482499af07f4aff0c1a4974a2fdf0b6b2720a1441",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c15e926eea3113cd6e562b59cbd8e53d9a8cfa0a005e245703538c14b66a6ba0",
+    "lakefile.toml": "73b3cedb7c06792caddc88de07def59b862206946b7cd525f62d032976be8f51"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "UndirectedThreshold.Sanity.threshold_no",
+      "UndirectedThreshold.Sanity.boundary",
+      "UndirectedThreshold.Sanity.arms_yes",
+      "UndirectedThreshold.Sanity.bits_no",
+      "UndirectedThreshold.Sanity.no_singleton",
+      "UndirectedThreshold.Sanity.rate_yes",
+      "UndirectedThreshold.Sanity.threshold_nonvacuous",
+      "UndirectedThreshold.Sanity.direct_no",
+      "UndirectedThreshold.Sanity.alpha_yes",
+      "UndirectedThreshold.Sanity.density_nonvacuous",
+      "UndirectedThreshold.Sanity.direct_yes",
+      "UndirectedThreshold.Sanity.beta_yes",
+      "UndirectedThreshold.Sanity.sites_yes",
+      "UndirectedThreshold.Sanity.reflected_no",
+      "UndirectedThreshold.Sanity.bits_yes",
+      "UndirectedThreshold.Sanity.lower_nonvacuous",
+      "UndirectedThreshold.Sanity.mobile_yes",
+      "UndirectedThreshold.Sanity.cycle_good",
+      "UndirectedThreshold.Sanity.growth_nonvacuous",
+      "UndirectedThreshold.Sanity.avoidable_yes",
+      "UndirectedThreshold.Sanity.alpha_no",
+      "UndirectedThreshold.Sanity.existence_nonvacuous",
+      "UndirectedThreshold.Sanity.good_no",
+      "UndirectedThreshold.Sanity.prefix_no",
+      "UndirectedThreshold.Sanity.mobile_no",
+      "UndirectedThreshold.Sanity.reflected_yes",
+      "UndirectedThreshold.Sanity.count_no",
+      "UndirectedThreshold.Sanity.block_yes",
+      "UndirectedThreshold.Sanity.rate_no",
+      "UndirectedThreshold.Sanity.threshold_yes",
+      "UndirectedThreshold.Sanity.count_yes",
+      "UndirectedThreshold.Sanity.upper_nonvacuous",
+      "UndirectedThreshold.Sanity.block_no",
+      "UndirectedThreshold.Sanity.arms_no",
+      "UndirectedThreshold.Sanity.prefix_yes",
+      "UndirectedThreshold.Sanity.avoidable_no",
+      "UndirectedThreshold.Sanity.sites_no",
+      "UndirectedThreshold.Sanity.beta_no"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 17,
+    "negative_tests": 15,
+    "errors": []
+  },
+  "declarations_verified": 152,
+  "axioms_stdout_sha256": "010fe4609defd2a588bf7180e45c038cb3db4077b53e816c411236d1365cf346",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1424,905 +2325,5 @@
         "UndirectedThreshold.Sanity.threshold_no"
       ]
     }
-  },
-  "target": "UndirectedThreshold",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "UndirectedThreshold/Sanity.lean",
-  "source_files": 35,
-  "sources_sha256": "b563fcc539de9d9bcd4b903782ee914f86b4ca370a4cfcf404c65c52679eddd4",
-  "per_file_sha256": {
-    "UndirectedThreshold.lean": "14b75119800c33ba208e47b659249f809ba68361474eeb5178d2405fd0b8e654",
-    "UndirectedThreshold/Anchors.lean": "e7da8ab2ddf9b88c13e0b17462c1f3c35d91eefd2f0e58145237a25dbf909b2a",
-    "UndirectedThreshold/Binary.lean": "b1b15f196deb14b45fd04fd42448d03a281ab665446a10024f7e7998f7f8ec6d",
-    "UndirectedThreshold/Clocks.lean": "02a753e2a1ec66f5fcbf645e8a13b846b81d658f6aa86f04884cc7ada2778257",
-    "UndirectedThreshold/Combine.lean": "c219e1722ba3f900588f1ecb503c0bce2b9c779ea925991e86a20166b1217d52",
-    "UndirectedThreshold/Correct.lean": "20171365f6d628a2bfb44394e891eba481641cb6830923f649d260f3b37e362a",
-    "UndirectedThreshold/Cycles.lean": "5f1063ab62710c630f4c9632cf2553b4ccb3dac3fbcc5841fff6662c111f6aff",
-    "UndirectedThreshold/Defs.lean": "93cdbd777fa83205ebe1eef664d647f8445687c45917794fb0dd9de0b6ecd923",
-    "UndirectedThreshold/Encoder.lean": "730a664c90b6c0071c1521f38fd8b600768cff7ca64a932af044f090d514cd23",
-    "UndirectedThreshold/Entropy.lean": "289ea1746aa7c4d00c22e31a0f1e77e161b45da0dd08b8089cbf91dfd86024ed",
-    "UndirectedThreshold/Extensions.lean": "f0559f20f01277be19b1036b2e2c138338e9b4e5819445b62a9817706a469014",
-    "UndirectedThreshold/Finish.lean": "6de84dd991da1b36d39b7178956053ff3f7f495004ad6f13fb3ed40c2471417e",
-    "UndirectedThreshold/Finite.lean": "4933f3cefc934459a33534d494985e95b0621aa6289b029865ca5b24c5205f9b",
-    "UndirectedThreshold/Frequency.lean": "1ca51fb3ff5f809ff7d9167a3284ca34f22270a9e67fa7927b991af9315af9db",
-    "UndirectedThreshold/Gap.lean": "8077c2d3983cd6251c1db5a7e3885021efce87c2c549e3085ed709bb6b76bd95",
-    "UndirectedThreshold/Long.lean": "6a0b10dba51927e12659b0f041b5c743fa256ac3e6731807153313c5ec68e920",
-    "UndirectedThreshold/Lower.lean": "54a91f03aae52ec47120240aa3fc2499adece483d5d712633f5e812c8a5391fd",
-    "UndirectedThreshold/Masks.lean": "2980c7279f39a388913aec725269a8007a7077dc73b615341fd539883f80a280",
-    "UndirectedThreshold/Missing.lean": "aa12430a882b6e2254a2998798cb23faef6da2b125f4c0b3618cf921c535335d",
-    "UndirectedThreshold/Mobile.lean": "6d078bb8bb96288ea51945b8ebabe4ea77dc9faf51cc08e8642eda5e354a92e0",
-    "UndirectedThreshold/Phase.lean": "bc51dc1ea481374c05928f300a6684be3a7cca3bcd02c7fb61e3dcc63e98e651",
-    "UndirectedThreshold/Predecessor.lean": "f53e9d03328f105af6ad105c13301a512f3f649bc8e42397d2cb3ad782a9acf3",
-    "UndirectedThreshold/Prefix.lean": "b2e7b4bd315deb0fcfe861aaee78cabc048890c26dee880fdb0b249237afc97a",
-    "UndirectedThreshold/Readout.lean": "8d97a501bfeaa8d232ef6e8bff933a703e051714fc0ef9e4976a70618b904926",
-    "UndirectedThreshold/Reduce.lean": "4e42d90f2649fce795b41ea7c0e844e69bc37d9d4945ad6d5d537b5edeb3eeb8",
-    "UndirectedThreshold/Registers.lean": "a8aeee33af60cc4cf654591dec7233c483e01dff40f3f02a97dab20dec4f326c",
-    "UndirectedThreshold/Rows.lean": "d0716127a52cf93791b19170186f3022c1c4dd766444e4f997ead37059570bb2",
-    "UndirectedThreshold/Sanity.lean": "c9802115e75581795fcf24986a555a6729ec9aa49382ab042f48db8f2ab16432",
-    "UndirectedThreshold/Separation.lean": "0421e71731587d0c705d94e7911ac3e9ee8013891e49b3694ae739d95d780468",
-    "UndirectedThreshold/Shrink.lean": "16a8372ed3ca6c53ae65389b4fc6502b16b9e315157ce25edc348b4099c7b7ec",
-    "UndirectedThreshold/Skip.lean": "f3b23c71d18c80d2a577214329465438247985b2c20acb821d95a5d20862bc9d",
-    "UndirectedThreshold/Trail.lean": "38beecaeb998d34f0e9c470274ffdb00b16dc5d487ba93f7abf63768b2809da6",
-    "UndirectedThreshold/Transfer.lean": "0b40b95069ae648515f9810c334b2dbc76cb95b6e41a80bd7d530ae741545c7b",
-    "UndirectedThreshold/Verify.lean": "ea1e39e3f4b46b3bebcc79de9a8f793ab614966c0293cfad9a3ac0d369017b56",
-    "UndirectedThreshold/Windows.lean": "ef7286b0392377e4883e9391b9eb9836e3057866af555d54c03a4af396a8c694"
-  },
-  "inputs_sha256": {
-    "UndirectedThreshold/Verify.lean": "ea1e39e3f4b46b3bebcc79de9a8f793ab614966c0293cfad9a3ac0d369017b56",
-    "UndirectedThreshold.lean": "14b75119800c33ba208e47b659249f809ba68361474eeb5178d2405fd0b8e654",
-    "UndirectedThreshold/Anchors.lean": "e7da8ab2ddf9b88c13e0b17462c1f3c35d91eefd2f0e58145237a25dbf909b2a",
-    "UndirectedThreshold/Binary.lean": "b1b15f196deb14b45fd04fd42448d03a281ab665446a10024f7e7998f7f8ec6d",
-    "UndirectedThreshold/Clocks.lean": "02a753e2a1ec66f5fcbf645e8a13b846b81d658f6aa86f04884cc7ada2778257",
-    "UndirectedThreshold/Combine.lean": "c219e1722ba3f900588f1ecb503c0bce2b9c779ea925991e86a20166b1217d52",
-    "UndirectedThreshold/Correct.lean": "20171365f6d628a2bfb44394e891eba481641cb6830923f649d260f3b37e362a",
-    "UndirectedThreshold/Cycles.lean": "5f1063ab62710c630f4c9632cf2553b4ccb3dac3fbcc5841fff6662c111f6aff",
-    "UndirectedThreshold/Defs.lean": "93cdbd777fa83205ebe1eef664d647f8445687c45917794fb0dd9de0b6ecd923",
-    "UndirectedThreshold/Encoder.lean": "730a664c90b6c0071c1521f38fd8b600768cff7ca64a932af044f090d514cd23",
-    "UndirectedThreshold/Entropy.lean": "289ea1746aa7c4d00c22e31a0f1e77e161b45da0dd08b8089cbf91dfd86024ed",
-    "UndirectedThreshold/Extensions.lean": "f0559f20f01277be19b1036b2e2c138338e9b4e5819445b62a9817706a469014",
-    "UndirectedThreshold/Finish.lean": "6de84dd991da1b36d39b7178956053ff3f7f495004ad6f13fb3ed40c2471417e",
-    "UndirectedThreshold/Finite.lean": "4933f3cefc934459a33534d494985e95b0621aa6289b029865ca5b24c5205f9b",
-    "UndirectedThreshold/Frequency.lean": "1ca51fb3ff5f809ff7d9167a3284ca34f22270a9e67fa7927b991af9315af9db",
-    "UndirectedThreshold/Gap.lean": "8077c2d3983cd6251c1db5a7e3885021efce87c2c549e3085ed709bb6b76bd95",
-    "UndirectedThreshold/Long.lean": "6a0b10dba51927e12659b0f041b5c743fa256ac3e6731807153313c5ec68e920",
-    "UndirectedThreshold/Lower.lean": "54a91f03aae52ec47120240aa3fc2499adece483d5d712633f5e812c8a5391fd",
-    "UndirectedThreshold/Masks.lean": "2980c7279f39a388913aec725269a8007a7077dc73b615341fd539883f80a280",
-    "UndirectedThreshold/Missing.lean": "aa12430a882b6e2254a2998798cb23faef6da2b125f4c0b3618cf921c535335d",
-    "UndirectedThreshold/Mobile.lean": "6d078bb8bb96288ea51945b8ebabe4ea77dc9faf51cc08e8642eda5e354a92e0",
-    "UndirectedThreshold/Phase.lean": "bc51dc1ea481374c05928f300a6684be3a7cca3bcd02c7fb61e3dcc63e98e651",
-    "UndirectedThreshold/Predecessor.lean": "f53e9d03328f105af6ad105c13301a512f3f649bc8e42397d2cb3ad782a9acf3",
-    "UndirectedThreshold/Prefix.lean": "b2e7b4bd315deb0fcfe861aaee78cabc048890c26dee880fdb0b249237afc97a",
-    "UndirectedThreshold/Readout.lean": "8d97a501bfeaa8d232ef6e8bff933a703e051714fc0ef9e4976a70618b904926",
-    "UndirectedThreshold/Reduce.lean": "4e42d90f2649fce795b41ea7c0e844e69bc37d9d4945ad6d5d537b5edeb3eeb8",
-    "UndirectedThreshold/Registers.lean": "a8aeee33af60cc4cf654591dec7233c483e01dff40f3f02a97dab20dec4f326c",
-    "UndirectedThreshold/Rows.lean": "d0716127a52cf93791b19170186f3022c1c4dd766444e4f997ead37059570bb2",
-    "UndirectedThreshold/Separation.lean": "0421e71731587d0c705d94e7911ac3e9ee8013891e49b3694ae739d95d780468",
-    "UndirectedThreshold/Shrink.lean": "16a8372ed3ca6c53ae65389b4fc6502b16b9e315157ce25edc348b4099c7b7ec",
-    "UndirectedThreshold/Skip.lean": "f3b23c71d18c80d2a577214329465438247985b2c20acb821d95a5d20862bc9d",
-    "UndirectedThreshold/Trail.lean": "38beecaeb998d34f0e9c470274ffdb00b16dc5d487ba93f7abf63768b2809da6",
-    "UndirectedThreshold/Transfer.lean": "0b40b95069ae648515f9810c334b2dbc76cb95b6e41a80bd7d530ae741545c7b",
-    "UndirectedThreshold/Windows.lean": "ef7286b0392377e4883e9391b9eb9836e3057866af555d54c03a4af396a8c694",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "c15e926eea3113cd6e562b59cbd8e53d9a8cfa0a005e245703538c14b66a6ba0"
-  },
-  "per_file_code_signatures": {
-    "UndirectedThreshold.lean": {
-      "code_sha256": "b623b116721341163fc7cec0961b83a30b7b1cef5e478c72b1150991537f3df1",
-      "code_lines": 2,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Anchors.lean": {
-      "code_sha256": "0cf53ea76893759c80947bdb108afb9b48303cc5ebea67cbebc0fcc1c29401ff",
-      "code_lines": 53,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Binary.lean": {
-      "code_sha256": "ae5c90d98465a0b7cf928abf829b0d4babb4eca71c37e0a3a211ae00a9e057b9",
-      "code_lines": 131,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Clocks.lean": {
-      "code_sha256": "c4d934fc7dc5c857f394d7cfc673f9cf3c1d838b6245a731a15e192c94a8d233",
-      "code_lines": 83,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Combine.lean": {
-      "code_sha256": "f05e63d44d028d1dc31e451ea8098951e0081bc18c6a7ff4ef2e5b8208acf77f",
-      "code_lines": 45,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Correct.lean": {
-      "code_sha256": "7e8c1728c20a094a7ff77415c893908faeea8a873eaab3716f53ecbd889acca3",
-      "code_lines": 61,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Cycles.lean": {
-      "code_sha256": "a44f9975e0bec6741f608087e88b30f815294e70add0877f10a8e2a971b5ee3f",
-      "code_lines": 78,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Defs.lean": {
-      "code_sha256": "d26816479d0fa07ef5bc2531f4e9dde74c5b2406edba7d8d4f0cda9023b992e0",
-      "code_lines": 34,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Encoder.lean": {
-      "code_sha256": "12213e3a273ce1511fbfc4ccf8ddb3b728f457ce67ca05106f4f472e1be7ed15",
-      "code_lines": 94,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Entropy.lean": {
-      "code_sha256": "8dc6d5b65af429200db4e9240f6a503da8ed14789c0417f2ecc3ed7c6f0a245d",
-      "code_lines": 152,
-      "doc_slots": [
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Extensions.lean": {
-      "code_sha256": "e34d7ed54dab6f41a340df9f179f464d1e44c621b9ef0a9aed4cdeef398e57ef",
-      "code_lines": 101,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Finish.lean": {
-      "code_sha256": "c969c07410e8303924802d3dab967f73d6ae9e7a840d876b6e5f9f8b19f0f3e2",
-      "code_lines": 46,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Finite.lean": {
-      "code_sha256": "8c3220f41c2980b5a9158d7adc65ccb8aeb758bbfe117f81ab65c099b3cc9a8a",
-      "code_lines": 113,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Frequency.lean": {
-      "code_sha256": "6ef8b2dcbededdd870b567ce02a58053f02d9ac87ec387b5c63fc2583c13be3d",
-      "code_lines": 171,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Gap.lean": {
-      "code_sha256": "5587f555bacdfa76d392736eab52c74b75478ad5502b509b7f7cb78e3d57e6b4",
-      "code_lines": 125,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Long.lean": {
-      "code_sha256": "7ac9960353d69d17fccc03c8cf6045361e9c2938bddab00953e125bb26d2d098",
-      "code_lines": 32,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Lower.lean": {
-      "code_sha256": "b3beaf5636b99b2bc2a8ad4a337cec4b60c9f9ce801f3dc279adbc322687c308",
-      "code_lines": 115,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Masks.lean": {
-      "code_sha256": "b269c255b6aba0710bb9f6ca658fdd7932341a50f93ec154b52865e0477f9af3",
-      "code_lines": 35,
-      "doc_slots": [
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Missing.lean": {
-      "code_sha256": "69ab508deab625b5771e6342dbd86fb05dcb66df74a7aaba75a32ad70f295de0",
-      "code_lines": 86,
-      "doc_slots": [
-        [
-          24,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Mobile.lean": {
-      "code_sha256": "0d3e451ce01c70de3a41a12c4c379c12d1b9729acc7700253a7433b43b12f1a9",
-      "code_lines": 135,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Phase.lean": {
-      "code_sha256": "6e484ff8bb090535f494138b6a3b8dff610f824eac375fb9a178174e471e40be",
-      "code_lines": 102,
-      "doc_slots": [
-        [
-          25,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Predecessor.lean": {
-      "code_sha256": "36a93f651db0590e9423d19e1c6fd02047e02327a63c92ea2049dee06a1ac1d5",
-      "code_lines": 93,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Prefix.lean": {
-      "code_sha256": "d623c8ae5cc35ddfb724ede1ad32b4a7d4df33874cd5ff18a9f31259cd088e95",
-      "code_lines": 93,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          76,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Readout.lean": {
-      "code_sha256": "6ddd1dbbade2c164b0d58b6ca2ab8ffd439cd361049991f8d29420356e991d4e",
-      "code_lines": 96,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Reduce.lean": {
-      "code_sha256": "63e82499194555ec0001380a49a4d5044a3c4a914471a0ce55a6386f131306e3",
-      "code_lines": 70,
-      "doc_slots": [
-        [
-          37,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Registers.lean": {
-      "code_sha256": "d2bc0aa7d63b564692b89313027e13ddc5335ac06bba3a99984415c348fd7b58",
-      "code_lines": 146,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Rows.lean": {
-      "code_sha256": "ba5fda37690dfae00e2df385e653b6cf91b632dd75e65b77734ccd623fc3236f",
-      "code_lines": 29,
-      "doc_slots": [
-        [
-          17,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Sanity.lean": {
-      "code_sha256": "5f61ded0967cb237bb517eb81bc5838540dc908741f902f3970e860aad595ef6",
-      "code_lines": 89,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Separation.lean": {
-      "code_sha256": "32b92d55164f531ca9fe9405f1a52afe54f607bfdbcfdf9c8e179f16b42d31b6",
-      "code_lines": 55,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Shrink.lean": {
-      "code_sha256": "d28aa0994640c28aba410970085b6f37d87e930e9359e0c3af449c5dd29296ca",
-      "code_lines": 49,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Skip.lean": {
-      "code_sha256": "5562d43c1b1424291dda440017f0f26e0a92383a0998b65046f87755ae8854c5",
-      "code_lines": 39,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Trail.lean": {
-      "code_sha256": "8d87b00acd44dde4f7e3f101b1ec657d6f09d124be3dd2fc9daa652d6c92633e",
-      "code_lines": 86,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Transfer.lean": {
-      "code_sha256": "36d232356307a5fdfe0e82adb1c3d437c5155cd13c2c45a1ec661f13164453dd",
-      "code_lines": 59,
-      "doc_slots": [
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Verify.lean": {
-      "code_sha256": "05aea183d5d1078652b1f3700d42ee5546c541d6955a41419a9e6d8498cba8b5",
-      "code_lines": 154,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "UndirectedThreshold/Windows.lean": {
-      "code_sha256": "098d79fea8a739432b476b5482499af07f4aff0c1a4974a2fdf0b6b2720a1441",
-      "code_lines": 74,
-      "doc_slots": [
-        [
-          18,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "c15e926eea3113cd6e562b59cbd8e53d9a8cfa0a005e245703538c14b66a6ba0",
-    "lakefile.toml": "73b3cedb7c06792caddc88de07def59b862206946b7cd525f62d032976be8f51"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "UndirectedThreshold.Sanity.threshold_no",
-      "UndirectedThreshold.Sanity.boundary",
-      "UndirectedThreshold.Sanity.arms_yes",
-      "UndirectedThreshold.Sanity.bits_no",
-      "UndirectedThreshold.Sanity.no_singleton",
-      "UndirectedThreshold.Sanity.rate_yes",
-      "UndirectedThreshold.Sanity.threshold_nonvacuous",
-      "UndirectedThreshold.Sanity.direct_no",
-      "UndirectedThreshold.Sanity.alpha_yes",
-      "UndirectedThreshold.Sanity.density_nonvacuous",
-      "UndirectedThreshold.Sanity.direct_yes",
-      "UndirectedThreshold.Sanity.beta_yes",
-      "UndirectedThreshold.Sanity.sites_yes",
-      "UndirectedThreshold.Sanity.reflected_no",
-      "UndirectedThreshold.Sanity.bits_yes",
-      "UndirectedThreshold.Sanity.lower_nonvacuous",
-      "UndirectedThreshold.Sanity.mobile_yes",
-      "UndirectedThreshold.Sanity.cycle_good",
-      "UndirectedThreshold.Sanity.growth_nonvacuous",
-      "UndirectedThreshold.Sanity.avoidable_yes",
-      "UndirectedThreshold.Sanity.alpha_no",
-      "UndirectedThreshold.Sanity.existence_nonvacuous",
-      "UndirectedThreshold.Sanity.good_no",
-      "UndirectedThreshold.Sanity.prefix_no",
-      "UndirectedThreshold.Sanity.mobile_no",
-      "UndirectedThreshold.Sanity.reflected_yes",
-      "UndirectedThreshold.Sanity.count_no",
-      "UndirectedThreshold.Sanity.block_yes",
-      "UndirectedThreshold.Sanity.rate_no",
-      "UndirectedThreshold.Sanity.threshold_yes",
-      "UndirectedThreshold.Sanity.count_yes",
-      "UndirectedThreshold.Sanity.upper_nonvacuous",
-      "UndirectedThreshold.Sanity.block_no",
-      "UndirectedThreshold.Sanity.arms_no",
-      "UndirectedThreshold.Sanity.prefix_yes",
-      "UndirectedThreshold.Sanity.avoidable_no",
-      "UndirectedThreshold.Sanity.sites_no",
-      "UndirectedThreshold.Sanity.beta_no"
-    ],
-    "nonvacuous_witnesses": 6,
-    "positive_tests": 17,
-    "negative_tests": 15,
-    "errors": []
   }
 }
