@@ -1,7 +1,7 @@
 version: "v0.4"
 
 project:
-  name: "Exponential Growth at the Undirected Threshold on at Least 22 Letters"
+  name: "Undirected Threshold on at Least 22 Letters"
   description: "For k ≥ 22, infinitely extendible prefixes avoiding undirected powers strictly above (k−1)/(k−2) grow exponentially, even with reversed length-12 factors forbidden. The limiting binary entropy is at least log₂(3/2)/63 and its lower limit as k grows is at least 5/36. The proof bounds short matches by kernel-checked finite intersections and reduces larger alphabets by deleting six unused columns. For k ≥ 4, the matching lower bound follows from one- and two-letter repetitions. Identifying the threshold for all k ≥ 4 takes the cited Currie–Mol construction for 4 ≤ k ≤ 21 as one explicit hypothesis. AI systems produced the formalization. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1904-10029-the-undirected-repetition-thres-synthesis"
   authors: ["Tyler B. Hughes"]
   responsible_maintainers: ["Tyler B. Hughes"]
@@ -12,7 +12,7 @@ classification:
   msc2020: ["68R15", "05A16"]
 
 sources:
-  - title: "Exponential Growth at the Undirected Threshold on at Least 22 Letters"
+  - title: "Undirected Threshold on at Least 22 Letters"
     authors: ["Tyler B. Hughes"]
     type: paper
     id: "https://doi.org/10.5281/zenodo.25513986"

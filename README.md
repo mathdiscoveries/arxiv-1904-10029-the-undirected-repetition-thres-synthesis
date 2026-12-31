@@ -1,4 +1,4 @@
-# Exponential growth at the undirected threshold on at least 22 letters
+# Undirected Threshold on at Least 22 Letters
 
 For an alphabet of size **k ≥ 22**, how many length-n prefixes extend to
 infinite words avoiding all undirected powers strictly above (k−1)/(k−2)?
