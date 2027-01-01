@@ -38,9 +38,10 @@ The construction uses rows of k−1 letters. Binary choices exchange register
 pairs, while fixed columns and two clocks constrain long matches. For short
 matches, `Trail.lean` converts equal letters into walks along predecessor
 gaps. `Rows.lean` checks 152,460 combinations of alphabet size, starting
-column, arm length and orientation by kernel reduction. `Reduce.lean`
-transfers a hypothetical violation from k ≥ 121 to k−6 by deleting six
-unused columns. No external computation certificate is assumed.
+column, arm length and orientation by kernel reduction. From walks for
+k ≥ 121 that meet the necessary condition for a short violation,
+`Reduce.lean` obtains such walks for k−6 by deleting six unused columns.
+No external computation certificate is assumed.
 
 To obtain the stated exponential growth bound `growth`, the binary control
 stream obeys the avoidance rule `Control.Allowed` (`Binary.lean`,

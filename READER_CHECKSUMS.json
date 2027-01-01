@@ -20,10 +20,10 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "8fc909dcd5a71560b480519f0b11c452d72cba15d7c4539e5a0b68588654fed7",
-      "source_lines": 102,
-      "reader_sha256": "4772d3e414dc3691c05bf919b805ca035d4dac505242ca42c5768ac68d97b28f",
-      "reader_lines": 104,
+      "source_sha256": "295345ee4549cf494bfc6a279481163e82a031dee319441dc67a9a36085e1985",
+      "source_lines": 103,
+      "reader_sha256": "78d6a70748469f18f842174d90a09e2d6bc72d5b78295c0a8e56fd8de11d07a8",
+      "reader_lines": 105,
       "summary": "reader checksum note added"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "UndirectedThreshold/receipt.json",
-      "source_sha256": "b93a714c3a8f177bbeb793f42e9513d868fb58fc8b3e3dd6309001b752d418cc",
+      "source_sha256": "f23585fbb3d89b07128af1dd7e31632fb4fcc759e4a54a4f6baee74c626478e3",
       "source_lines": 2619,
       "reader_sha256": "c101ad2301d91f978e93cfaa8a165f2ee1ff0376cbbd1ba6c2cd48f389d0b768",
       "reader_lines": 2329,
